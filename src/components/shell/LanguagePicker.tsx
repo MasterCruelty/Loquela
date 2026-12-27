@@ -51,15 +51,15 @@ export function LanguagePicker() {
         aria-label={`Lingua studiata: ${fullName(pack)}. Cambia lingua`}
         className="flex items-center gap-2 rounded-md border bg-card px-2.5 py-1.5 text-sm font-medium transition-colors hover:bg-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
       >
-        <Languages className="h-4 w-4 text-primary" />
+        <Languages className="h-4 w-4 shrink-0 text-primary" />
         <span>{fullName(pack)}</span>
         <span className="hidden text-xs font-normal text-muted-foreground sm:inline" lang={pack.code}>
           {pack.endonym}
         </span>
-        <ChevronDown className="h-3.5 w-3.5 text-muted-foreground" />
+        <ChevronDown className="h-3.5 w-3.5 shrink-0 text-muted-foreground" />
       </button>
       {isOpen ? (
-        <ul role="listbox" aria-label="Lingue" className="absolute left-0 z-50 mt-1 w-72 overflow-hidden rounded-md border bg-popover p-1 shadow-lg">
+        <ul role="listbox" aria-label="Lingue" className="absolute right-0 z-50 mt-1 w-72 overflow-hidden rounded-md border bg-popover p-1 shadow-lg sm:left-0 sm:right-auto">
           {languageGroups().map((group) =>
             group.packs.length === 1 ? (
               <LanguageOption key={group.name} option={group.packs[0]} title={fullName(group.packs[0])} selected={group.packs[0].code === pack.code} onChoose={choose} />

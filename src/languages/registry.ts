@@ -9,9 +9,10 @@ import { spanish } from "./es";
 import { french } from "./fr";
 import { russian } from "./ru";
 import { cimbrian } from "./cim";
+import { cimbrianSetteComuni } from "./cim-7comuni";
 
 /** Languages in the order of the selector. */
-export const LANGUAGES: LanguagePack[] = [german, spanish, french, russian, cimbrian];
+export const LANGUAGES: LanguagePack[] = [german, spanish, french, russian, cimbrianSetteComuni, cimbrian];
 
 const BY_CODE = new Map<string, LanguagePack>(LANGUAGES.map((l) => [l.code, l]));
 

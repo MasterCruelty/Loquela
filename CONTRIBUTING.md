@@ -40,3 +40,7 @@ I dati salvati nel browser puntano al contenuto tramite id. Cambiarli fa perdere
 1. `content/<codice>/` con lessico, grammatica, situazioni e `check/allowed.txt`.
 2. `src/languages/<codice>/` con un `LanguagePack`, comprese le forme da allenare in `drills.ts`.
 3. Il codice in `LangCode`, in `LANGUAGES` (`registry.ts`), nelle espressioni di `src/store/review.ts` e nelle voci di `docker-compose.yml`.
+
+### Aggiungere una variante
+
+Una variante (per esempio il cimbro di Luserna e quello dei Sette Comuni) è un corso a sé: si seguono gli stessi passi, con un codice proprio (`cim-7comuni`), lo stesso `name` e il campo `variety` nel `LanguagePack`. Il selettore raggruppa da solo i corsi con lo stesso nome. Le forme di varianti diverse non si mescolano mai nello stesso corso.
