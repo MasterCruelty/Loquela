@@ -1,0 +1,48 @@
+// Spanish pronunciation for Italian speakers: few sounds are new (j, z/c, ll/y, the open r), the
+// traps are the ones that look Italian (b/v, d between vowels, s that is never voiced) and the
+// written accent.
+
+import type { Pronunciation } from "@/languages/types";
+
+export const PRONUNCIATION: Pronunciation = {
+  intro:
+    "Lo spagnolo si legge quasi come si scrive e molti suoni sono quelli dell'italiano. Le differenze sono poche ma costanti: la «jota», la «z» spagnola, b e v uguali, la s sempre sorda, l'accento scritto. Seleziona un suono per i dettagli, o allena l'orecchio con il dettato.",
+  groups: [
+    { id: "vowel", label: "Vocali", description: "Cinque vocali, sempre chiare e brevi: niente e/o aperte e chiuse come in italiano." },
+    { id: "consonant", label: "Consonanti", description: "Le lettere che si leggono diversamente dall'italiano." },
+    { id: "cluster", label: "Gruppi di lettere", description: "Combinazioni da leggere come un'unità." },
+    { id: "rule", label: "Regole", description: "Accento, varietà della Spagna e dell'America, ritmo." },
+  ],
+  sounds: [
+    { id: "vowels", grapheme: "a e i o u", group: "vowel", ipa: "/a e i o u/", it: "Le vocali sono cinque, come in italiano, ma la e e la o hanno un solo timbro, a metà tra la nostra aperta e chiusa. Non si allungano mai: «casa» è più breve e secco che in italiano.", examples: [{ de: "mesa", it: "tavolo" }, { de: "noche", it: "notte" }, { de: "lunes", it: "lunedì" }] },
+    { id: "u-silent", grapheme: "gue gui que qui", group: "cluster", ipa: "/ge gi ke ki/", it: "In «que, qui» e «gue, gui» la u non si legge: serve solo a tenere dura la consonante (come la h dell'italiano chi, ghi). Si legge solo con la dieresi: güe, güi (pingüino).", examples: [{ de: "queso", it: "formaggio" }, { de: "guitarra", it: "chitarra" }, { de: "pingüino", it: "pinguino" }], pitfall: "Non dire «kueso» né «guitara» con la u." },
+    { id: "b-v", grapheme: "b / v", group: "consonant", ipa: "/b/ [β]", it: "B e v si pronunciano allo stesso modo: una b, che tra due vocali diventa morbida, con le labbra che quasi si toccano. «Vino» suona «bino».", examples: [{ de: "vino", it: "vino" }, { de: "vaso", it: "bicchiere" }, { de: "beber", it: "bere" }], pitfall: "La v italiana (labbro sui denti) non esiste: «Valencia» si dice «Balencia»." },
+    { id: "c-z", grapheme: "z, ce, ci", group: "consonant", ipa: "/θ/ (Spagna) /s/ (America)", it: "In quasi tutta la Spagna z e c davanti a e, i si pronunciano come il th inglese di «think», con la lingua tra i denti. In America Latina e nel sud della Spagna si dicono come una s («seseo»): entrambe le pronunce sono corrette.", examples: [{ de: "cerveza", it: "birra" }, { de: "zapato", it: "scarpa" }, { de: "gracias", it: "grazie" }], pitfall: "Non pronunciare la z come in «pizza» né la c come in «cena»." },
+    { id: "c-hard", grapheme: "ca, co, cu", group: "consonant", ipa: "/k/", it: "Davanti ad a, o, u e consonante la c è dura come in italiano.", examples: [{ de: "casa", it: "casa" }, { de: "cosa", it: "cosa" }, { de: "clase", it: "lezione" }] },
+    { id: "ch", grapheme: "ch", group: "cluster", ipa: "/tʃ/", it: "Come la c dolce italiana di «ciao».", examples: [{ de: "chico", it: "ragazzo" }, { de: "noche", it: "notte" }, { de: "leche", it: "latte" }], pitfall: "Non leggerla «k» come nell'italiano «chi»." },
+    { id: "j", grapheme: "j, ge, gi", group: "consonant", ipa: "/x/", it: "La «jota»: un suono aspirato in gola, come la ch tedesca di «Bach» o una h raschiata. Lo stesso suono ha la g davanti a e, i.", examples: [{ de: "jamón", it: "prosciutto" }, { de: "gente", it: "gente" }, { de: "ojo", it: "occhio" }], pitfall: "«Gente» non si legge come in italiano: suona «khente»." },
+    { id: "g", grapheme: "ga, go, gu", group: "consonant", ipa: "/g/ [ɣ]", it: "Davanti ad a, o, u la g è dura; tra due vocali si ammorbidisce, quasi senza chiudere la gola.", examples: [{ de: "gato", it: "gatto" }, { de: "agua", it: "acqua" }, { de: "lago", it: "lago" }] },
+    { id: "h", grapheme: "h", group: "consonant", ipa: "–", it: "La h è sempre muta, come in italiano: «hola» si legge «ola».", examples: [{ de: "hola", it: "ciao" }, { de: "hotel", it: "albergo" }, { de: "ahora", it: "adesso" }] },
+    { id: "ll-y", grapheme: "ll, y", group: "consonant", ipa: "/ʝ/", it: "Oggi quasi tutti pronunciano ll e y allo stesso modo (yeísmo): come una i consonante forte, simile alla gi di «già» ma più morbida. In Argentina e Uruguay suonano come la «sci» di «sciare».", examples: [{ de: "llamar", it: "chiamare" }, { de: "calle", it: "via" }, { de: "playa", it: "spiaggia" }], pitfall: "Non leggere la ll come in «palla» né come la gli di «aglio»." },
+    { id: "ñ", grapheme: "ñ", group: "consonant", ipa: "/ɲ/", it: "Come la gn italiana di «bagno».", examples: [{ de: "España", it: "Spagna" }, { de: "niño", it: "bambino" }, { de: "mañana", it: "domani" }] },
+    { id: "r", grapheme: "r / rr", group: "consonant", ipa: "/ɾ/ /r/", it: "La r singola tra vocali è un colpo solo, come in italiano «caro». La rr, e la r a inizio parola, è vibrata forte e lunga: «perro» (cane) e «pero» (ma) sono parole diverse.", examples: [{ de: "pero", it: "ma" }, { de: "perro", it: "cane" }, { de: "rojo", it: "rosso" }] },
+    { id: "s", grapheme: "s", group: "consonant", ipa: "/s/", it: "La s è sempre sorda, come in «sole», anche tra due vocali: «casa» non ha la s sonora del nord Italia.", examples: [{ de: "casa", it: "casa" }, { de: "rosa", it: "rosa" }, { de: "museo", it: "museo" }], pitfall: "Al nord Italia la s tra vocali si dice sonora (come in «rosa»): in spagnolo resta sorda, come in «sasso»." },
+    { id: "d", grapheme: "d", group: "consonant", ipa: "/d/ [ð]", it: "Tra due vocali e a fine parola la d si ammorbidisce fino a sembrare il th inglese di «this»: «cansado» suona quasi «cansao». A fine parola spesso quasi sparisce (Madrid, verdad).", examples: [{ de: "cansado", it: "stanco" }, { de: "Madrid", it: "Madrid" }, { de: "verdad", it: "verità" }] },
+    { id: "x", grapheme: "x", group: "consonant", ipa: "/ks/ /x/", it: "Di solito «ks» (examen, taxi); in alcuni nomi messicani si legge come la jota: México, Oaxaca.", examples: [{ de: "taxi", it: "taxi" }, { de: "examen", it: "esame" }, { de: "México", it: "Messico" }] },
+    { id: "stress", grapheme: "accento", group: "rule", ipa: "ˈ", it: "Regola: se la parola finisce per vocale, n o s l'accento cade sulla penultima sillaba (CAsa, HAblan); se finisce per altra consonante, sull'ultima (huMOR, comER). Quando la parola non segue la regola, l'accento si scrive: café, árbol, canción, teléfono.", examples: [{ de: "casa", it: "casa" }, { de: "hablar", it: "parlare" }, { de: "teléfono", it: "telefono" }], pitfall: "L'accento scritto cambia il significato: hablo (parlo) / habló (parlò), el (il) / él (lui), si (se) / sí (sì)." },
+    { id: "diacritic", grapheme: "accento distintivo", group: "rule", ipa: "", it: "Alcune parole brevi si distinguono solo per l'accento: tú (tu, pronome) / tu (tuo), él (lui) / el (il), sí (sì) / si (se), más (più) / mas (ma, letterario), sé (so) / se, té (tè) / te. Le parole interrogative portano sempre l'accento: qué, quién, cómo, dónde, cuándo.", examples: [{ de: "¿Qué quieres?", it: "Cosa vuoi?" }, { de: "Sí, él es mi hermano.", it: "Sì, lui è mio fratello." }, { de: "tú y tu amigo", it: "tu e il tuo amico" }] },
+    { id: "variants", grapheme: "Spagna e America", group: "rule", ipa: "", it: "Lo spagnolo d'America non ha la z «inglese» (seseo), usa ustedes al posto di vosotros e, in Argentina e Uruguay, vos al posto di tú (vos tenés). Il vocabolario quotidiano cambia: coche/carro, ordenador/computadora, móvil/celular, zumo/jugo.", examples: [{ de: "ustedes", it: "voi (America) / Loro (Spagna)" }, { de: "vos tenés", it: "tu hai (Argentina)" }, { de: "el celular", it: "il cellulare (America)" }] },
+    { id: "punctuation", grapheme: "¿ ¡", group: "rule", ipa: "", it: "Domande ed esclamazioni si aprono con il punto rovesciato: ¿Dónde estás? ¡Qué bien! In una domanda senza parola interrogativa conta l'intonazione, che sale alla fine.", examples: [{ de: "¿Vienes mañana?", it: "Vieni domani?" }, { de: "¡Qué bonito!", it: "Che bello!" }, { de: "¿Cómo te llamas?", it: "Come ti chiami?" }] },
+  ],
+  alphabet: [
+    { letter: "A", name: "a", it: "a" }, { letter: "B", name: "be", it: "be" }, { letter: "C", name: "ce", it: "the (Spagna) / se" }, { letter: "D", name: "de", it: "de" },
+    { letter: "E", name: "e", it: "e" }, { letter: "F", name: "efe", it: "efe" }, { letter: "G", name: "ge", it: "khe" }, { letter: "H", name: "hache", it: "acce" },
+    { letter: "I", name: "i", it: "i" }, { letter: "J", name: "jota", it: "khota" }, { letter: "K", name: "ka", it: "ka" }, { letter: "L", name: "ele", it: "ele" },
+    { letter: "M", name: "eme", it: "eme" }, { letter: "N", name: "ene", it: "ene" }, { letter: "Ñ", name: "eñe", it: "egne" }, { letter: "O", name: "o", it: "o" },
+    { letter: "P", name: "pe", it: "pe" }, { letter: "Q", name: "cu", it: "cu" }, { letter: "R", name: "erre", it: "erre" }, { letter: "S", name: "ese", it: "esse" },
+    { letter: "T", name: "te", it: "te" }, { letter: "U", name: "u", it: "u" }, { letter: "V", name: "uve", it: "ube" }, { letter: "W", name: "uve doble", it: "ube doble" },
+    { letter: "X", name: "equis", it: "ekis" }, { letter: "Y", name: "ye", it: "ye (i griega)" }, { letter: "Z", name: "zeta", it: "theta / seta" },
+  ],
+  dictationNote: "Gli accenti contano: se ne dimentichi uno la risposta è accettata, ma l'app ti mostra la grafia corretta. Usa i tasti qui sotto per á, é, ñ…",
+  dictationGroups: ["consonant", "cluster"],
+};

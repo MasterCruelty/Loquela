@@ -1,0 +1,57 @@
+// French pronunciation for Italian speakers: the vowels Italian lacks (u, eu, the nasals, the mute e),
+// the silent letters, the r, and the links between words (liaison, elision, enchaînement).
+
+import type { Pronunciation } from "@/languages/types";
+
+export const PRONUNCIATION: Pronunciation = {
+  intro:
+    "Il francese non si legge come si scrive: molte lettere finali sono mute, alcune vocali non esistono in italiano (u, eu, le nasali) e le parole si legano tra loro. La buona notizia: le regole sono costanti. Seleziona un suono per i dettagli, o allena l'orecchio con il dettato.",
+  groups: [
+    { id: "vowel", label: "Vocali", description: "Le vocali semplici e quelle che l'italiano non ha: u, eu, la e muta." },
+    { id: "nasal", label: "Vocali nasali", description: "Vocale + n o m in fine sillaba: la n non si pronuncia, la vocale passa per il naso." },
+    { id: "cluster", label: "Gruppi di vocali", description: "Più lettere, un solo suono: ou, oi, ai, au, eau." },
+    { id: "consonant", label: "Consonanti", description: "Le lettere che si leggono diversamente dall'italiano." },
+    { id: "rule", label: "Regole", description: "Lettere mute, legamenti tra le parole, accento." },
+  ],
+  sounds: [
+    { id: "a", grapheme: "a, à, â", group: "vowel", ipa: "/a/", it: "Come la a italiana. L'accento grave di «à» serve solo a distinguere la preposizione (à = a) dal verbo (a = ha).", examples: [{ de: "ami", it: "amico" }, { de: "là", it: "là" }, { de: "pâte", it: "pasta, impasto" }] },
+    { id: "e-acute", grapheme: "é, -er, -ez", group: "vowel", ipa: "/e/", it: "E chiusa, come in «perché». Lo stesso suono hanno gli infiniti in -er e la desinenza -ez.", examples: [{ de: "été", it: "estate" }, { de: "parler", it: "parlare" }, { de: "vous avez", it: "voi avete" }] },
+    { id: "e-grave", grapheme: "è, ê, ai, ei", group: "vowel", ipa: "/ɛ/", it: "E aperta, come in «bello».", examples: [{ de: "mère", it: "madre" }, { de: "fête", it: "festa" }, { de: "lait", it: "latte" }, { de: "neige", it: "neve" }] },
+    { id: "e-mute", grapheme: "e (muta)", group: "vowel", ipa: "/ə/ o muta", it: "La e senza accento in fin di parola non si pronuncia: «table» suona «tabl». Dentro la parola è un suono debole e indistinto (come la «e» napoletana) e spesso cade nel parlato: «samedi» → «samdi».", examples: [{ de: "petite", it: "piccola" }, { de: "le", it: "il" }, { de: "samedi", it: "sabato" }], pitfall: "Gli italiani tendono a pronunciare tutte le e finali: «tablé» invece di «tabl»." },
+    { id: "i", grapheme: "i, y", group: "vowel", ipa: "/i/", it: "Come la i italiana.", examples: [{ de: "lit", it: "letto" }, { de: "stylo", it: "penna" }] },
+    { id: "o", grapheme: "o, ô, au, eau", group: "vowel", ipa: "/o/ /ɔ/", it: "O chiusa (ô, au, eau, o finale) come in «sole»; o aperta davanti a consonante pronunciata, come in «cosa».", examples: [{ de: "beau", it: "bello" }, { de: "hôtel", it: "albergo" }, { de: "porte", it: "porta" }] },
+    { id: "u", grapheme: "u", group: "vowel", ipa: "/y/", it: "Il suono che l'italiano non ha: dici «i» arrotondando le labbra come per «u». È la ü tedesca, o la u lombarda di «mür».", examples: [{ de: "tu", it: "tu" }, { de: "rue", it: "via" }, { de: "musique", it: "musica" }], pitfall: "Se dici la u italiana senti «tout» (tutto) invece di «tu», «roue» (ruota) invece di «rue» (via)." },
+    { id: "ou", grapheme: "ou, où, oû", group: "cluster", ipa: "/u/", it: "È la u italiana.", examples: [{ de: "vous", it: "voi" }, { de: "rouge", it: "rosso" }, { de: "où", it: "dove" }] },
+    { id: "eu", grapheme: "eu, œu", group: "cluster", ipa: "/ø/ /œ/", it: "Dici «e» arrotondando le labbra (la ö tedesca, la «ö» lombarda di «föra»). Chiusa in fin di sillaba (deux), aperta davanti a consonante (sœur, heure).", examples: [{ de: "deux", it: "due" }, { de: "peu", it: "poco" }, { de: "sœur", it: "sorella" }, { de: "heure", it: "ora" }] },
+    { id: "oi", grapheme: "oi", group: "cluster", ipa: "/wa/", it: "Si legge «ua»: «moi» → «mua».", examples: [{ de: "moi", it: "me, io" }, { de: "trois", it: "tre" }, { de: "voiture", it: "macchina" }] },
+    { id: "ai", grapheme: "ai, ei", group: "cluster", ipa: "/ɛ/", it: "Un solo suono, e aperta. In -ai finale dei verbi (j'ai, parlerai) è più chiusa.", examples: [{ de: "maison", it: "casa" }, { de: "faire", it: "fare" }, { de: "seize", it: "sedici" }] },
+    { id: "ill", grapheme: "ill, -ail, -eil", group: "cluster", ipa: "/j/", it: "Dopo vocale «ill» e la «il» finale si leggono come una i semivocale: «travail» → «travai», «fille» → «fii». Eccezioni da sapere: ville, mille, tranquille (con la l).", examples: [{ de: "fille", it: "ragazza, figlia" }, { de: "travail", it: "lavoro" }, { de: "soleil", it: "sole" }] },
+    { id: "an", grapheme: "an, am, en, em", group: "nasal", ipa: "/ɑ̃/", it: "«A» nasale, profonda: la n non si sente. «Enfant» suona «anfan».", examples: [{ de: "enfant", it: "bambino" }, { de: "temps", it: "tempo" }, { de: "chambre", it: "camera" }] },
+    { id: "in", grapheme: "in, ain, ein, un, im", group: "nasal", ipa: "/ɛ̃/", it: "«E» aperta nasale. Oggi la maggior parte dei francesi pronuncia «un» allo stesso modo.", examples: [{ de: "vin", it: "vino" }, { de: "pain", it: "pane" }, { de: "plein", it: "pieno" }, { de: "un", it: "uno" }] },
+    { id: "on", grapheme: "on, om", group: "nasal", ipa: "/ɔ̃/", it: "«O» nasale, con le labbra arrotondate.", examples: [{ de: "bon", it: "buono" }, { de: "nom", it: "nome" }, { de: "maison", it: "casa" }] },
+    { id: "nasal-rule", grapheme: "vocale + n/m", group: "nasal", ipa: "", it: "La vocale diventa nasale quando n o m sono in fin di parola o davanti a consonante. Se la n è seguita da vocale o raddoppiata, la vocale torna normale e la n si pronuncia: bon / bonne, an / année, plein / pleine.", examples: [{ de: "bon", it: "buono" }, { de: "bonne", it: "buona" }, { de: "italien", it: "italiano" }, { de: "italienne", it: "italiana" }], pitfall: "Gli italiani pronunciano la n: «bon» detto «bonn». La n si sente solo nel femminile." },
+    { id: "r", grapheme: "r", group: "consonant", ipa: "/ʁ/", it: "R uvulare, in gola: quasi un gargarismo leggero, simile alla «r moscia». Non si fa vibrare la punta della lingua.", examples: [{ de: "rouge", it: "rosso" }, { de: "Paris", it: "Parigi" }, { de: "merci", it: "grazie" }] },
+    { id: "j", grapheme: "j, ge, gi", group: "consonant", ipa: "/ʒ/", it: "Come la «sg» sonora di «garage» detto alla francese, o la j di «abat-jour». Non è la g di «gelato».", examples: [{ de: "je", it: "io" }, { de: "jour", it: "giorno" }, { de: "rouge", it: "rosso" }], pitfall: "«Je» non si legge «ge» come in «gente»: la lingua non tocca il palato." },
+    { id: "ch", grapheme: "ch", group: "consonant", ipa: "/ʃ/", it: "Come «sc» di «scena».", examples: [{ de: "chat", it: "gatto" }, { de: "chercher", it: "cercare" }, { de: "chocolat", it: "cioccolato" }] },
+    { id: "gn", grapheme: "gn", group: "consonant", ipa: "/ɲ/", it: "Come in italiano «bagno».", examples: [{ de: "montagne", it: "montagna" }, { de: "signer", it: "firmare" }] },
+    { id: "c-cedilla", grapheme: "c, ç", group: "consonant", ipa: "/k/ /s/", it: "C davanti a e, i, y si legge «s»; davanti ad a, o, u si legge «k». La cediglia (ç) la fa leggere «s» anche davanti ad a, o, u.", examples: [{ de: "ici", it: "qui" }, { de: "café", it: "caffè" }, { de: "garçon", it: "ragazzo" }, { de: "ça", it: "ciò, questo" }] },
+    { id: "s", grapheme: "s / ss", group: "consonant", ipa: "/z/ /s/", it: "Una s tra due vocali è sonora (rosa); ss è sorda (sasso). «Poison» (veleno) e «poisson» (pesce) sono parole diverse.", examples: [{ de: "maison", it: "casa" }, { de: "poisson", it: "pesce" }, { de: "dessert", it: "dolce" }] },
+    { id: "h", grapheme: "h", group: "consonant", ipa: "–", it: "La h non si pronuncia mai. La «h muta» permette elisione e liaison (l'homme, les‿hommes); la «h aspirata» no (le héros, les | haricots), pur restando muta.", examples: [{ de: "homme", it: "uomo" }, { de: "hôtel", it: "albergo" }, { de: "héros", it: "eroe" }] },
+    { id: "qu", grapheme: "qu", group: "consonant", ipa: "/k/", it: "Si legge «k»: la u non si sente.", examples: [{ de: "qui", it: "chi" }, { de: "quatre", it: "quattro" }, { de: "pourquoi", it: "perché" }] },
+    { id: "final", grapheme: "consonanti finali", group: "rule", ipa: "", it: "Le consonanti finali di solito non si pronunciano: «petit» → «petì», «Paris» → «Parì», «ils parlent» → «il parl». Si pronunciano di solito c, r, f, l (pensa a «CaReFuL»): avec, sur, neuf, sel; ma la r degli infiniti in -er è muta.", examples: [{ de: "petit", it: "piccolo" }, { de: "trop", it: "troppo" }, { de: "avec", it: "con" }, { de: "ils parlent", it: "parlano" }], pitfall: "La desinenza -ent dei verbi alla 3ª plurale è sempre muta: «ils mangent» si legge come «il mange»." },
+    { id: "liaison", grapheme: "liaison", group: "rule", ipa: "‿", it: "Una consonante finale muta si pronuncia se la parola dopo inizia per vocale, e si attacca a quella: «les amis» → «le‿zami», «vous avez» → «vu‿zavé». La s e la x diventano «z», la d diventa «t».", examples: [{ de: "les amis", it: "gli amici" }, { de: "vous avez", it: "voi avete" }, { de: "un grand homme", it: "un grande uomo" }] },
+    { id: "elision", grapheme: "elisione", group: "rule", ipa: "'", it: "Davanti a vocale o h muta, le parole brevi perdono la vocale e prendono l'apostrofo: le → l', je → j', de → d', que → qu', ne → n', si → s' (solo davanti a il, ils).", examples: [{ de: "l'homme", it: "l'uomo" }, { de: "j'aime", it: "amo" }, { de: "qu'il", it: "che lui" }, { de: "s'il te plaît", it: "per favore" }] },
+    { id: "stress", grapheme: "accento", group: "rule", ipa: "ˈ", it: "L'accento cade sempre sull'ultima sillaba pronunciata della parola o del gruppo di parole: «café», «liberté», «je comprends». Gli accenti scritti (é, è, ê) non indicano l'accento tonico, ma il suono della vocale.", examples: [{ de: "liberté", it: "libertà" }, { de: "important", it: "importante" }, { de: "je comprends", it: "capisco" }] },
+  ],
+  alphabet: [
+    { letter: "A", name: "a", it: "a" }, { letter: "B", name: "bé", it: "bé" }, { letter: "C", name: "cé", it: "sé" }, { letter: "D", name: "dé", it: "dé" },
+    { letter: "E", name: "e", it: "e muta (come «le»)" }, { letter: "F", name: "effe", it: "ef" }, { letter: "G", name: "gé", it: "jé (come «je»)" }, { letter: "H", name: "hache", it: "asc" },
+    { letter: "I", name: "i", it: "i" }, { letter: "J", name: "ji", it: "ji (come «je» + i)" }, { letter: "K", name: "ka", it: "ka" }, { letter: "L", name: "elle", it: "el" },
+    { letter: "M", name: "emme", it: "em" }, { letter: "N", name: "enne", it: "en" }, { letter: "O", name: "o", it: "o" }, { letter: "P", name: "pé", it: "pé" },
+    { letter: "Q", name: "qu", it: "kü (u francese)" }, { letter: "R", name: "erre", it: "er (r in gola)" }, { letter: "S", name: "esse", it: "es" }, { letter: "T", name: "té", it: "té" },
+    { letter: "U", name: "u", it: "ü (u francese)" }, { letter: "V", name: "vé", it: "vé" }, { letter: "W", name: "double vé", it: "dubl vé" }, { letter: "X", name: "ixe", it: "iks" },
+    { letter: "Y", name: "i grec", it: "i grec" }, { letter: "Z", name: "zède", it: "zed" },
+  ],
+  dictationNote: "Gli accenti contano: se ne dimentichi uno la risposta è accettata, ma l'app ti mostra la grafia corretta. Usa i tasti qui sotto per é, è, ç… Attenzione alle lettere mute: si scrivono anche se non si sentono.",
+  dictationGroups: ["vowel", "cluster", "nasal"],
+};

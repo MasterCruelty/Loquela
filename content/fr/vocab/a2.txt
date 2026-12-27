@@ -1,0 +1,394 @@
+# Lexique A2.
+
+## Viaggi e trasporti
+n | voyage | m | voyages | viaggio | trip | Bon voyage ! = Buon viaggio!
+n | valise | f | valises | valigia | suitcase | Je fais ma valise. = Faccio la valigia.
+n | bagage | m | bagages | bagaglio | luggage | Un bagage à main. = Un bagaglio a mano.
+n | réservation | f | réservations | prenotazione | booking | J'ai une réservation au nom de Rossi. = Ho una prenotazione a nome Rossi.
+v | réserver | | | prenotare | book | J'ai réservé une table. = Ho prenotato un tavolo.
+n | vol | m | vols | volo; furto | flight; theft | Le vol a du retard. = Il volo è in ritardo.
+n | voie | f | voies | binario; via, corsia | platform; lane | Le train part voie G. = Il treno parte dal binario G.
+n | quai | m | quais | banchina; lungofiume | platform; quay | Sur le quai. = Sulla banchina.
+v | supprimer | | | sopprimere, cancellare | cancel; delete | Le train est supprimé. = Il treno è soppresso.
+v | annuler | | | annullare | cancel | Le vol est annulé. = Il volo è annullato.
+n | rendez-vous | m | rendez-vous | appuntamento | appointment | J'ai rendez-vous chez le dentiste. = Ho appuntamento dal dentista.
+n | supplément | m | suppléments | supplemento | extra charge | Sans supplément. = Senza supplemento.
+n | échange | m | échanges | scambio, cambio | exchange | L'échange est gratuit. = Il cambio è gratuito.
+n | remboursement | m | remboursements | rimborso | refund | Je demande un remboursement. = Chiedo un rimborso.
+v | rembourser | | | rimborsare | refund | On vous remboursera. = La rimborseranno.
+n | compensation | f | compensations | indennizzo, compensazione | compensation | Une compensation pour le retard. = Un indennizzo per il ritardo.
+adj | gratuit | | | gratuito | free | L'entrée est gratuite. = L'ingresso è gratuito.
+adj | désolé | | | spiacente; je suis désolé = mi dispiace | sorry | Je suis désolé. = Mi dispiace.
+n | destination | f | destinations | destinazione | destination | À destination de Marseille. = Per Marsiglia.
+adv | environ | | | circa | about | Environ quarante minutes. = Circa quaranta minuti.
+v | informer | | | informare | inform | Nous vous informons que… = Vi informiamo che…
+n | gêne | f | gênes | disagio, fastidio | inconvenience | Excusez-nous pour la gêne. = Ci scusiamo per il disagio.
+adj | occasionné | | | causato, arrecato | caused | La gêne occasionnée. = Il disagio arrecato.
+n | aide | f | aides | aiuto | help | Merci pour votre aide. = Grazie per il suo aiuto.
+adv | en ligne | | | online | online | Réservez en ligne. = Prenoti online.
+n | avance | f | avances | anticipo; en avance = in anticipo | advance | Le train est en avance. = Il treno è in anticipo.
+adj | complet | | | completo; pieno | full | Le train est complet. = Il treno è pieno.
+n | location | f | locations | noleggio; affitto (falso amico) | rental | Une location de voiture. = Un noleggio auto.
+v | louer | | | affittare, noleggiare | rent | On loue un appartement. = Affittiamo un appartamento.
+n | carte d'identité | f | cartes d'identité | carta d'identità | ID card | Votre carte d'identité ? = La sua carta d'identità?
+n | lac | m | lacs | lago | lake | Au bord du lac. = In riva al lago.
+n | bord | m | bords | bordo, riva; au bord de = in riva a | edge; shore | Au bord de la mer. = In riva al mare.
+n | port | m | ports | porto | port | Le vieux port de Marseille. = Il porto vecchio di Marsiglia.
+n | montagne | f | montagnes | montagna | mountain | On va à la montagne. = Andiamo in montagna.
+n | campagne | f | campagnes | campagna | countryside | J'habite à la campagne. = Abito in campagna.
+n | pique-nique | m | pique-niques | picnic | picnic | Un pique-nique au parc. = Un picnic al parco.
+
+## Mercato e acquisti
+n | pêche | f | pêches | pesca (frutto e attività) | peach; fishing | Un kilo de pêches. = Un chilo di pesche.
+adj | mûr | | | maturo | ripe | Des tomates bien mûres. = Pomodori ben maturi.
+v | goûter | | | assaggiare | taste | Je peux goûter ? = Posso assaggiare?
+n | goûter | m | goûters | merenda | afternoon snack | Le goûter des enfants. = La merenda dei bambini.
+n | barquette | f | barquettes | vaschetta | punnet; tray | Une barquette de fraises. = Una vaschetta di fragole.
+n | fraise | f | fraises | fragola | strawberry | Une tarte aux fraises. = Una crostata di fragole.
+v | conseiller | | | consigliare | advise | Qu'est-ce que vous me conseillez ? = Che cosa mi consiglia?
+n | conseil | m | conseils | consiglio | advice | Un bon conseil. = Un buon consiglio.
+n | chèvre | f | chèvres | capra; (m) formaggio di capra | goat; goat's cheese | Un fromage de chèvre. = Un formaggio di capra.
+n | gramme | m | grammes | grammo | gram | Deux cents grammes. = Due etti.
+adj | sucré | | | dolce, zuccherato | sweet | Des pêches sucrées. = Pesche dolci.
+adj | délicieux | | | delizioso | delicious | C'est délicieux ! = È delizioso!
+adj | doux | | | dolce, morbido, mite | soft; mild | Un fromage doux. = Un formaggio delicato.
+n | ail | m | ails | aglio | garlic | Des olives à l'ail. = Olive all'aglio.
+adj | parfait | | | perfetto | perfect | C'est parfait. = È perfetto.
+n | marchand | m f. marchande | marchands | commerciante, venditore | seller | Le marchand de fruits. = Il fruttivendolo.
+n | fromager | m f. fromagère | fromagers | formaggiaio | cheesemonger | La fromagère est très sympa. = La formaggiaia è simpaticissima.
+n | particulier | m | particuliers | privato; en particulier = in particolare | individual | Un fromage en particulier. = Un formaggio in particolare.
+n | panier | m | paniers | cesto | basket | Un panier en osier. = Un cesto di vimini.
+n | prix | m | prix | prezzo; premio | price; prize | Les prix sont bas. = I prezzi sono bassi.
+n | caisse | f | caisses | cassa | checkout | Payez à la caisse. = Paghi alla cassa.
+n | monnaie | f | monnaies | resto; spiccioli; moneta | change | Vous avez de la monnaie ? = Ha spiccioli?
+n | taille | f | tailles | taglia; statura | size | Quelle est votre taille ? = Qual è la sua taglia?
+n | pointure | f | pointures | numero di scarpe | shoe size | Je fais du 42 de pointure. = Porto il 42.
+v | essayer | | | provare (j'essaie) | try (on) | Je peux essayer ? = Posso provare?
+n | cabine | f | cabines | cabina; camerino | fitting room | Les cabines sont au fond. = I camerini sono in fondo.
+n | soldes | pl | - | saldi | sales | C'est les soldes ! = Ci sono i saldi!
+
+## Salute
+n | gorge | f | gorges | gola | throat | J'ai mal à la gorge. = Ho mal di gola.
+n | fièvre | f | fièvres | febbre | fever | J'ai de la fièvre. = Ho la febbre.
+v | tousser | | | tossire | cough | Je tousse la nuit. = Tossisco di notte.
+n | toux | f | - | tosse | cough | Un sirop contre la toux. = Uno sciroppo per la tosse.
+n | symptôme | m | symptômes | sintomo | symptom | Quels sont vos symptômes ? = Quali sono i suoi sintomi?
+adj | allergique | | | allergico | allergic | Je suis allergique aux noix. = Sono allergico alle noci.
+n | ordonnance | f | ordonnances | ricetta medica | prescription | Vous avez une ordonnance ? = Ha la ricetta?
+n | comprimé | m | comprimés | compressa | tablet | Un comprimé matin et soir. = Una compressa mattina e sera.
+n | médicament | m | médicaments | medicina, farmaco | medicine | Un médicament contre la douleur. = Un antidolorifico.
+n | sirop | m | sirops | sciroppo | syrup | Du sirop pour la toux. = Sciroppo per la tosse.
+n | repas | m | repas | pasto | meal | Avant les repas. = Prima dei pasti.
+n | angine | f | angines | tonsillite, mal di gola | throat infection | C'est une angine. = È una tonsillite.
+n | antibiotique | m | antibiotiques | antibiotico | antibiotic | Prenez l'antibiotique. = Prenda l'antibiotico.
+v | prescrire | | | prescrivere | prescribe | Je vous prescris un sirop. = Le prescrivo uno sciroppo.
+n | température | f | températures | temperatura | temperature | J'ai pris ma température. = Mi sono misurato la febbre.
+n | bouche | f | bouches | bocca | mouth | Ouvrez la bouche. = Apra la bocca.
+n | estomac | m | estomacs | stomaco | stomach | J'ai mal à l'estomac. = Ho mal di stomaco.
+v | amener | | | portare (qualcuno) (j'amène) | bring | Qu'est-ce qui vous amène ? = Che cosa la porta qui?
+v | baisser | | | abbassare, scendere | lower; drop | La fièvre baisse. = La febbre scende.
+adj | enrhumé | | | raffreddato | with a cold | Je suis enrhumé. = Sono raffreddato.
+adj | constipé | | | stitico | constipated | Il est constipé. = È stitico.
+n | rhume | m | rhumes | raffreddore | cold | J'ai un rhume. = Ho il raffreddore.
+n | grippe | f | grippes | influenza | flu | Il a la grippe. = Ha l'influenza.
+n | dentiste | mf | dentistes | dentista | dentist | Je vais chez le dentiste. = Vado dal dentista.
+adj | généraliste | | | generico; médecin généraliste = medico di base | general | Un médecin généraliste. = Un medico di base.
+n | santé | f | - | salute | health | Bonne santé ! = Buona salute!
+n | blessure | f | blessures | ferita | injury | Une petite blessure. = Una piccola ferita.
+
+## Tempo libero e relazioni
+v | bosser | | | lavorare (colloquiale) | work (informal) | Je bosse samedi. = Lavoro sabato.
+v | retrouver | | | ritrovare; se retrouver = incontrarsi, darsi appuntamento | find again; meet | On se retrouve à la gare. = Ci troviamo alla stazione.
+adv | carrément | | | assolutamente, decisamente (colloquiale) | totally | Carrément ! = Assolutamente!
+n | concert | m | concerts | concerto | concert | Un concert gratuit. = Un concerto gratuito.
+v | tenter | | | tentare | tempt; try | Ça te tente ? = Ti va?
+v | inviter | | | invitare | invite | Je t'invite à dîner. = Ti invito a cena.
+v | rencontrer | | | incontrare, conoscere | meet | J'ai rencontré Sophie à Lyon. = Ho conosciuto Sophie a Lione.
+v | se marier | | | sposarsi | get married | Ils se sont mariés en juin. = Si sono sposati a giugno.
+v | s'amuser | | | divertirsi | have fun | On s'est bien amusés. = Ci siamo divertiti molto.
+v | s'inquiéter | | | preoccuparsi (je m'inquiète) | worry | Ne t'inquiète pas. = Non preoccuparti.
+v | s'en faire | | | preoccuparsi (ne t'en fais pas) | worry | Ne t'en fais pas ! = Non preoccuparti!
+v | se souvenir | | | ricordarsi (se souvenir de) | remember | Je me souviens de toi. = Mi ricordo di te.
+v | plaire | | | piacere (ça me plaît) | please | Ça te plaît ? = Ti piace?
+v | offrir | | | regalare, offrire | offer; give | Je t'offre un café. = Ti offro un caffè.
+v | envoyer | | | inviare, mandare | send | Je t'envoie un message. = Ti mando un messaggio.
+v | ressembler | | | somigliare (ressembler à) | look like | Tu ressembles à ta mère. = Somigli a tua madre.
+v | sourire | | | sorridere | smile | Elle sourit. = Sorride.
+n | sourire | m | sourires | sorriso | smile | Un beau sourire. = Un bel sorriso.
+n | cadeau | m | cadeaux | regalo | gift | Un cadeau pour toi. = Un regalo per te.
+n | fête | f | fêtes | festa | party; holiday | Une fête d'anniversaire. = Una festa di compleanno.
+n | mariage | m | mariages | matrimonio | wedding | Le mariage de ma sœur. = Il matrimonio di mia sorella.
+n | sortie | f | sorties | uscita | exit; outing | La sortie est à droite. = L'uscita è a destra.
+n | entrée | f | entrées | entrata; antipasto | entrance; starter | L'entrée est gratuite. = L'ingresso è gratuito.
+n | spectacle | m | spectacles | spettacolo | show | Un spectacle de danse. = Uno spettacolo di danza.
+n | exposition | f | expositions | mostra | exhibition | Une exposition de photos. = Una mostra fotografica.
+n | randonnée | f | randonnées | escursione | hike | Une randonnée en montagne. = Un'escursione in montagna.
+adj | génial | | | geniale, fantastico | great | C'est génial ! = È fantastico!
+adj | nul | | | nullo; pessimo (colloquiale) | rubbish | Le film était nul. = Il film era pessimo.
+adj | spécial | | | speciale | special | Rien de spécial. = Niente di speciale.
+adj | super | | | fantastico (invariabile) | great | C'est super ! = È fantastico!
+
+## Casa e vita quotidiana
+n | bruit | m | bruits | rumore | noise | Il y a trop de bruit. = C'è troppo rumore.
+n | lunettes | pl | - | occhiali | glasses | Je ne trouve pas mes lunettes. = Non trovo gli occhiali.
+n | photo | f | photos | foto | photo | Une belle photo. = Una bella foto.
+n | lettre | f | lettres | lettera | letter | J'écris une lettre. = Scrivo una lettera.
+n | vérité | f | vérités | verità | truth | Dis-moi la vérité. = Dimmi la verità.
+v | prêter | | | prestare | lend | Tu me prêtes ton stylo ? = Mi presti la penna?
+n | crêpe | f | crêpes | crespella | crêpe | Une crêpe au sucre. = Una crêpe con lo zucchero.
+n | bonbon | m | bonbons | caramella | sweet | Les enfants adorent les bonbons. = I bambini adorano le caramelle.
+n | enfance | f | - | infanzia | childhood | Un souvenir d'enfance. = Un ricordo d'infanzia.
+n | souvenir | m | souvenirs | ricordo; souvenir | memory; souvenir | Un bon souvenir. = Un bel ricordo.
+adj | vide | | | vuoto | empty | La rue était vide. = La strada era vuota.
+adj | calme | | | calmo, tranquillo | calm | Un quartier calme. = Un quartiere tranquillo.
+adj | prudent | | | prudente | careful | Soyez prudents ! = Siate prudenti!
+adj | passionnant | | | appassionante | exciting | Un livre passionnant. = Un libro appassionante.
+v | patienter | | | pazientare, attendere | wait | Veuillez patienter. = Attenda, per favore.
+n | route | f | routes | strada (extraurbana) | road | Sur la route. = Per strada.
+adv | d'habitude | | | di solito | usually | D'habitude, je prends le métro. = Di solito prendo la metro.
+adv | autrefois | | | un tempo | in the past | Autrefois, il y avait un cinéma ici. = Un tempo qui c'era un cinema.
+adv | soudain | | | all'improvviso | suddenly | Soudain, il a commencé à pleuvoir. = All'improvviso ha cominciato a piovere.
+phr | tout à coup | | | all'improvviso | all of a sudden | Tout à coup, j'ai eu peur. = All'improvviso mi sono spaventato.
+adv | vraiment | | | davvero | really | C'est vraiment bon. = È davvero buono.
+phr | ça y est | | | ecco fatto | that's it | Ça y est, j'ai fini ! = Ecco fatto, ho finito!
+phr | j'en ai marre | | | ne ho abbastanza | I'm fed up | J'en ai marre du bruit. = Ne ho abbastanza del rumore.
+phr | être en train de | | | stare facendo | be doing | Je suis en train de cuisiner. = Sto cucinando.
+phr | être sur le point de | | | stare per | be about to | Le train est sur le point de partir. = Il treno sta per partire.
+phr | venir de | | | avere appena (+ infinito) | have just | Je viens de rentrer. = Sono appena rientrato.
+
+## Lavoro
+n | réunion | f | réunions | riunione | meeting | J'ai une réunion à dix heures. = Ho una riunione alle dieci.
+n | chef | m | chefs | capo; chef | boss; chef | Mon chef est sympa. = Il mio capo è simpatico.
+n | client | m f. cliente | clients | cliente | customer | Un client important. = Un cliente importante.
+n | salaire | m | salaires | stipendio | salary | Un bon salaire. = Un buono stipendio.
+n | métier | m | métiers | mestiere | job; trade | Quel est ton métier ? = Che mestiere fai?
+n | patron | m f. patronne | patrons | padrone, titolare | boss | Le patron du restaurant. = Il titolare del ristorante.
+n | stage | m | stages | stage, tirocinio | internship | Je fais un stage. = Faccio uno stage.
+n | prof | mf | profs | prof (colloquiale) | teacher | Ma prof de français. = La mia prof di francese.
+
+## Termini di grammatica e confronto
+n | futur | m | futurs | futuro | future | Le futur simple. = Il futuro semplice.
+n | passé | m | passés | passato | past | Le passé composé. = Il passato prossimo.
+adj | composé | | | composto | compound | Un temps composé. = Un tempo composto.
+n | présent | m | présents | presente | present | Au présent. = Al presente.
+n | imparfait | m | imparfaits | imperfetto | imperfect | L'imparfait de description. = L'imperfetto descrittivo.
+n | participe | m | participes | participio | participle | Le participe passé. = Il participio passato.
+n | gérondif | m | gérondifs | gerundio (en + participio presente) | gerund | En marchant. = Camminando.
+n | impératif | m | impératifs | imperativo | imperative | À l'impératif. = All'imperativo.
+adj | négatif | | | negativo | negative | Une phrase négative. = Una frase negativa.
+adj | mieux | | | meglio | better | Je vais mieux. = Sto meglio.
+adv | mieux | | | meglio | better | Elle chante mieux que moi. = Canta meglio di me.
+adj | pire | | | peggiore, peggio | worse | C'est pire. = È peggio.
+pron | autant | | | tanto quanto (autant de, autant que) | as much | J'ai autant de travail que toi. = Ho tanto lavoro quanto te.
+
+## Parole delle regole sul genere
+n | gouvernement | m | gouvernements | governo | government | Le gouvernement a décidé. = Il governo ha deciso.
+n | garage | m | garages | garage | garage | La voiture est au garage. = La macchina è dal meccanico.
+n | page | f | pages | pagina | page | À la page dix. = A pagina dieci.
+n | image | f | images | immagine | image | Une belle image. = Una bella immagine.
+n | cage | f | cages | gabbia | cage | L'oiseau est dans la cage. = L'uccello è nella gabbia.
+n | nage | f | - | nuoto; à la nage = a nuoto | swimming | Traverser à la nage. = Attraversare a nuoto.
+n | rage | f | rages | rabbia | rage | Une colère noire, de la rage. = Una rabbia nera.
+n | tourisme | m | - | turismo | tourism | Le tourisme à Paris. = Il turismo a Parigi.
+n | réalisme | m | - | realismo | realism | Un peu de réalisme. = Un po' di realismo.
+n | journalisme | m | - | giornalismo | journalism | Il étudie le journalisme. = Studia giornalismo.
+n | chapeau | m | chapeaux | cappello | hat | Un chapeau de paille. = Un cappello di paglia.
+n | bateau | m | bateaux | barca, nave | boat | On prend le bateau. = Prendiamo la nave.
+n | peau | f | peaux | pelle | skin | La peau est sèche. = La pelle è secca.
+n | miroir | m | miroirs | specchio | mirror | Le miroir de la salle de bains. = Lo specchio del bagno.
+n | couloir | m | couloirs | corridoio | corridor | Au bout du couloir. = In fondo al corridoio.
+n | trottoir | m | trottoirs | marciapiede | pavement | Marchez sur le trottoir. = Cammina sul marciapiede.
+n | cahier | m | cahiers | quaderno | notebook | Un cahier de vocabulaire. = Un quaderno di vocaboli.
+n | leçon | f | leçons | lezione | lesson | La première leçon. = La prima lezione.
+n | façon | f | façons | modo, maniera | way | De toute façon. = In ogni caso.
+n | menu | m | menus | menù (a prezzo fisso) | set menu | Le menu du jour. = Il menù del giorno.
+n | vertu | f | vertus | virtù | virtue | La patience est une vertu. = La pazienza è una virtù.
+n | chanteur | m f. chanteuse | chanteurs | cantante | singer | Un chanteur célèbre. = Un cantante famoso.
+n | moteur | m | moteurs | motore | engine | Le moteur ne démarre pas. = Il motore non parte.
+n | bonheur | m | - | felicità | happiness | Le bonheur est simple. = La felicità è semplice.
+n | malheur | m | malheurs | sventura, disgrazia | misfortune | Quel malheur ! = Che disgrazia!
+n | honneur | m | honneurs | onore | honour | C'est un honneur. = È un onore.
+n | nation | f | nations | nazione | nation | Les Nations unies. = Le Nazioni Unite.
+n | question | f | questions | domanda, questione | question | J'ai une question. = Ho una domanda.
+n | télévision | f | télévisions | televisione | television | À la télévision. = In televisione.
+n | liberté | f | libertés | libertà | freedom | Liberté, égalité, fraternité. = Libertà, uguaglianza, fraternità.
+n | société | f | sociétés | società | society; company | Une société moderne. = Una società moderna.
+n | amitié | f | amitiés | amicizia | friendship | Une longue amitié. = Una lunga amicizia.
+n | comité | m | comités | comitato | committee | Le comité d'organisation. = Il comitato organizzatore.
+n | côté | m | côtés | lato | side | De l'autre côté. = Dall'altra parte.
+n | pâté | m | pâtés | pâté | pâté | Du pâté sur du pain. = Pâté sul pane.
+n | fourchette | f | fourchettes | forchetta | fork | Une fourchette et un couteau. = Una forchetta e un coltello.
+n | vaisselle | f | - | stoviglie; faire la vaisselle = lavare i piatti | dishes | Je fais la vaisselle. = Lavo i piatti.
+n | jeunesse | f | - | giovinezza, gioventù | youth | Dans ma jeunesse. = Da giovane.
+n | adresse | f | adresses | indirizzo | address | Quelle est ton adresse ? = Qual è il tuo indirizzo?
+n | squelette | m | squelettes | scheletro | skeleton | Le squelette d'un dinosaure. = Lo scheletro di un dinosauro.
+n | violoncelle | m | violoncelles | violoncello | cello | Elle joue du violoncelle. = Suona il violoncello.
+n | culture | f | cultures | cultura | culture | La culture française. = La cultura francese.
+n | habitude | f | habitudes | abitudine | habit | Une mauvaise habitude. = Una cattiva abitudine.
+n | prélude | m | préludes | preludio | prelude | Un prélude de Chopin. = Un preludio di Chopin.
+n | murmure | m | murmures | mormorio | murmur | Un murmure. = Un mormorio.
+n | chance | f | chances | fortuna; possibilità | luck; chance | Bonne chance ! = Buona fortuna!
+n | confiance | f | - | fiducia | trust | J'ai confiance en toi. = Ho fiducia in te.
+n | science | f | sciences | scienza | science | Les sciences naturelles. = Le scienze naturali.
+n | patience | f | - | pazienza | patience | Un peu de patience. = Un po' di pazienza.
+n | silence | m | silences | silenzio | silence | Silence, s'il vous plaît ! = Silenzio, per favore!
+n | génie | m | génies | genio | genius | C'est un génie. = È un genio.
+n | incendie | m | incendies | incendio | fire | Un incendie dans la forêt. = Un incendio nel bosco.
+n | parapluie | m | parapluies | ombrello | umbrella | Prends ton parapluie. = Prendi l'ombrello.
+n | lycée | m | lycées | liceo | high school | Mon fils est au lycée. = Mio figlio è al liceo.
+n | trophée | m | trophées | trofeo | trophy | Le trophée du vainqueur. = Il trofeo del vincitore.
+n | promenade | f | promenades | passeggiata | walk | Une promenade au bord de la mer. = Una passeggiata in riva al mare.
+n | histoire | f | histoires | storia | history; story | L'histoire de France. = La storia di Francia.
+n | stade | m | stades | stadio | stadium | Le Stade de France. = Lo Stade de France.
+n | grade | m | grades | grado | rank | Un grade militaire. = Un grado militare.
+n | domaine | m | domaines | ambito, campo; tenuta | field; estate | Dans le domaine médical. = In ambito medico.
+n | territoire | m | territoires | territorio | territory | Le territoire français. = Il territorio francese.
+n | laboratoire | m | laboratoires | laboratorio | laboratory | Un laboratoire d'analyses. = Un laboratorio di analisi.
+n | couleur | f | couleurs | colore (femminile!) | colour | Quelle couleur ? = Che colore?
+n | valeur | f | valeurs | valore | value | Des objets de valeur. = Oggetti di valore.
+n | erreur | f | erreurs | errore (femminile!) | mistake | C'est une erreur. = È un errore.
+n | chaleur | f | chaleurs | calore, caldo | heat | Quelle chaleur ! = Che caldo!
+n | douleur | f | douleurs | dolore | pain | Une douleur au dos. = Un dolore alla schiena.
+n | odeur | f | odeurs | odore | smell | Une bonne odeur. = Un buon odore.
+n | cuillère | f | cuillères | cucchiaio (femminile!) | spoon | Une cuillère à café. = Un cucchiaino.
+n | planète | f | planètes | pianeta (femminile!) | planet | La planète Terre. = Il pianeta Terra.
+n | sable | m | - | sabbia (maschile!) | sand | Le sable est chaud. = La sabbia è calda.
+n | nuage | m | nuages | nuvola (maschile!) | cloud | Il y a des nuages. = Ci sono nuvole.
+n | visage | m | visages | viso, volto | face | Un joli visage. = Un bel viso.
+n | pâte | f | pâtes | pasta (impasto); pâtes = pasta | dough | La pâte à crêpes. = La pastella per crêpes.
+n | souris | f | souris | topo; mouse | mouse | Une souris grise. = Un topo grigio.
+n | dinde | f | dindes | tacchino | turkey | La dinde de Noël. = Il tacchino di Natale.
+n | météo | f | - | meteo, previsioni del tempo | weather forecast | La météo de demain. = Il meteo di domani.
+n | vidéo | f | vidéos | video | video | Une vidéo drôle. = Un video divertente.
+n | poubelle | f | poubelles | pattumiera | bin | Mets ça à la poubelle. = Butta questo nella pattumiera.
+n | serviette | f | serviettes | tovagliolo; asciugamano | napkin; towel | Une serviette de bain. = Un asciugamano.
+n | affiche | f | affiches | manifesto, cartellone | poster | Une affiche de film. = Un manifesto cinematografico.
+n | mensonge | m | mensonges | bugia | lie | C'est un mensonge. = È una bugia.
+n | front | m | fronts | fronte | forehead | Il a de la fièvre, son front est chaud. = Ha la febbre, ha la fronte calda.
+n | chiffre | m | chiffres | cifra, numero | figure; digit | Un chiffre important. = Una cifra importante.
+n | chêne | m | chênes | quercia | oak | Un vieux chêne. = Una vecchia quercia.
+n | orteil | m | orteils | dito del piede | toe | J'ai mal à l'orteil. = Mi fa male il dito del piede.
+
+## Parole della pronuncia
+n | roue | f | roues | ruota | wheel | Une roue de vélo. = Una ruota di bicicletta.
+adj | plein | | | pieno | full | Le verre est plein. = Il bicchiere è pieno.
+v | signer | | | firmare | sign | Signez ici. = Firmi qui.
+n | poison | m | poisons | veleno | poison | Le poison du serpent. = Il veleno del serpente.
+n | liaison | f | liaisons | legamento (liaison); relazione | linking; affair | La liaison entre les mots. = Il legamento tra le parole.
+n | haricot | m | haricots | fagiolo | bean | Des haricots verts. = Fagiolini.
+n | héros | m | héros | eroe | hero | Un héros national. = Un eroe nazionale.
+n | abat-jour | m | abat-jour | paralume, abat-jour | lampshade | Un abat-jour blanc. = Un paralume bianco.
+n | cœur | m | cœurs | cuore | heart | De tout cœur. = Di tutto cuore.
+n | aspirateur | m | aspirateurs | aspirapolvere | vacuum cleaner | Passe l'aspirateur. = Passa l'aspirapolvere.
+n | facteur | m f. factrice | facteurs | postino; fattore | postman | Le facteur passe à dix heures. = Il postino passa alle dieci.
+n | acteur | m f. actrice | acteurs | attore | actor | Un acteur célèbre. = Un attore famoso.
+
+## Connettivi del prontuario
+adv | de plus | | | inoltre | moreover | De plus, c'est moins cher. = Inoltre, è più economico.
+phr | en outre | | | inoltre (formale) | furthermore | En outre, il faut signer. = Inoltre, bisogna firmare.
+adv | pourtant | | | eppure, tuttavia | yet | Il est riche ; pourtant il n'est pas heureux. = È ricco, eppure non è felice.
+adv | cependant | | | tuttavia | however | Cependant, il faut attendre. = Tuttavia bisogna aspettare.
+phr | en revanche | | | invece, al contrario | on the other hand | Lui aime le thé ; moi, en revanche, je préfère le café. = Lui ama il tè; io invece preferisco il caffè.
+phr | par contre | | | invece, però (parlato) | on the other hand | Par contre, c'est cher. = Però è caro.
+adj | riche | | | ricco | rich | Un homme riche. = Un uomo ricco.
+konj | bien que | | | sebbene (+ congiuntivo) | although | Bien qu'il pleuve, on sort. = Sebbene piova, usciamo.
+konj | même si | | | anche se | even if | Même si c'est cher. = Anche se è caro.
+prep | malgré | | | nonostante | despite | Malgré la pluie. = Nonostante la pioggia.
+konj | car | | | perché, poiché (scritto) | for; because | Je reste, car il pleut. = Resto, perché piove.
+konj | puisque | | | poiché, dato che | since | Puisque tu es là, aide-moi. = Visto che ci sei, aiutami.
+phr | grâce à | | | grazie a | thanks to | Grâce à toi. = Grazie a te.
+phr | à cause de | | | a causa di | because of | À cause de la grève. = A causa dello sciopero.
+phr | c'est pourquoi | | | per questo | that's why | C'est pourquoi je t'appelle. = Per questo ti chiamo.
+phr | par conséquent | | | di conseguenza | consequently | Par conséquent, le train est supprimé. = Di conseguenza, il treno è soppresso.
+konj | pour que | | | perché, affinché (+ congiuntivo) | so that | Je parle lentement pour que tu comprennes. = Parlo lentamente perché tu capisca.
+phr | afin de | | | al fine di | in order to | Afin de réduire les coûts. = Al fine di ridurre i costi.
+konj | afin que | | | affinché (+ congiuntivo) | so that | Afin que tout soit clair. = Affinché tutto sia chiaro.
+adv | lentement | | | lentamente | slowly | Parlez lentement. = Parli lentamente.
+konj | lorsque | | | quando (scritto) | when | Lorsque j'étais jeune. = Quando ero giovane.
+konj | pendant que | | | mentre | while | Pendant que tu dors. = Mentre dormi.
+konj | dès que | | | non appena | as soon as | Dès que j'arrive, je t'appelle. = Appena arrivo, ti chiamo.
+phr | avant de | | | prima di (+ infinito) | before | Avant de partir. = Prima di partire.
+adv | enfin | | | infine; finalmente | finally; at last | Enfin, tu es là ! = Finalmente sei qui!
+adv | finalement | | | alla fine | in the end | Finalement, on est restés. = Alla fine siamo rimasti.
+adv | bref | | | insomma | in short | Bref, c'était génial. = Insomma, è stato fantastico.
+phr | en somme | | | in sostanza | in short | En somme, tout va bien. = In sostanza, va tutto bene.
+
+## Parole degli esempi A2
+n | examen | m | examens | esame | exam | J'ai réussi l'examen. = Ho superato l'esame.
+adj | lyonnais | | | lionese | from Lyon | Un bouchon lyonnais. = Un bouchon lionese.
+n | brochet | m | brochets | luccio | pike | Une quenelle de brochet. = Una quenelle di luccio.
+n | tarte | f | tartes | crostata | tart | Une tarte aux pommes. = Una torta di mele.
+n | osier | m | - | vimini | wicker | Un panier en osier. = Un cesto di vimini.
+adj | bas | | | basso | low | Les prix sont bas. = I prezzi sono bassi.
+n | fond | m | fonds | fondo; au fond = in fondo | bottom; back | Au fond du couloir. = In fondo al corridoio.
+n | noix | f | noix | noce | walnut; nut | Je suis allergique aux noix. = Sono allergico alle noci.
+n | description | f | descriptions | descrizione | description | Une description précise. = Una descrizione precisa.
+n | phrase | f | phrases | frase | sentence | Une phrase négative. = Una frase negativa.
+v | décider | | | decidere | decide | Le gouvernement a décidé. = Il governo ha deciso.
+n | oiseau | m | oiseaux | uccello | bird | L'oiseau chante. = L'uccello canta.
+v | traverser | | | attraversare | cross | Traverser la rue. = Attraversare la strada.
+n | colère | f | colères | rabbia, collera | anger | Il est en colère. = È arrabbiato.
+n | paille | f | pailles | paglia; cannuccia | straw | Un chapeau de paille. = Un cappello di paglia.
+adj | sec | | | secco, asciutto | dry | La peau sèche. = La pelle secca.
+n | bout | m | bouts | estremità, fondo; pezzetto | end; bit | Au bout de la rue. = In fondo alla strada.
+n | vocabulaire | m | - | vocabolario, lessico | vocabulary | Le vocabulaire du marché. = Il lessico del mercato.
+adj | célèbre | | | famoso | famous | Un acteur célèbre. = Un attore famoso.
+v | démarrer | | | partire, avviarsi (motore) | start | La voiture ne démarre pas. = La macchina non parte.
+adj | uni | | | unito | united | Les Nations unies. = Le Nazioni Unite.
+n | égalité | f | égalités | uguaglianza | equality | Liberté, égalité, fraternité. = Libertà, uguaglianza, fraternità.
+n | fraternité | f | - | fraternità | fraternity | La fraternité. = La fraternità.
+adj | moderne | | | moderno | modern | Un quartier moderne. = Un quartiere moderno.
+n | organisation | f | organisations | organizzazione | organisation | L'organisation du voyage. = L'organizzazione del viaggio.
+n | couteau | m | couteaux | coltello | knife | Un couteau bien aiguisé. = Un coltello ben affilato.
+n | dinosaure | m | dinosaures | dinosauro | dinosaur | Les enfants adorent les dinosaures. = I bambini adorano i dinosauri.
+adj | naturel | | | naturale | natural | Un produit naturel. = Un prodotto naturale.
+n | forêt | f | forêts | foresta, bosco | forest | Une promenade en forêt. = Una passeggiata nel bosco.
+n | vainqueur | m | vainqueurs | vincitore | winner | Le vainqueur du match. = Il vincitore della partita.
+adj | militaire | | | militare | military | Un grade militaire. = Un grado militare.
+adj | médical | | | medico | medical | Un certificat médical. = Un certificato medico.
+n | analyse | f | analyses | analisi | analysis; test | Des analyses de sang. = Esami del sangue.
+n | objet | m | objets | oggetto | object | Les objets perdus. = Gli oggetti smarriti.
+adj | drôle | | | divertente, buffo; strano | funny; odd | Un film très drôle. = Un film molto divertente.
+n | bain | m | bains | bagno; prendre un bain = fare il bagno | bath | Une serviette de bain. = Un asciugamano da bagno.
+n | serpent | m | serpents | serpente | snake | Un serpent dans le jardin. = Un serpente in giardino.
+adj | national | | | nazionale | national | La fête nationale. = La festa nazionale.
+n | grève | f | grèves | sciopero | strike | Il y a une grève des trains. = C'è uno sciopero dei treni.
+v | réduire | | | ridurre | reduce | Réduire les coûts. = Ridurre i costi.
+n | coût | m | coûts | costo | cost | Le coût de la vie. = Il costo della vita.
+adj | clair | | | chiaro | clear; light | C'est clair ? = È chiaro?
+adj | grave | | | grave | serious | Ce n'est pas grave. = Non è grave.
+adv | ci | | | qui (ce livre-ci = questo libro qui) | here | Celui-ci. = Questo qui.
+v | recevoir | | | ricevere | receive | J'ai reçu ton message. = Ho ricevuto il tuo messaggio.
+v | vivre | | | vivere | live | J'ai vécu à Rome. = Ho vissuto a Roma.
+v | revenir | | | ritornare | come back | Je reviens tout de suite. = Torno subito.
+n | sud | m | - | sud | south | Dans le sud de la France. = Nel sud della Francia.
+n | nord | m | - | nord | north | Lille est dans le nord. = Lille è al nord.
+n | attention | f | attentions | attenzione; faire attention = fare attenzione | attention | Fais attention ! = Fai attenzione!
+v | montrer | | | mostrare | show | Je te montrerai la ville. = Ti mostrerò la città.
+adj | rapide | | | veloce | fast | Le TGV est rapide. = Il TGV è veloce.
+adj | patient | | | paziente | patient | Soyez patients. = Siate pazienti.
+n | chocolatine | f | chocolatines | pain au chocolat (sud-ovest) | chocolate croissant | Une chocolatine ! = Un pain au chocolat!
+adj | provençal | | | provenzale | Provençal | Les marchés provençaux. = I mercati provenzali.
+n | banon | m | banons | banon (formaggio di capra provenzale) | banon cheese | Un banon bien fait. = Un banon ben stagionato.
+n | herbe | f | herbes | erba; herbes de Provence = erbe di Provenza | herb; grass | Des herbes de Provence. = Erbe di Provenza.
+n | région | f | régions | regione | region | Le fromage de la région. = Il formaggio della zona.
+n | roquefort | m | roqueforts | roquefort (formaggio erborinato) | Roquefort | Une salade au roquefort. = Un'insalata al roquefort.
+v | annoncer | | | annunciare (nous annonçons) | announce | Le train est annoncé en retard. = Il treno è annunciato in ritardo.
+n | garantie | f | garanties | garanzia | guarantee | Une garantie de deux ans. = Una garanzia di due anni.
+n | formulaire | m | formulaires | modulo | form | Remplissez ce formulaire. = Compili questo modulo.
+adj | traitant | | | curante; médecin traitant = medico di base | treating | Mon médecin traitant. = Il mio medico di base.
+n | garde | f | gardes | guardia; de garde = di turno | guard; duty | La pharmacie de garde. = La farmacia di turno.
+v | s'asseoir | | | sedersi | sit down | Asseyez-vous, je vous en prie. = Si sieda, prego.
+n | recette | f | recettes | ricetta (di cucina); incasso | recipe; takings | La recette de la tarte. = La ricetta della torta.
+v | arranger | | | sistemare; andare bene (ça m'arrange) | arrange; suit | Ça ne m'arrange pas. = Non mi va bene.
+v | porter | | | portare (indosso), trasportare | wear; carry | Elle porte une robe rouge. = Indossa un vestito rosso.
+adj | précis | | | preciso | precise | Une description précise. = Una descrizione precisa.
+adj | aiguisé | | | affilato | sharp | Un couteau aiguisé. = Un coltello affilato.
+n | produit | m | produits | prodotto | product | Un produit local. = Un prodotto locale.
+n | match | m | matchs | partita | match | Le match de foot. = La partita di calcio.
+n | certificat | m | certificats | certificato | certificate | Un certificat médical. = Un certificato medico.
+n | sang | m | - | sangue | blood | Une analyse de sang. = Un esame del sangue.
+pron | celui | | | quello (celle, ceux, celles); celui-ci = questo | the one | Celui-ci ou celui-là ? = Questo o quello?
+phr | tout de suite | | | subito | right away | Je reviens tout de suite. = Torno subito.
+v | remplir | | | riempire; compilare | fill (in) | Remplissez ce formulaire. = Compili questo modulo.
+adj | local | | | locale | local | Un produit local. = Un prodotto locale.

@@ -1,0 +1,316 @@
+# Lexique B1.
+
+## Casa e affitto
+n | loyer | m | loyers | affitto (canone) | rent | Le loyer est de 850 euros. = L'affitto è di 850 euro.
+n | charges | pl | - | spese (condominiali, utenze) | service charges | Charges comprises. = Spese comprese.
+n | dépôt de garantie | m | dépôts de garantie | deposito cauzionale | deposit | Un mois de dépôt de garantie. = Un mese di deposito.
+n | caution | f | cautions | cauzione; garanzia | deposit; guarantee | Il faut payer une caution. = Bisogna pagare una cauzione.
+n | dossier | m | dossiers | dossier, pratica; schienale | file; application | Mon dossier est complet. = La mia pratica è completa.
+n | garant | m f. garante | garants | garante | guarantor | Mes parents sont mes garants. = I miei genitori sono i miei garanti.
+n | fiche de paie | f | fiches de paie | busta paga | payslip | Les trois dernières fiches de paie. = Le ultime tre buste paga.
+n | bail | m | baux | contratto d'affitto | lease | Le bail dure trois ans. = Il contratto dura tre anni.
+n | locataire | mf | locataires | inquilino | tenant | Le locataire paie le loyer. = L'inquilino paga l'affitto.
+n | propriétaire | mf | propriétaires | proprietario | owner; landlord | Le propriétaire habite à côté. = Il proprietario abita accanto.
+n | pièce | f | pièces | stanza; pezzo; moneta; pièce d'identité = documento | room; piece; coin | Un appartement de trois pièces. = Un trilocale.
+adj | lumineux | | | luminoso | bright | Un salon très lumineux. = Un soggiorno molto luminoso.
+n | studio | m | studios | monolocale | studio flat | Un studio de vingt mètres carrés. = Un monolocale di venti metri quadri.
+n | deux-pièces | m | deux-pièces | bilocale | two-room flat | Je cherche un deux-pièces. = Cerco un bilocale.
+n | mètre carré | m | mètres carrés | metro quadrato | square metre | Quarante-cinq mètres carrés. = Quarantacinque metri quadrati.
+n | électricité | f | - | elettricità | electricity | L'électricité n'est pas comprise. = L'elettricità non è compresa.
+n | chauffage | m | chauffages | riscaldamento | heating | Le chauffage est collectif. = Il riscaldamento è centralizzato.
+n | entretien | m | entretiens | manutenzione; colloquio | maintenance; interview | L'entretien de l'immeuble. = La manutenzione del palazzo.
+adj | commun | | | comune | common | Les parties communes. = Le parti comuni.
+n | partie | f | parties | parte; partita | part; game | Une partie de cartes. = Una partita a carte.
+v | constituer | | | costituire; preparare (un dossier) | make up | Constituer un dossier. = Preparare una pratica.
+n | demande | f | demandes | richiesta, domanda | request | Il y a beaucoup de demandes. = Ci sono molte richieste.
+v | tarder | | | tardare | delay | Ne tardez pas. = Non tardi.
+n | boulevard | m | boulevards | viale | boulevard | Sur le boulevard. = Sul viale.
+n | immeuble | m | immeubles | palazzo, condominio | block of flats | Un immeuble ancien. = Un palazzo antico.
+v | déménager | | | traslocare (nous déménageons) | move house | Je déménage samedi. = Trasloco sabato.
+n | déménagement | m | déménagements | trasloco | move | Le déménagement est fini. = Il trasloco è finito.
+n | meuble | m | meubles | mobile | piece of furniture | Un appartement meublé. = Un appartamento arredato.
+adj | meublé | | | arredato | furnished | Un studio meublé. = Un monolocale arredato.
+n | état des lieux | m | états des lieux | verbale di consegna dell'alloggio | inventory | On fait l'état des lieux. = Facciamo il verbale di consegna.
+n | colocation | f | colocations | appartamento condiviso | flat share | Je vis en colocation. = Vivo in un appartamento condiviso.
+n | facture | f | factures | fattura, bolletta | bill | La facture d'électricité. = La bolletta della luce.
+n | quatrième | mf | - | quarto (piano) | fourth | Au quatrième étage. = Al quarto piano.
+
+## Lavoro e carriera
+n | entretien d'embauche | m | entretiens d'embauche | colloquio di lavoro | job interview | J'ai un entretien d'embauche demain. = Domani ho un colloquio di lavoro.
+v | attirer | | | attirare | attract | Ce qui m'attire, c'est le projet. = Ciò che mi attira è il progetto.
+n | compétence | f | compétences | competenza | skill | Des compétences techniques. = Competenze tecniche.
+n | qualité | f | qualités | qualità; pregio | quality | Ta plus grande qualité. = Il tuo pregio più grande.
+n | défaut | m | défauts | difetto | flaw | Tout le monde a des défauts. = Tutti hanno dei difetti.
+n | délai | m | délais | scadenza, termine; tempo | deadline | Respecter les délais. = Rispettare le scadenze.
+v | déléguer | | | delegare (je délègue) | delegate | Il faut savoir déléguer. = Bisogna saper delegare.
+n | recrutement | m | recrutements | selezione, assunzione | recruitment | Le processus de recrutement. = Il processo di selezione.
+n | étape | f | étapes | tappa, fase | stage | La prochaine étape. = La prossima tappa.
+n | études | pl | - | studi | studies | J'ai fait des études d'ingénieur. = Ho studiato ingegneria.
+n | logiciel | m | logiciels | software | software | Une entreprise de logiciels. = Un'azienda di software.
+v | diriger | | | dirigere (nous dirigeons) | manage; lead | Elle dirige une équipe. = Dirige una squadra.
+n | équipe | f | équipes | squadra, team | team | Une équipe de huit personnes. = Una squadra di otto persone.
+n | accès | m | accès | accesso | access | L'accès à l'eau. = L'accesso all'acqua.
+n | service | m | services | servizio | service | Au service de… = Al servizio di…
+n | sens | m | sens | senso, significato; direzione | meaning; sense | Un projet qui a du sens. = Un progetto che ha senso.
+v | gérer | | | gestire (je gère) | manage | Gérer les priorités. = Gestire le priorità.
+n | priorité | f | priorités | priorità | priority | C'est ma priorité. = È la mia priorità.
+v | coordonner | | | coordinare | coordinate | Je coordonne trois équipes. = Coordino tre squadre.
+adv | davantage | | | di più | more | Je fais davantage confiance. = Mi fido di più.
+v | recontacter | | | ricontattare | contact again | Nous vous recontacterons. = La ricontatteremo.
+adj | second | | | secondo | second | Un second entretien. = Un secondo colloquio.
+n | directeur | m f. directrice | directeurs | direttore | director | La directrice de l'école. = La direttrice della scuola.
+n | ONG | f | ONG | ONG, organizzazione non governativa | NGO | Elle travaille pour une ONG. = Lavora per una ONG.
+n | coordinateur | m f. coordinatrice | coordinateurs | coordinatore | coordinator | Coordinateur de projet. = Coordinatore di progetto.
+n | projet | m | projets | progetto | project | Un nouveau projet. = Un nuovo progetto.
+adj | technique | | | tecnico | technical | Un problème technique. = Un problema tecnico.
+n | embauche | f | embauches | assunzione | hiring | Un entretien d'embauche. = Un colloquio di lavoro.
+v | embaucher | | | assumere | hire | Ils embauchent trois personnes. = Assumono tre persone.
+v | licencier | | | licenziare | dismiss | Il a été licencié. = È stato licenziato.
+n | chômage | m | - | disoccupazione; être au chômage = essere disoccupato | unemployment | Il est au chômage. = È disoccupato.
+n | CV | m | CV | curriculum | CV | Envoyez votre CV. = Invii il suo curriculum.
+n | lettre de motivation | f | lettres de motivation | lettera di presentazione | cover letter | Une lettre de motivation. = Una lettera di presentazione.
+adj | diplômé | | | diplomato, laureato | graduate | Je suis diplômé en ingénierie. = Sono laureato in ingegneria.
+n | diplôme | m | diplômes | diploma, titolo di studio | degree; diploma | Un diplôme d'ingénieur. = Una laurea in ingegneria.
+n | ingénierie | f | - | ingegneria | engineering | Diplômé en ingénierie. = Laureato in ingegneria.
+n | congé | m | congés | ferie, congedo | leave; holiday | Je suis en congé. = Sono in ferie.
+n | horaire | m | horaires | orario | timetable; hours | Des horaires flexibles. = Orari flessibili.
+n | collaborateur | m f. collaboratrice | collaborateurs | collaboratore | colleague | Mes collaborateurs. = I miei collaboratori.
+adj | professionnel | | | professionale | professional | Mon parcours professionnel. = Il mio percorso professionale.
+n | parcours | m | parcours | percorso | path; career | Un parcours original. = Un percorso originale.
+n | expérience | f | expériences | esperienza | experience | J'ai de l'expérience. = Ho esperienza.
+n | époque | f | époques | epoca, periodo | time; era | À cette époque. = A quel tempo.
+n | colloque | m | colloques | convegno | conference | Un colloque international. = Un convegno internazionale.
+n | lauréat | m f. lauréate | lauréats | vincitore (di un premio, concorso) | winner | Le lauréat du prix. = Il vincitore del premio.
+
+## Inviti e convivialità
+n | apéro | m | apéros | aperitivo (colloquiale) | pre-dinner drinks | On prend l'apéro ? = Facciamo l'aperitivo?
+n | apéritif | m | apéritifs | aperitivo | aperitif | Un apéritif avant le dîner. = Un aperitivo prima di cena.
+adj | ravi | | | felicissimo, lieto | delighted | Je suis ravi de te voir. = Sono felicissimo di vederti.
+v | installer | | | installare; s'installer = accomodarsi | install; settle | Installe-toi ! = Accomodati!
+v | servir | | | servire; se servir = servirsi | serve | Sers-toi ! = Serviti!
+phr | fait maison | | | fatto in casa | homemade | Un gâteau fait maison. = Una torta fatta in casa.
+n | boulot | m | boulots | lavoro (colloquiale) | job (informal) | Mon nouveau boulot. = Il mio nuovo lavoro.
+n | dommage | m | dommages | danno; c'est dommage = è un peccato | damage; pity | C'est dommage ! = Che peccato!
+phr | sans façon | | | no grazie, davvero (rifiuto gentile) | no thanks, really | Non merci, sans façon. = No grazie, davvero.
+n | kir | m | kirs | kir (vino bianco e cassis) | kir | Un kir, s'il te plaît. = Un kir, per favore.
+n | toast | m | toasts | crostino; brindisi | canapé; toast | Des petits toasts. = Dei crostini.
+n | rillette | f | rillettes | rillette (patè rustico) | potted meat or fish | Une rillette de sardines. = Una crema di sardine.
+n | sardine | f | sardines | sardina | sardine | Des sardines grillées. = Sardine alla griglia.
+adv | volontiers | | | volentieri | gladly | Un café ? —Volontiers ! = Un caffè? —Volentieri!
+adv | plein | | | tanto (colloquiale: il y en a plein) | loads | Il y en a plein. = Ce n'è un sacco.
+phr | quand même | | | comunque, però | still; all the same | C'est cher quand même. = È caro comunque.
+adj | différent | | | diverso | different | C'est différent. = È diverso.
+n | Bretagne | f | - | Bretagna | Brittany | On va en Bretagne. = Andiamo in Bretagna.
+phr | ça se passe bien | | | va bene (la situazione) | it's going well | Ça se passe bien au travail ? = Va bene al lavoro?
+v | se passer | | | succedere, svolgersi | happen | Qu'est-ce qui se passe ? = Che cosa succede?
+
+## Acquisti online e servizi
+n | commande | f | commandes | ordine | order | Mon numéro de commande. = Il mio numero d'ordine.
+v | commander | | | ordinare | order | J'ai commandé un canapé. = Ho ordinato un divano.
+n | livraison | f | livraisons | consegna | delivery | La livraison est gratuite. = La consegna è gratuita.
+v | livrer | | | consegnare | deliver | On vous livrera jeudi. = Le consegneremo giovedì.
+n | livreur | m f. livreuse | livreurs | corriere, fattorino | delivery person | Le livreur est passé. = È passato il corriere.
+n | colis | m | colis | pacco | parcel | J'attends un colis. = Aspetto un pacco.
+v | prévenir | | | avvisare; prevenire | warn; notify | Personne ne m'a prévenu. = Nessuno mi ha avvisato.
+v | régler | | | sistemare, risolvere; pagare (je règle) | settle; pay | Le problème est réglé. = Il problema è risolto.
+n | frais | pl | - | spese, costi | costs; fees | Les frais de livraison. = Le spese di spedizione.
+v | confirmer | | | confermare | confirm | Pouvez-vous confirmer ? = Può confermare?
+n | réclamation | f | réclamations | reclamo | complaint | Je voudrais faire une réclamation. = Vorrei fare un reclamo.
+n | canapé | m | canapés | divano; tartina | sofa; canapé | Un canapé gris. = Un divano grigio.
+n | suivi | m | suivis | monitoraggio, tracciamento | tracking; follow-up | Le suivi de commande. = Lo stato dell'ordine.
+v | taper | | | digitare; battere | type; hit | Tapez 1. = Digiti 1.
+n | conseiller | m f. conseillère | conseillers | consulente, operatore | adviser | Un conseiller clientèle. = Un operatore del servizio clienti.
+n | écoute | f | - | ascolto; à votre écoute = a sua disposizione | listening | Je suis à votre écoute. = Mi dica.
+adv | en effet | | | in effetti | indeed | En effet, il y a un retard. = In effetti c'è un ritardo.
+adj | prévu | | | previsto | planned | La livraison était prévue le 12. = La consegna era prevista per il 12.
+adj | bloqué | | | bloccato | stuck | Le colis est bloqué. = Il pacco è bloccato.
+n | entrepôt | m | entrepôts | magazzino | warehouse | Dans notre entrepôt. = Nel nostro magazzino.
+adj | sérieux | | | serio | serious | Ce n'est pas sérieux. = Non è serio.
+n | mécontentement | m | - | malcontento | dissatisfaction | Je comprends votre mécontentement. = Capisco il suo malcontento.
+adj | prioritaire | | | prioritario | priority | Une livraison prioritaire. = Una consegna prioritaria.
+adj | intégral | | | integrale | full | Un remboursement intégral. = Un rimborso integrale.
+n | geste | m | gestes | gesto | gesture | Un geste commercial. = Un gesto commerciale.
+adj | commercial | | | commerciale | commercial | Un centre commercial. = Un centro commerciale.
+n | dérangement | m | dérangements | disturbo | inconvenience | Excusez le dérangement. = Scusi il disturbo.
+v | déranger | | | disturbare (nous dérangeons) | disturb | Je ne vous dérange pas ? = Non la disturbo?
+n | bon d'achat | m | bons d'achat | buono d'acquisto | voucher | Un bon d'achat de trente euros. = Un buono di trenta euro.
+adv | tout à fait | | | assolutamente, del tutto | absolutely | C'est tout à fait possible. = È assolutamente possibile.
+phr | par écrit | | | per iscritto | in writing | Confirmez-le par écrit. = Lo confermi per iscritto.
+n | e-mail | m | e-mails | email | email | Un e-mail de confirmation. = Un'email di conferma.
+n | confirmation | f | confirmations | conferma | confirmation | J'attends la confirmation. = Aspetto la conferma.
+v | souhaiter | | | augurare; desiderare | wish | Je vous souhaite une bonne journée. = Le auguro una buona giornata.
+n | droit | m | droits | diritto; legge (come materia di studio) | right | Le droit de rétractation. = Il diritto di recesso.
+n | médiateur | m f. médiatrice | médiateurs | mediatore | mediator | Le médiateur de la consommation. = Il mediatore del consumo.
+
+## Emozioni e opinioni
+v | regretter | | | rimpiangere; dispiacersi | regret | Je regrette que tu partes. = Mi dispiace che tu parta.
+adj | surpris | | | sorpreso | surprised | Je suis surpris qu'il soit là. = Sono sorpreso che sia qui.
+adj | inquiet | | | preoccupato | worried | Je suis inquiet. = Sono preoccupato.
+adj | déçu | | | deluso | disappointed | Je suis déçu. = Sono deluso.
+adj | fier | | | fiero, orgoglioso | proud | Je suis fier de toi. = Sono fiero di te.
+adj | jaloux | | | geloso | jealous | Il est jaloux. = È geloso.
+adj | nerveux | | | nervoso | nervous | Je suis nerveux avant l'examen. = Sono nervoso prima dell'esame.
+adj | énervé | | | irritato, arrabbiato | annoyed | Il est énervé. = È irritato.
+v | s'énerver | | | innervosirsi, arrabbiarsi | get annoyed | Ne t'énerve pas ! = Non arrabbiarti!
+adj | fâché | | | arrabbiato | angry | Elle est fâchée contre moi. = È arrabbiata con me.
+n | envie | f | envies | voglia; invidia | desire; envy | J'ai envie de dormir. = Ho voglia di dormire.
+n | besoin | m | besoins | bisogno | need | J'ai besoin d'aide. = Ho bisogno di aiuto.
+v | exiger | | | esigere (nous exigeons) | demand | J'exige une réponse. = Esigo una risposta.
+v | sembler | | | sembrare | seem | Il me semble que… = Mi sembra che…
+adj | évident | | | evidente | obvious | C'est évident. = È evidente.
+adj | vrai | | | vero | true | C'est vrai. = È vero.
+adj | sûr | | | sicuro | sure; safe | Je suis sûr qu'il viendra. = Sono sicuro che verrà.
+adj | probable | | | probabile | likely | Il est probable qu'il pleuve. = È probabile che piova.
+adj | possible | | | possibile | possible | C'est possible. = È possibile.
+adj | nécessaire | | | necessario | necessary | Il est nécessaire que tu viennes. = È necessario che tu venga.
+adv | peut-être | | | forse | maybe | Peut-être qu'il viendra. = Forse verrà.
+phr | il se peut que | | | può darsi che (+ congiuntivo) | it may be that | Il se peut qu'il pleuve. = Può darsi che piova.
+konj | pourvu que | | | purché; speriamo che (+ congiuntivo) | provided; let's hope | Pourvu qu'il fasse beau ! = Speriamo che faccia bello!
+phr | si seulement | | | se solo | if only | Si seulement j'avais su ! = Se solo l'avessi saputo!
+konj | jusqu'à ce que | | | finché (+ congiuntivo) | until | Attends jusqu'à ce que je revienne. = Aspetta finché torno.
+konj | avant que | | | prima che (+ congiuntivo) | before | Avant que tu partes. = Prima che tu parta.
+konj | sans que | | | senza che (+ congiuntivo) | without | Sans que personne le sache. = Senza che nessuno lo sappia.
+konj | à condition que | | | a condizione che | provided that | À condition que tu m'aides. = A condizione che tu mi aiuti.
+konj | après que | | | dopo che (+ indicativo) | after | Après qu'il est parti. = Dopo che è partito.
+
+## Verbi B1
+v | démissionner | | | dimettersi | resign | Le ministre a démissionné. = Il ministro si è dimesso.
+v | promettre | | | promettere | promise | Je te le promets. = Te lo prometto.
+v | gagner | | | vincere; guadagnare | win; earn | Il a gagné au loto. = Ha vinto alla lotteria.
+v | accepter | | | accettare | accept | J'accepte votre offre. = Accetto la sua offerta.
+v | refuser | | | rifiutare | refuse | Il a refusé. = Ha rifiutato.
+v | oublier | | | dimenticare | forget | J'ai oublié mon portable. = Ho dimenticato il cellulare.
+v | poser | | | posare; poser une question = fare una domanda | put; ask | Je peux poser une question ? = Posso fare una domanda?
+v | partager | | | condividere (nous partageons) | share | Je partage le bureau. = Divido l'ufficio.
+v | s'occuper | | | occuparsi (s'occuper de) | take care of | Je m'occupe des enfants. = Mi occupo dei bambini.
+v | se rendre compte | | | rendersi conto | realise | Je me suis rendu compte de mon erreur. = Mi sono reso conto del mio errore.
+v | utiliser | | | usare | use | Utiliser la garantie. = Usare la garanzia.
+v | proposer | | | proporre | propose | Je vous propose une solution. = Le propongo una soluzione.
+v | continuer | | | continuare | continue | Il a continué à travailler. = Ha continuato a lavorare.
+v | apprécier | | | apprezzare | appreciate | J'apprécie ton aide. = Apprezzo il tuo aiuto.
+v | inquiéter | | | preoccupare | worry | Ça m'inquiète. = Mi preoccupa.
+v | intéresser | | | interessare | interest | L'histoire m'intéresse. = La storia mi interessa.
+v | pratiquer | | | praticare | practise | Je pratique le français. = Pratico il francese.
+v | forger | | | forgiare | forge | C'est en forgeant qu'on devient forgeron. = Sbagliando s'impara.
+n | forgeron | m | forgerons | fabbro | blacksmith | Le forgeron travaille le fer. = Il fabbro lavora il ferro.
+v | gagner du temps | | | guadagnare tempo | save time | En prenant le métro, tu gagnes du temps. = Prendendo la metro guadagni tempo.
+v | se couper | | | tagliarsi | cut oneself | Je me suis coupé. = Mi sono tagliato.
+phr | avoir du mal à | | | fare fatica a | have trouble | J'ai du mal à dormir. = Faccio fatica a dormire.
+phr | avoir besoin de | | | avere bisogno di | need | J'ai besoin de repos. = Ho bisogno di riposo.
+phr | avoir envie de | | | avere voglia di | feel like | J'ai envie d'une glace. = Ho voglia di un gelato.
+phr | avoir raison | | | avere ragione | be right | Tu as raison. = Hai ragione.
+phr | avoir tort | | | avere torto | be wrong | J'avais tort. = Avevo torto.
+phr | faire confiance | | | fidarsi (faire confiance à) | trust | Je te fais confiance. = Mi fido di te.
+
+## Negazioni ed espressioni utili
+adv | nulle part | | | da nessuna parte | nowhere | Je ne le trouve nulle part. = Non lo trovo da nessuna parte.
+pron | aucun | | | nessuno, nessun (aucune) | none; no | Je n'ai aucune idée. = Non ne ho idea.
+konj | ni | | | né | nor | Ni le thé ni le café. = Né il tè né il caffè.
+adv | toujours pas | | | ancora non | still not | Il n'est toujours pas arrivé. = Non è ancora arrivato.
+adv | pas encore | | | non ancora | not yet | Pas encore. = Non ancora.
+adv | pas du tout | | | per niente | not at all | Pas du tout. = Per niente.
+phr | au contraire | | | al contrario | on the contrary | Au contraire, j'adore ! = Al contrario, adoro!
+adv | d'ailleurs | | | del resto, tra l'altro | besides | D'ailleurs, je l'ai déjà fait. = Tra l'altro l'ho già fatto.
+adv | seulement | | | solo, soltanto | only | Seulement deux jours. = Solo due giorni.
+adv | même | | | anche, persino | even | Il a même pleuré. = Ha persino pianto.
+phr | à ta place | | | al posto tuo | in your place | À ta place, je partirais. = Al posto tuo partirei.
+phr | selon | | | secondo | according to | Selon la presse… = Secondo la stampa…
+prep | selon | | | secondo | according to | Selon moi, c'est faux. = Secondo me è falso.
+adv | plusieurs | | | parecchi, diversi | several | Plusieurs équipes. = Diverse squadre.
+pron | plusieurs | | | parecchi, diversi | several | Plusieurs sont venus. = Parecchi sono venuti.
+pron | chacun | | | ognuno (chacune) | each one | Chacun son goût. = Ognuno ha i suoi gusti.
+adj | chaque | | | ogni | each | Chaque jour. = Ogni giorno.
+adj | quelque | | | qualche (quelques) | some | Quelques minutes. = Qualche minuto.
+pron | lequel | | | il quale (laquelle, lesquels, lesquelles) | which | La raison pour laquelle… = La ragione per cui…
+pron | dont | | | di cui, il cui | of which; whose | Le film dont je parle. = Il film di cui parlo.
+pron | ce qui | | | ciò che (soggetto) | what | Ce qui me plaît. = Ciò che mi piace.
+pron | ce que | | | ciò che (oggetto) | what | Ce que je veux. = Ciò che voglio.
+
+## Società, media e ambiente
+n | presse | f | - | stampa | press | Selon la presse… = Secondo la stampa…
+n | ministre | mf | ministres | ministro | minister | Le ministre de l'Éducation. = Il ministro dell'Istruzione.
+n | président | m f. présidente | présidents | presidente | president | Le président de la République. = Il presidente della Repubblica.
+n | élection | f | élections | elezione | election | Les élections municipales. = Le elezioni comunali.
+n | loi | f | lois | legge | law | Une nouvelle loi. = Una nuova legge.
+n | environnement | m | - | ambiente | environment | Protéger l'environnement. = Proteggere l'ambiente.
+n | pollution | f | - | inquinamento | pollution | La pollution des villes. = L'inquinamento delle città.
+v | recycler | | | riciclare | recycle | On recycle le verre. = Si ricicla il vetro.
+n | déchet | m | déchets | rifiuto | waste | Trier les déchets. = Fare la raccolta differenziata.
+v | trier | | | smistare; fare la differenziata | sort | Je trie mes déchets. = Faccio la differenziata.
+n | climat | m | climats | clima | climate | Le changement climatique. = Il cambiamento climatico.
+adj | climatique | | | climatico | climate | La crise climatique. = La crisi climatica.
+n | réseau | m | réseaux | rete; réseaux sociaux = social network | network | Les réseaux sociaux. = I social network.
+adj | social | | | sociale | social | Les réseaux sociaux. = I social network.
+n | information | f | informations | informazione; les infos = il notiziario | information; news | Tu as vu les infos ? = Hai visto il tg?
+n | article | m | articles | articolo | article | Un article intéressant. = Un articolo interessante.
+n | émission | f | émissions | trasmissione; emissione | programme; emission | Une émission de radio. = Un programma radio.
+n | loto | m | - | lotto, lotteria | lottery | Gagner au loto. = Vincere alla lotteria.
+n | Montréal | m | - | Montréal | Montreal | J'aimerais vivre à Montréal. = Mi piacerebbe vivere a Montréal.
+n | Québec | m | - | Québec | Quebec | Visiter le Québec. = Visitare il Québec.
+n | Afrique | f | - | Africa | Africa | En Afrique de l'Ouest. = In Africa occidentale.
+n | ouest | m | - | ovest | west | L'Afrique de l'Ouest. = L'Africa occidentale.
+n | est | m | - | est | east | À l'est de la ville. = A est della città.
+n | Sénégal | m | - | Senegal | Senegal | Au Sénégal. = In Senegal.
+n | outil | m | outils | attrezzo, strumento | tool | C'est l'outil dont j'ai besoin. = È lo strumento che mi serve.
+n | renseignement | m | renseignements | informazione | information | Je voudrais un renseignement. = Vorrei un'informazione.
+n | repos | m | - | riposo | rest | J'ai besoin de repos. = Ho bisogno di riposo.
+n | violon | m | violons | violino | violin | Il joue du violon. = Suona il violino.
+n | guitare | f | guitares | chitarra | guitar | Elle joue de la guitare. = Suona la chitarra.
+n | piano | m | pianos | pianoforte | piano | Je joue du piano. = Suono il pianoforte.
+n | tennis | m | - | tennis | tennis | On joue au tennis. = Giochiamo a tennis.
+n | communication | f | communications | comunicazione | communication | Elle s'occupe de la communication. = Si occupa della comunicazione.
+n | glace | f | glaces | gelato; ghiaccio; specchio | ice cream; ice | Une glace à la vanille. = Un gelato alla vaniglia.
+n | goût | m | goûts | gusto, sapore | taste | Chacun son goût. = Ognuno ha i suoi gusti.
+n | poste | m | postes | posto (di lavoro); apparecchio | position; set | Un poste de coordinateur. = Un posto da coordinatore.
+
+## Parole degli esempi B1
+v | durer | | | durare | last | Le bail dure trois ans. = Il contratto dura tre anni.
+adj | collectif | | | collettivo; centralizzato | collective | Le chauffage collectif. = Il riscaldamento centralizzato.
+adj | ancien | | | antico; ex (davanti al nome) | old; former | Un immeuble ancien. = Un palazzo antico.
+v | respecter | | | rispettare | respect | Respecter les délais. = Rispettare le scadenze.
+n | processus | m | processus | processo | process | Le processus de recrutement. = Il processo di selezione.
+adj | flexible | | | flessibile | flexible | Des horaires flexibles. = Orari flessibili.
+adj | original | | | originale | original | Une idée originale. = Un'idea originale.
+adj | international | | | internazionale | international | Une ONG internationale. = Una ONG internazionale.
+n | clientèle | f | clientèles | clientela | customers | Le service clientèle. = Il servizio clienti.
+n | rétractation | f | rétractations | recesso | withdrawal | Le droit de rétractation. = Il diritto di recesso.
+n | consommation | f | consommations | consumo | consumption | La consommation d'énergie. = Il consumo di energia.
+n | réponse | f | réponses | risposta | answer | J'attends une réponse. = Aspetto una risposta.
+n | solution | f | solutions | soluzione | solution | Une bonne solution. = Una buona soluzione.
+v | pleurer | | | piangere | cry | Elle a pleuré. = Ha pianto.
+adj | faux | | | falso, sbagliato | false; wrong | C'est faux. = È sbagliato.
+n | éducation | f | - | istruzione; educazione | education | Le ministère de l'Éducation. = Il ministero dell'Istruzione.
+n | république | f | républiques | repubblica | republic | La République française. = La Repubblica francese.
+adj | municipal | | | comunale | municipal | Les élections municipales. = Le elezioni comunali.
+v | protéger | | | proteggere (je protège) | protect | Protéger la nature. = Proteggere la natura.
+n | changement | m | changements | cambiamento | change | Un grand changement. = Un grande cambiamento.
+n | crise | f | crises | crisi | crisis | La crise économique. = La crisi economica.
+n | infos | pl | - | notizie, telegiornale (colloquiale) | news | Les infos de vingt heures. = Il tg delle venti.
+n | radio | f | radios | radio | radio | J'écoute la radio. = Ascolto la radio.
+n | vanille | f | - | vaniglia | vanilla | Une glace à la vanille. = Un gelato alla vaniglia.
+adj | normal | | | normale | normal | C'est normal. = È normale.
+prep | jusqu'à | | | fino a | until; up to | Jusqu'à demain. = Fino a domani.
+adj | fort | | | forte; bravo | strong; good at | Parle fort ! = Parla forte!
+phr | voici | | | ecco (qui) | here is | Voici l'appartement. = Ecco l'appartamento.
+v | tomber | | | cadere | fall | Il est tombé en courant. = È caduto correndo.
+adv | simplement | | | semplicemente | simply | Il vit simplement. = Vive semplicemente.
+n | charge | f | charges | carico; à votre charge = a suo carico | load; responsibility | C'est à votre charge. = È a suo carico.
+prep | hors | | | fuori; hors charges = spese escluse | outside; excluding | Loyer hors charges. = Affitto spese escluse.
+n | contrat | m | contrats | contratto | contract | Un contrat de travail. = Un contratto di lavoro.
+n | fin | f | fins | fine | end | À la fin de la semaine. = Alla fine della settimana.
+n | souper | m | soupers | cena (Belgio, Svizzera, Québec) | supper | Le souper est à dix-neuf heures. = La cena è alle diciannove.
+v | présenter | | | presentare; se présenter = presentarsi | introduce | Pouvez-vous vous présenter ? = Può presentarsi?
+adj | principal | | | principale | main | Le problème principal. = Il problema principale.
+adj | faible | | | debole | weak | Mes points faibles. = I miei punti deboli.
+n | point | m | points | punto; point fort / faible = punto di forza / debole | point | Mon point fort. = Il mio punto di forza.
+n | contact | m | contacts | contatto | contact | Le contact humain. = Il contatto umano.
+adj | humain | | | umano | human | Les ressources humaines. = Le risorse umane.
+n | crème | f | crèmes | panna; crema | cream | De la crème fraîche. = Panna acida.
+n | cassis | m | - | ribes nero | blackcurrant | Crème de cassis. = Liquore di ribes nero.
+n | dépense | f | dépenses | spesa (uscita di denaro) | expense | Les dépenses du mois. = Le spese del mese.
+n | énergie | f | énergies | energia | energy | Les énergies renouvelables. = Le energie rinnovabili.
+n | ministère | m | ministères | ministero | ministry | Le ministère de la Culture. = Il ministero della Cultura.
+n | nature | f | - | natura | nature | J'aime la nature. = Amo la natura.
+adj | économique | | | economico (dell'economia) | economic | La crise économique. = La crisi economica.
+n | ressource | f | ressources | risorsa; ressources humaines = risorse umane | resource | Les ressources humaines. = Le risorse umane.
+adj | renouvelable | | | rinnovabile | renewable | L'énergie renouvelable. = L'energia rinnovabile.

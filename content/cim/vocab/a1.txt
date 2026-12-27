@@ -1,0 +1,240 @@
+# Börtar A1 — cimbro di Luserna.
+# Fonti: Istituto Cimbro / Kulturinstitut Lusérn (dizionario 2013, «Le nostre parole» 2013, notiziario
+# «Dar Fòldjo» 2019, pagina dei corsi), dizionario della scuola di Folgaria-Lavarone-Luserna (2025),
+# Wikipedia «Lingua cimbra» (sezione su Luserna), Kolmer 2010, Tomaselli, Linguistik online 130.
+# Le forme non confermate da almeno una fonte sono segnate «da verificare» nel significato.
+
+## Saluti e cortesia
+phr | i grüazte | | | ciao (saluto) | hello | I grüazte, Anna! = Ciao, Anna!
+phr | guatn tage | | | buongiorno | good day | Guatn tage! = Buongiorno!
+phr | guatn mòrgas | | | buongiorno (di mattina; anche «guatn mòrgan», da verificare) | good morning | Guatn mòrgas! = Buongiorno!
+phr | guatn abas | | | buonasera | good evening | Guatn abas! = Buonasera!
+phr | guata nacht | | | buonanotte (anche «guttanacht») | good night | Guata nacht! = Buonanotte!
+phr | bar sengaz | | | arrivederci | goodbye | Bar sengaz! = Arrivederci!
+phr | vorgèllz gott | | | grazie | thank you | Vorgèllz gott! = Grazie!
+phr | prego | | | prego | you're welcome | Vorgèllz gott! — Prego. = Grazie! — Prego.
+phr | bia steasto | | | come stai? | how are you? | Bia steasto? = Come stai?
+phr | bia steatar | | | come sta? (cortesia; da verificare) | how are you? (formal) | Bia steatar? = Come sta?
+phr | i stea gerècht | | | sto bene | I'm fine | I stea gerècht, vorgèllz gott. = Sto bene, grazie.
+phr | bia hoazto | | | come ti chiami? | what's your name? | Bia hoazto? = Come ti chiami?
+phr | i hoaz | | | mi chiamo | my name is | I hoaz Roberto. = Mi chiamo Roberto.
+phr | vo bo khisto | | | da dove vieni? | where are you from? | Un du, vo bo khisto? = E tu, da dove vieni?
+phr | biavl djar hasto | | | quanti anni hai? | how old are you? | Biavl djar hasto? = Quanti anni hai?
+phr | ja | | | sì | yes | Ja, gearn. = Sì, volentieri.
+phr | gearn | | | volentieri | gladly | Ja, gearn! = Sì, volentieri!
+phr | guate boinichtn | | | buon Natale | merry Christmas | Guate Boinichtn! = Buon Natale!
+phr | a guatz naügez djar | | | buon anno (nuovo) | happy new year | Guate Boinichtn un a guatz naügez djar! = Buon Natale e buon anno!
+phr | i halte gearn | | | ti voglio bene, ti amo (da verificare) | I love you | I halte gearn. = Ti voglio bene.
+
+## Persone e famiglia
+n | månn | m | månnen | uomo | man | Dar månn. = L'uomo.
+n | diarn | f | - | donna, ragazza (da verificare il significato preciso) | woman | Di diarn. = La donna.
+n | khinn | n | khindar | bambino | child | Z' khinn. = Il bambino.
+n | pua | m | - | ragazzo | boy | Dar pua hatt gesek in has. = Il ragazzo ha visto la lepre.
+n | måmma | f | - | mamma | mum | Moi måmma. = Mia mamma.
+n | tatta | m | - | papà | dad | Moi tatta. = Mio papà.
+n | muatar | f | - | madre | mother | Dar pua hatt gètt in libar dar muatar. = Il ragazzo ha dato il libro alla madre.
+n | pruadar | m | - | fratello | brother | Moi pruadar. = Mio fratello.
+n | nono | m | - | nonno | grandfather | Haüt ist-ta khent dar nono. = Oggi è arrivato il nonno.
+n | åmeda | f | åmede | zia | aunt | Moi åmeda. = Mia zia.
+n | alt | m | altn | avo; moine altn = i miei genitori | ancestor; parents | Moine altn. = I miei genitori.
+n | tschell | m | - | amico | friend | Moi tschell. = Il mio amico.
+n | famildja | f | - | famiglia | family | Moi famildja. = La mia famiglia.
+n | laüt | pl | - | gente, persone | people | Di laüt in lånt. = La gente del paese.
+
+## Casa, paese e vita quotidiana
+n | haus | n | - | casa | house; home | Z' haus. = La casa.
+n | schual | f | - | scuola | school | Di schual. = La scuola.
+n | birthaus | n | - | ristorante, osteria | restaurant | Z' birthaus. = Il ristorante.
+n | lånt | n | - | paese, terra | village; land | In lånt. = In paese.
+n | nåm | m | - | nome | name | Moi nåm. = Il mio nome.
+n | arbat | f | àrbatn | lavoro | work | Di arbat. = Il lavoro.
+n | vakåntza | f | - | vacanza | holiday | Moi pruadar iz gånt in vakåntza. = Mio fratello è andato in vacanza.
+n | libar | m | - | libro | book | Dar pua hatt gètt in libar dar muatar. = Il ragazzo ha dato il libro alla madre.
+n | auto | m | aute | automobile | car | An roatn taitschn auto. = Un'automobile rossa tedesca.
+n | bazzar | n | - | acqua (genere da verificare) | water | Bazzar. = Acqua.
+n | proat | n | - | pane | bread | Z' proat. = Il pane.
+n | boi | m | - | vino (genere da verificare) | wine | Boi. = Vino.
+n | djar | n | - | anno | year | I hån zbuantzkh djar. = Ho vent'anni. (da verificare)
+n | varbe | f | - | colore | colour | Moi liabarste varbe iz roat. = Il mio colore preferito è il rosso.
+n | bol | f | - | amore (genere da verificare) | love | Bol. = Amore.
+n | balt | m | - | bosco | forest | In balt. = Nel bosco.
+n | snea | m | - | neve | snow | Dar snea. = La neve.
+n | bint | m | - | vento | wind | Dar bint. = Il vento.
+n | nacht | f | - | notte | night | 'Z iz nacht. = È notte.
+n | tage | m | - | giorno (in «guatn tage») | day | Guatn tage! = Buongiorno!
+
+## Animali
+n | vuks | m | - | volpe | fox | Dar pua hatt gesek in vuks. = Il ragazzo ha visto una volpe.
+n | has | m | - | lepre | hare | In has. = Una lepre.
+n | khatz | f | - | gatto, gatta | cat | Di khatz. = Il gatto.
+n | vich | n | vichar | animale | animal | Z' vich. = L'animale.
+
+## Verbi
+v | soin | pres pin, pist, iz, soin, sait, soin; anche izz, ist (lui è) | | essere | be | I pin belesch. = Sono italiano.
+v | håm | pres hån, hast, hatt, håm, hatt, håm; pp gehatt | | avere | have | I hån zbuantzkh djar. = Ho vent'anni. (da verificare)
+v | machan | pres mach, machst, macht, machan, macht, machan; pp gemacht; machsto (fai tu?) | | fare | do; make | Bas machsto? = Che cosa fai? (da verificare)
+v | spiln | pres spil, spilst, spilt, spilen, spilt, spilen | | giocare | play | Di khindar spilen. = I bambini giocano. (da verificare)
+v | vången | pres vång, vångst, vångt, vångan, vångt, vångan | | prendere, acchiappare (da verificare) | catch | Dar vuks vångt in has. = La volpe prende la lepre. (da verificare)
+v | gian | pp gånt; gea (andiamo, in «gea=bar») | | andare | go | Dar pua iz gånt ka Trient. = Il ragazzo è andato a Trento.
+v | khemmen | pp khent; khint (diventa) | | venire; (con un nome) diventare | come; become | Haüt ist-ta khent dar nono. = Oggi è arrivato il nonno. || Lusérn khint a bèrkhstatt. = Luserna diventa un laboratorio.
+v | tüan | pp getånt; tüasto (fai tu?, da verificare) | | fare | do | Bas tüasto? = Che cosa fai? (da verificare)
+v | arbatn | pp gearbatet; arbatet (lavora); arbate (nella subordinata con azz) | | lavorare | work | Dar Mario arbatet nèt haüt. = Mario oggi non lavora.
+v | lem | pp gelebet; lebe (vivo, da verificare); zo leba | | vivere | live | I lebe in Lusérn. = Vivo a Luserna. (da verificare)
+v | reda | pp geredet | | parlare (infinito con zo: zo reda) | speak | Du hast geredet pitt mi. = Hai parlato con me.
+v | hoazan | | | chiamarsi | be called | I hoaz Roberto. = Mi chiamo Roberto.
+v | steana | | | stare (I stea = sto) (infinito da verificare) | stand; be | I stea gerècht. = Sto bene.
+v | sega | pp gesek | | vedere (infinito da verificare) | see | Dar pua hatt gesek in has. = Il ragazzo ha visto la lepre.
+v | gem | pp gètt | | dare | give | Dar pua hatt gètt in libar dar muatar. = Il ragazzo ha dato il libro alla madre.
+v | trinkhan | trinkh (bevo, da verificare) | | bere | drink | I trinkh bazzar. = Bevo acqua. (da verificare)
+v | lirnen | lirn (imparo, da verificare); zo lirna | | imparare | learn | Zo lirna di zimbarzung. = Per imparare la lingua cimbra.
+v | schraim | zo schraiba | | scrivere | write | Zo schraiba. = Scrivere (con zo).
+v | bizzan | boaz (so) | | sapere | know | I boaz. = Lo so.
+v | hoffen | hoff (spero) | | sperare | hope | I hoff. = Spero.
+v | gloabm | gloabe (credo), gloabet (crede) | | credere (I gloabe) (infinito da verificare) | believe | I gloabe azz… = Credo che…
+v | höarn | | | sentire, udire | hear | Zo höara. = Sentire (con zo).
+v | auzkhemmen | pp auzkhent | | uscire | go out | Bildo auzkhemmen pitt miar hoint? = Vuoi uscire con me stasera?
+v | bölln | pres bil, billst, bill, bölln, böllt, bölln; bildo (vuoi tu?) | | volere | want | Bildo auzkhemmen? = Vuoi uscire?
+v | mang | pres mage, magst, mage, mang, mak, mang | | potere | can; may | Dar mage vinzarn. = Lui può vincere.
+v | muchan | pres moch, mochst, mocht, mochan, mocht, mochan | | dovere | must | I moch arbatn. = Devo lavorare. (da verificare)
+v | schölln | pres schöll, schöllst, schöllt, schölln, schöllt, schölln | | dovere (morale), avere da | shall | Bas schöll i tüan? = Che cosa devo fare? (da verificare)
+v | tarfan | pres tarf, tarfst, tarft, tarfan, tarft, tarfan | | avere bisogno di, dovere | need | Aniaglaz khinn tarft soin geschützt. = Ogni bambino deve essere protetto.
+v | khånen | pres khån, khånst, khånt, khånen, khånt, khånen | | sapere (fare), essere capace | be able | I khån reda zimbrisch. = So parlare cimbro. (da verificare)
+v | vinzarn | | | vincere | win | Dar mage vinzarn. = Lui può vincere.
+
+## Aggettivi e colori
+adj | groaz | | | grande | big | Groaz. = Grande.
+adj | roat | | | rosso | red | An roatn auto. = Un'automobile rossa.
+adj | baiz | | | bianco | white | Baiz. = Bianco.
+adj | sbartz | | | nero | black | Sbartz. = Nero.
+adj | plabe | | | blu | blue | Plabe. = Blu.
+adj | liachte plabe | | | azzurro | light blue | Liachte plabe. = Azzurro.
+adj | grümma | | | verde | green | Grümma. = Verde.
+adj | gel | | | giallo | yellow | Gel. = Giallo.
+adj | aråntschat | | | arancione | orange | Aråntschat. = Arancione.
+adj | viòlat | | | viola | purple | Viòlat. = Viola.
+adj | ròsat | | | rosa | pink | Ròsat. = Rosa.
+adj | liabarste | | | preferito | favourite | Moi liabarste varbe. = Il mio colore preferito.
+adj | gerècht | | | bene, giusto | well; right | I stea gerècht. = Sto bene.
+adj | belesch | | | italiano | Italian | I pin belesch. = Sono italiano.
+adj | taitsch | | | tedesco | German | An taitschn auto. = Un'auto tedesca.
+adj | zimbrisch | | | cimbro | Cimbrian | I lirn zimbrisch. = Imparo il cimbro. (da verificare)
+adj | naüge | | | nuovo (a guatz naügez djar) | new | A guatz naügez djar! = Buon anno nuovo!
+adj | guat | | | buono | good | Guatn tage! = Buongiorno!
+
+## Parole funzionali
+pron | i | | | io | I | I pin belesch. = Sono italiano.
+pron | du | | | tu | you | Un du? = E tu?
+pron | er | | | lui | he | Er hatt gesek in has. = Lui ha visto la lepre.
+pron | si | | | lei | she | Si. = Lei.
+pron | iz | | | esso (neutro; anche 'z) | it | 'Z iz nacht. = È notte.
+pron | biar | | | noi | we | Az be biar. = Come noi.
+pron | iar | | | voi | you (pl.) | Iar sait. = Voi siete.
+pron | se | | | loro | they | Se soin. = Loro sono.
+pron | moi | moine, moinen | | mio, mia (plurale moine) | my | Moi tschell. = Il mio amico.
+pron | doi | doine, doinen | | tuo, tua | your | Doi liabarste varbe. = Il tuo colore preferito.
+pron | soi | | | suo | his | Soi bintar slaf. = Il suo sonno invernale.
+pron | ünsar | ünsarne, ünsarn | | nostro | our | Ünsarne kürs. = I nostri corsi.
+pron | aür | | | vostro | your (pl.) | Aür. = Vostro.
+pron | miar | | | me, a me (dativo) | me | Pitt miar. = Con me.
+pron | mi | | | me (accusativo) | me | Pitt mi. = Con me.
+pron | bas | | | che cosa | what | Bas machsto? = Che cosa fai?
+pron | ber | | | chi | who | Ber iz khent? = Chi è arrivato?
+pron | bela | | | quale | which | Bela iz doi liabarste varbe? = Qual è il tuo colore preferito?
+art | dar | | | il (maschile); alla (dativo femminile) | the | Dar månn. = L'uomo.
+art | di | | | la (femminile); i, le (plurale) | the | Di diarn. = La donna.
+art | z' | | | il, lo (neutro; anche 'z) | the | Z' khinn. = Il bambino.
+art | in | | | il (maschile dat./acc.); un (maschile acc.) | the; a | Er hatt gesek in has. = Ha visto la lepre.
+art | a | | | un, una | a | A guatz naügez djar. = Un buon anno nuovo.
+art | an | | | un (accusativo, con aggettivo) | a | An roatn auto. = Un'auto rossa.
+adv | bia | | | come | how | Bia steasto? = Come stai?
+adv | bo | | | dove | where | Vo bo khisto? = Da dove vieni?
+adv | benn | | | quando | when | Benn izz=ar gerift? = Quando è arrivato?
+adv | biavl | | | quanto, quanti | how much; how many | Biavl djar hasto? = Quanti anni hai?
+adv | nèt | | | non | not | Dar Mario arbatet nèt haüt. = Mario oggi non lavora.
+adv | haüt | | | oggi | today | Haüt. = Oggi.
+adv | gestarn | | | ieri | yesterday | Gestarn. = Ieri.
+adv | morng | | | domani | tomorrow | Morng. = Domani.
+adv | hoint | | | stasera, stanotte | tonight | Bildo auzkhemmen pitt miar hoint? = Vuoi uscire con me stasera?
+adv | dena | | | poi, dopo | then | Dena gea=bar ka Tria. = Poi andiamo a Trento.
+adv | recht | | | a destra | right | Recht. = A destra.
+adv | tschenk | | | a sinistra | left | Tschenk. = A sinistra.
+prep | pitt | | | con | with | Pitt miar. = Con me.
+prep | vo | | | da, di | from; of | Vo bo khisto? = Da dove vieni?
+prep | ka | | | a (verso un luogo) | to | Ka Trient. = A Trento.
+prep | zo | | | (davanti all'infinito in -a) per, da | to | Zo lirna. = Per imparare.
+konj | un | | | e | and | Un du? = E tu?
+konj | azz | az, azzta | | che (subordinata; anche az, azzta) | that | I gloabe azz… = Credo che…
+konj | ke | | | che | that | Moi tschell gloabet ke dar mage vinzarn. = Il mio amico crede che lui possa vincere.
+konj | umbròmm | | | perché | because | Umbròmm. = Perché.
+konj | balda | | | quando | when | Balda di khatz vélt… = Quando manca il gatto…
+
+## Numeri
+num | zèro | | | zero | zero | Zèro. = Zero.
+num | ummaz | | | uno | one | Ummaz. = Uno.
+num | zboa | | | due | two | Zboa. = Due.
+num | drai | | | tre | three | Drai. = Tre.
+num | viare | | | quattro | four | Viare. = Quattro.
+num | vünve | | | cinque | five | Vünve. = Cinque.
+num | sèkse | | | sei | six | Sèkse. = Sei.
+num | sìbane | | | sette | seven | Sìbane. = Sette.
+num | achte | acht | | otto (attributivo: acht) | eight | Achte. = Otto.
+num | noüne | | | nove | nine | Noüne. = Nove.
+num | zene | | | dieci | ten | Zene. = Dieci.
+num | uleve | | | undici | eleven | Uleve. = Undici.
+num | zbölve | | | dodici | twelve | Zbölve. = Dodici.
+num | draitzane | | | tredici | thirteen | Draitzane. = Tredici.
+num | viartzane | | | quattordici | fourteen | Viartzane. = Quattordici.
+num | vüchtzane | | | quindici | fifteen | Vüchtzane. = Quindici.
+num | sèchtzane | | | sedici | sixteen | Sèchtzane. = Sedici.
+num | sintzane | | | diciassette | seventeen | Sintzane. = Diciassette.
+num | achtzane | achtza | | diciotto (attributivo: achtza) | eighteen | Achtzane. = Diciotto.
+num | noüntzane | | | diciannove | nineteen | Noüntzane. = Diciannove.
+num | zbuantzkh | | | venti (grafia da verificare: zbuantzenkh) | twenty | Zbuantzkh. = Venti.
+num | achtzekh | | | ottanta | eighty | Achtzekh. = Ottanta.
+
+## Mesi e stagioni
+n | djènnar | m | - | gennaio | January | Djènnar. = Gennaio.
+n | febràro | m | - | febbraio | February | Febràro. = Febbraio.
+n | martzo | m | - | marzo | March | Martzo. = Marzo.
+n | abrél | m ostermånat | - | aprile (anche ostermånat) | April | Abrél. = Aprile.
+n | madjo | m | - | maggio | May | Madjo. = Maggio.
+n | sunjo | m | - | giugno | June | Sunjo. = Giugno.
+n | ludjo | m | - | luglio | July | Ludjo. = Luglio.
+n | agósto | m | - | agosto | August | Agósto. = Agosto.
+n | setembre | m herbestmånat | - | settembre (anche herbestmånat) | September | Setembre. = Settembre.
+n | otóbre | m bimmat | - | ottobre (anche bimmat) | October | Otóbre. = Ottobre.
+n | novembre | m bintmånat | - | novembre (anche bintmånat) | November | Novembre. = Novembre.
+n | ditzémbre | m kristmånat | - | dicembre (anche kristmånat) | December | Ditzémbre. = Dicembre.
+n | bintar | m | - | inverno | winter | Dar bintar. = L'inverno.
+n | långez | m | - | primavera | spring | Dar långez. = La primavera.
+n | summar | m | - | estate | summer | Dar summar. = L'estate.
+n | herbest | m | - | autunno | autumn | Dar herbest. = L'autunno.
+n | sunta | m | - | domenica (genere da verificare) | Sunday | Sunta. = Domenica.
+n | menta | m | - | lunedì (genere da verificare) | Monday | Menta. = Lunedì.
+n | erta | m | - | martedì (genere da verificare) | Tuesday | Erta. = Martedì.
+n | finzta | m | - | giovedì (genere da verificare) | Thursday | Finzta. = Giovedì.
+
+## Altre parole dalle fonti
+pron | ar | | | lui (attaccato al verbo: hatt=ar, izz=ar) | he (clitic) | Gestarn hatt=ar gesek in has. = Ieri lui ha visto la lepre.
+pron | bar | | | noi (attaccato al verbo: gea=bar) | we (clitic) | Dena gea=bar ka Tria. = Poi andiamo a Trento.
+pron | dise | | | questi, queste | these | Dise kürs. = Questi corsi.
+pron | aniaglaz | | | ogni (neutro) | every | Aniaglaz khinn. = Ogni bambino.
+x | gerift | | | arrivato (participio; infinito da verificare) | arrived | Benn izz=ar gerift? = Quando è arrivato?
+x | augilekk | | | ideato, impostato (participio) | designed | Dise kürs soin khent augilekk. = Questi corsi sono stati ideati.
+x | geschützt | | | protetto (participio) | protected | Aniaglaz khinn tarft soin geschützt. = Ogni bambino deve essere protetto.
+x | ta | | | lì, ci (attaccato al verbo: ist-ta) | there | Haüt ist-ta khent dar nono. = Oggi è arrivato il nonno.
+phr | az be biar | | | come noi | like us | Zo reda az be biar. = Parlare come noi.
+n | zimbarzung | f | - | lingua cimbra | Cimbrian language | Zo lirna di zimbarzung. = Per imparare la lingua cimbra.
+n | kurs | m | kürs | corso (singolare da verificare) | course | Ünsarne kürs. = I nostri corsi.
+n | slaf | m | - | sonno | sleep | Soi bintar slaf. = Il suo sonno invernale.
+n | rast | m | - | riposo | rest | Dar snea iz dar rast vodar natùr. = La neve è il riposo della natura.
+n | natùr | f | - | natura | nature | Vodar natùr. = Della natura.
+n | pensìar | m | pensìarn | pensiero | thought | Åna pensìarn. = Senza pensieri.
+n | bèrkhstatt | f | - | laboratorio, officina | workshop | A bèrkhstatt. = Un laboratorio.
+n | idee | f | - | idee (plurale; dal notiziario) | ideas | Boda loavan idee. = Dove corrono le idee.
+prep | vodar | | | della, del (vo + dar) | of the | Dar rast vodar natùr. = Il riposo della natura.
+prep | åna | | | senza | without | Åna pensìarn. = Senza pensieri.
+konj | boda | | | dove, che (relativo) | where; that | Boda loavan idee. = Dove corrono le idee.
+v | loavan | | | correre | run | Boda loavan idee. = Dove corrono le idee.
+v | vèln | vélt (manca) | | mancare (infinito da verificare) | be missing | Balda di khatz vélt… = Quando manca il gatto…

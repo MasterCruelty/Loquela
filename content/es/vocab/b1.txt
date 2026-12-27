@@ -1,0 +1,341 @@
+# Léxico B1.
+
+## Casa e affitto
+n | inquilino | m f. inquilina | inquilinos | inquilino | tenant | El inquilino paga la luz. = L'inquilino paga la luce.
+n | propietario | m f. propietaria | propietarios | proprietario | owner; landlord | El propietario vive en el mismo edificio. = Il proprietario abita nello stesso palazzo.
+n | fianza | f | fianzas | deposito cauzionale; cauzione | deposit | Hay que dejar un mes de fianza. = Bisogna lasciare un mese di deposito.
+n | contrato | m | contratos | contratto | contract | Firmamos el contrato mañana. = Firmiamo il contratto domani.
+n | gasto | m | gastos | spesa; gastos = spese (condominio, utenze) | expense | Los gastos no están incluidos. = Le spese non sono incluse.
+n | mensualidad | f | mensualidades | mensilità, rata mensile | monthly payment | Dos mensualidades por adelantado. = Due mensilità anticipate.
+adv | por adelantado | | | in anticipo (pagamento) | in advance | Se paga por adelantado. = Si paga in anticipo.
+adj | luminoso | | | luminoso | bright | El salón es muy luminoso. = Il soggiorno è molto luminoso.
+adj | exterior | | | esterno; che dà sulla strada | exterior; street-facing | Un piso exterior. = Un appartamento che dà sulla strada.
+adj | interior | | | interno; che dà sul cortile | interior | Un piso interior y tranquilo. = Un appartamento interno e tranquillo.
+n | comunidad | f | comunidades | comunità; condominio (comunidad de vecinos) | community; residents' association | La comunidad está incluida. = Le spese condominiali sono incluse.
+n | temporada | f | temporadas | stagione, periodo; de temporada = temporaneo | season | Un contrato de temporada. = Un contratto transitorio.
+n | metro cuadrado | m | metros cuadrados | metro quadrato | square metre | Tiene sesenta metros cuadrados. = Ha sessanta metri quadrati.
+n | mudanza | f | mudanzas | trasloco | move | La mudanza es el sábado. = Il trasloco è sabato.
+n | vecindario | m | vecindarios | vicinato | neighbourhood | Un vecindario muy agradable. = Un vicinato molto piacevole.
+
+## Lavoro e carriera
+n | entrevista de trabajo | f | entrevistas de trabajo | colloquio di lavoro | job interview | Mañana tengo una entrevista de trabajo. = Domani ho un colloquio di lavoro.
+n | trayectoria | f | trayectorias | percorso, carriera | career path | Una trayectoria brillante. = Una carriera brillante.
+n | puesto | m | puestos | posto (di lavoro); bancarella | position; stall | Me han ofrecido un puesto. = Mi hanno offerto un posto.
+n | salario | m | salarios | salario | wage | El salario mínimo ha subido. = Il salario minimo è aumentato.
+n | experiencia | f | experiencias | esperienza | experience | Tengo experiencia en ventas. = Ho esperienza nelle vendite.
+n | teletrabajo | m | - | lavoro da remoto, smart working | remote work | Dos días de teletrabajo. = Due giorni di smart working.
+n | logro | m | logros | risultato, successo | achievement | Es mi mayor logro. = È il mio risultato più importante.
+n | defecto | m | defectos | difetto | flaw | Todos tenemos defectos. = Tutti abbiamo dei difetti.
+v | aportar | | | apportare, contribuire | contribute | ¿Qué puedes aportar a la empresa? = Che cosa puoi apportare all'azienda?
+n | jefe de proyecto | m f. jefa de proyecto | jefes de proyecto | project manager | project manager | Soy jefe de proyecto. = Sono project manager.
+n | consultora | f | consultoras | società di consulenza | consultancy | Trabajé en una consultora. = Ho lavorato in una società di consulenza.
+n | currículum | m | currículums | curriculum | CV | Envíe su currículum. = Invii il suo curriculum.
+v | contratar | | | assumere | hire | Han contratado a diez personas. = Hanno assunto dieci persone.
+v | despedir | | | licenziare; salutare (despedirse) | fire; say goodbye | Lo despidieron ayer. = Lo hanno licenziato ieri.
+n | paro | m | - | disoccupazione; estar en paro = essere disoccupato | unemployment | Estuvo en paro un año. = È stato disoccupato un anno.
+n | jornada | f | jornadas | giornata lavorativa; orario | working day | Trabajo a jornada completa. = Lavoro a tempo pieno.
+n | media jornada | f | - | part-time | part-time | Busco un trabajo de media jornada. = Cerco un lavoro part-time.
+v | coordinar | | | coordinare | coordinate | Coordino un equipo de doce personas. = Coordino una squadra di dodici persone.
+v | lanzar | | | lanciare | launch; throw | Lanzamos una nueva aplicación. = Abbiamo lanciato una nuova applicazione.
+n | aplicación | f | aplicaciones | applicazione, app | app; application | Descarga la aplicación. = Scarica l'app.
+adj | perfeccionista | | | perfezionista | perfectionist | Soy un poco perfeccionista. = Sono un po' perfezionista.
+v | delegar | | | delegare | delegate | Hay que aprender a delegar. = Bisogna imparare a delegare.
+v | confiar | | | fidarsi; affidare (confío) | trust | Confío en mi equipo. = Mi fido della mia squadra.
+n | entorno | m | entornos | ambiente, contesto | environment | Un entorno internacional. = Un ambiente internazionale.
+n | gestión | f | gestiones | gestione; pratica | management; procedure | Gestión de equipos. = Gestione di squadre.
+adj | profesional | | | professionale; professionista | professional | Experiencia profesional. = Esperienza professionale.
+v | tutear | | | dare del tu | address as tú | ¿Nos tuteamos? = Ci diamo del tu?
+n | plazo | m | plazos | scadenza; termine; a plazos = a rate | deadline; instalment | El plazo termina el viernes. = La scadenza è venerdì.
+n | ingeniería | f | ingenierías | ingegneria | engineering | Estudié Ingeniería. = Ho studiato ingegneria.
+adj | licenciado | | | laureato | graduate | Soy licenciado en Derecho. = Sono laureato in Giurisprudenza.
+n | carrera | f | carreras | corso di laurea; carriera; corsa | degree; career; race | Terminé la carrera en 2015. = Ho finito l'università nel 2015.
+n | ventas | f | - | vendite | sales | Trabajo en ventas. = Lavoro nelle vendite.
+n | huelga | f | huelgas | sciopero | strike | Mañana hay huelga de metro. = Domani c'è sciopero della metro.
+
+## Banca e soldi
+n | cuenta corriente | f | cuentas corrientes | conto corrente | current account | Quería abrir una cuenta corriente. = Vorrei aprire un conto corrente.
+n | comisión | f | comisiones | commissione | fee; commission | Una cuenta sin comisiones. = Un conto senza commissioni.
+n | nómina | f | nóminas | busta paga, stipendio | payslip; salary | Domicilio la nómina. = Faccio accreditare lo stipendio.
+v | domiciliar | | | domiciliare (un pagamento), accreditare | set up direct debit | He domiciliado los recibos. = Ho domiciliato le bollette.
+n | transferencia | f | transferencias | bonifico | bank transfer | Te hago una transferencia. = Ti faccio un bonifico.
+n | cajero | m f. cajera | cajeros | bancomat (cajero automático); cassiere | cash machine; cashier | Saco dinero del cajero. = Prelevo al bancomat.
+v | sacar | | | tirare fuori; prelevare; prendere (voto, foto) | take out | Voy a sacar dinero. = Vado a prelevare.
+v | firmar | | | firmare | sign | Firme aquí, por favor. = Firmi qui, per favore.
+n | sucursal | f | sucursales | filiale | branch | La sucursal abre a las ocho y media. = La filiale apre alle otto e mezza.
+n | NIE | m | - | numero di identificazione per stranieri | foreigner ID number | Para trabajar necesitas el NIE. = Per lavorare ti serve il NIE.
+n | recibo | m | recibos | ricevuta; bolletta | receipt; bill | El recibo del gas. = La bolletta del gas.
+n | débito | m | débitos | debito | debit | Una tarjeta de débito. = Una carta di debito.
+n | crédito | m | créditos | credito | credit | Pago con tarjeta de crédito. = Pago con la carta di credito.
+adj | gratuito | | | gratuito | free | La tarjeta es gratuita. = La carta è gratuita.
+n | coste | m | costes | costo | cost | ¿Tiene algún coste? = Ha qualche costo?
+v | ahorrar | | | risparmiare | save | Ahorro un poco cada mes. = Risparmio un po' ogni mese.
+v | gastar | | | spendere; consumare | spend | Gasto demasiado en ropa. = Spendo troppo in vestiti.
+n | préstamo | m | préstamos | prestito | loan | He pedido un préstamo. = Ho chiesto un prestito.
+n | hipoteca | f | hipotecas | mutuo | mortgage | Pagamos la hipoteca cada mes. = Paghiamo il mutuo ogni mese.
+v | deber | | | dovere; essere in debito | must; owe | Te debo diez euros. = Ti devo dieci euro.
+n | deuda | f | deudas | debito | debt | No tengo deudas. = Non ho debiti.
+v | activar | | | attivare | activate | Active la tarjeta en la aplicación. = Attivi la carta nell'app.
+n | PIN | m | - | PIN | PIN | No olvides el PIN. = Non dimenticare il PIN.
+n | SMS | m | - | SMS | text message | Te mando un SMS. = Ti mando un SMS.
+n | Unión Europea | f | - | Unione Europea | European Union | España es parte de la Unión Europea. = La Spagna fa parte dell'Unione Europea.
+n | Bizum | m | - | Bizum (pagamento istantaneo tra privati) | Bizum | Te hago un Bizum. = Ti mando i soldi con Bizum.
+
+## Viaggi e problemi
+n | escala | f | escalas | scalo; scala (musicale, di misura) | stopover; scale | Un vuelo con escala en Madrid. = Un volo con scalo a Madrid.
+n | etiqueta | f | etiquetas | etichetta | label; tag | La etiqueta del equipaje. = L'etichetta del bagaglio.
+n | tarjeta de embarque | f | tarjetas de embarque | carta d'imbarco | boarding pass | Enseñe la tarjeta de embarque. = Mostri la carta d'imbarco.
+v | rellenar | | | compilare; riempire | fill in | Rellene el formulario. = Compili il modulo.
+n | formulario | m | formularios | modulo | form | Un formulario de reclamación. = Un modulo di reclamo.
+v | aparecer | | | apparire, comparire (aparezco) | appear; turn up | Ya ha aparecido la maleta. = La valigia è ricomparsa.
+v | reembolsar | | | rimborsare | refund | Le reembolsaremos los gastos. = Le rimborseremo le spese.
+n | reembolso | m | reembolsos | rimborso | refund | Quiero el reembolso. = Voglio il rimborso.
+n | tique | m | tiques | scontrino, biglietto | receipt; ticket | Guarde los tiques. = Conservi gli scontrini.
+n | rueda | f | ruedas | ruota | wheel | Una maleta con ruedas. = Una valigia con le ruote.
+adj | mediano | | | medio, di media grandezza | medium-sized | Una maleta mediana. = Una valigia media.
+adj | rígido | | | rigido | rigid | Una maleta rígida. = Una valigia rigida.
+n | lazo | m | lazos | nastro, fiocco; legame | ribbon; bond | Un lazo rojo. = Un fiocco rosso.
+n | asa | f | asas | manico, maniglia (el asa) | handle | El asa está rota. = Il manico è rotto.
+adj | oscuro | | | scuro | dark | Azul oscuro. = Blu scuro.
+adj | claro | | | chiaro; ¡claro! = certo! | light; clear | Verde claro. = Verde chiaro.
+n | valor | m | valores | valore; coraggio | value; courage | Objetos de valor. = Oggetti di valore.
+n | ordenador portátil | m | ordenadores portátiles | computer portatile | laptop | Llevo el ordenador portátil. = Porto il portatile.
+adj | imprescindible | | | indispensabile | essential | Lo imprescindible. = Lo stretto necessario.
+n | referencia | f | referencias | riferimento | reference | Un número de referencia. = Un numero di pratica.
+v | consultar | | | consultare, controllare | consult; check | Consulte el estado en la web. = Controlli lo stato sul sito.
+n | código | m | códigos | codice | code | Introduzca el código. = Inserisca il codice.
+adv | seguramente | | | probabilmente | probably | Seguramente llegará mañana. = Probabilmente arriverà domani.
+adv | directamente | | | direttamente | directly | Va directamente al hotel. = Va direttamente in albergo.
+v | facturar | | | imbarcare (bagaglio); fatturare | check in (luggage) | Quiero facturar esta maleta. = Voglio imbarcare questa valigia.
+n | aduana | f | aduanas | dogana | customs | Pasar la aduana. = Passare la dogana.
+v | cancelar | | | cancellare, annullare | cancel | Han cancelado el vuelo. = Hanno cancellato il volo.
+
+## Inviti, emozioni e relazioni
+n | invitado | m f. invitada | invitados | invitato | guest | Hay veinte invitados. = Ci sono venti invitati.
+v | hacer falta | | | servire, essere necessario | be needed | No hace falta. = Non serve.
+v | molestarse | | | disturbarsi; offendersi | bother; take offence | No te molestes. = Non disturbarti.
+n | enhorabuena | f | enhorabuenas | congratulazioni (per un successo) | congratulations | ¡Enhorabuena por el nuevo trabajo! = Congratulazioni per il nuovo lavoro!
+n | felicidades | f | - | auguri (compleanno, feste) | congratulations; happy birthday | ¡Felicidades! = Auguri!
+n | salmorejo | m | salmorejos | salmorejo (crema fredda di pomodoro e pane) | salmorejo | El salmorejo es de Córdoba. = Il salmorejo è di Cordova.
+n | horno | m | hornos | forno | oven | Pescado al horno. = Pesce al forno.
+n | secreto | m | secretos | segreto | secret | ¿Cuál es el secreto? = Qual è il segreto?
+v | alegrarse | | | rallegrarsi, essere contento (me alegro de que…) | be glad | Me alegro de verte. = Sono contento di vederti.
+v | alegrar | | | rallegrare (me alegra que… = mi fa piacere che) | make happy | Me alegra que estés aquí. = Mi fa piacere che tu sia qui.
+n | pena | f | penas | pena; ¡qué pena! = che peccato! | pity; sorrow | Es una pena que no vengas. = È un peccato che tu non venga.
+n | sobremesa | f | sobremesas | chiacchierata a tavola dopo il pasto | after-meal chat | Una sobremesa muy larga. = Una lunga chiacchierata dopo pranzo.
+n | dulce | m | dulces | dolce, dolcetto | sweet | Te he traído unos dulces. = Ti ho portato dei dolcetti.
+v | preocupar | | | preoccupare (me preocupa que…) | worry | Me preocupa tu salud. = Mi preoccupa la tua salute.
+v | sorprender | | | sorprendere | surprise | Me sorprende que no lo sepas. = Mi sorprende che tu non lo sappia.
+n | miedo | m | miedos | paura; tener miedo = avere paura | fear | Tengo miedo de que se enfade. = Ho paura che si arrabbi.
+v | enfadarse | | | arrabbiarsi | get angry | No te enfades. = Non arrabbiarti.
+adj | orgulloso | | | orgoglioso; superbo (ser orgulloso) | proud | Estoy orgulloso de ti. = Sono orgoglioso di te.
+adj | celoso | | | geloso | jealous | Es muy celoso. = È molto geloso.
+n | celos | m | - | gelosia (sempre plurale) | jealousy | Tiene celos. = È geloso.
+adj | agradecido | | | grato, riconoscente | grateful | Te estoy muy agradecido. = Ti sono molto grato.
+v | agradecer | | | ringraziare (agradezco) | thank | Te agradezco la ayuda. = Ti ringrazio dell'aiuto.
+adj | desconfiado | | | diffidente | distrustful | Es una persona desconfiada. = È una persona diffidente.
+adj | egoísta | | | egoista | selfish | No seas egoísta. = Non essere egoista.
+adj | sensible | | | sensibile (falso amico: sensato = sensato) | sensitive | Es muy sensible. = È molto sensibile.
+adj | avergonzado | | | imbarazzato, vergognoso | embarrassed | Estoy avergonzado. = Sono imbarazzato.
+v | echar de menos | | | sentire la mancanza di | miss | Te echo de menos. = Mi manchi.
+n | pareja | f | parejas | coppia; partner | couple; partner | Vivo con mi pareja. = Vivo con il mio partner.
+v | separarse | | | separarsi | separate | Mis padres se separaron. = I miei genitori si sono separati.
+v | discutir | | | litigare; discutere | argue; discuss | Discutimos por tonterías. = Litighiamo per sciocchezze.
+n | tontería | f | tonterías | sciocchezza | nonsense | No digas tonterías. = Non dire sciocchezze.
+v | llevarse bien | | | andare d'accordo | get on well | Me llevo bien con mi jefe. = Vado d'accordo con il mio capo.
+v | tener en cuenta | | | tenere conto di | take into account | Hay que tenerlo en cuenta. = Bisogna tenerne conto.
+v | darse cuenta | | | rendersi conto | realise | No me di cuenta. = Non me ne sono accorto.
+n | sobrino | m f. sobrina | sobrinos | nipote (di zii) | nephew | Mi sobrino tiene seis años. = Mio nipote ha sei anni.
+n | primo | m f. prima | primos | cugino | cousin | Mi prima vive en Lima. = Mia cugina vive a Lima.
+
+## Verbi di cambiamento e verbi utili
+v | ponerse | | | mettersi; diventare (stato improvviso) | put on; become | Se puso rojo. = È diventato rosso.
+v | volverse | | | diventare (cambio profondo) | become | Se volvió loco. = È impazzito.
+v | hacerse | | | diventare (volontario, graduale); farsi | become | Se hizo médico. = È diventato medico.
+v | convertirse | | | trasformarsi (convertirse en) | turn into | Se convirtió en un problema. = Diventò un problema.
+v | llegar a ser | | | arrivare a essere, diventare | come to be | Llegó a ser ministro. = Arrivò a diventare ministro.
+v | acostumbrarse | | | abituarsi | get used to | Uno se acostumbra a todo. = Ci si abitua a tutto.
+v | cansarse | | | stancarsi | get tired | Me canso de esperar. = Mi stanco di aspettare.
+v | conseguir | | | ottenere, riuscire (consigo) | get; manage | Conseguimos entradas. = Abbiamo trovato i biglietti.
+v | lograr | | | riuscire, ottenere | achieve | Logré terminar a tiempo. = Sono riuscito a finire in tempo.
+v | recomendar | | | raccomandare, consigliare (recomiendo) | recommend | Te recomiendo este libro. = Ti consiglio questo libro.
+v | aconsejar | | | consigliare | advise | Te aconsejo que descanses. = Ti consiglio di riposare.
+v | permitir | | | permettere | allow | No permiten fumar. = Non permettono di fumare.
+v | prohibir | | | proibire (prohíbo) | forbid | Prohíben aparcar aquí. = È vietato parcheggiare qui.
+v | dudar | | | dubitare | doubt | Dudo que venga. = Dubito che venga.
+v | suponer | | | supporre | suppose | Supongo que sí. = Suppongo di sì.
+v | opinar | | | pensare, avere un'opinione | think; give an opinion | ¿Qué opinas? = Che ne pensi?
+v | asegurar | | | assicurare | assure; insure | Te aseguro que es verdad. = Ti assicuro che è vero.
+v | comentar | | | commentare; dire, accennare | mention | Me comentó que se mudaba. = Mi ha accennato che traslocava.
+v | contestar | | | rispondere | answer | No contesta al teléfono. = Non risponde al telefono.
+v | gritar | | | gridare | shout | No gritéis. = Non gridate.
+v | ofrecer | | | offrire (ofrezco) | offer | Me han ofrecido un trabajo. = Mi hanno offerto un lavoro.
+v | elegir | | | scegliere (elijo) | choose | Elige tú. = Scegli tu.
+v | resolver | | | risolvere (resuelvo) | solve | Hay que resolver el problema. = Bisogna risolvere il problema.
+v | proponer | | | proporre | propose | Te propongo un plan. = Ti propongo un piano.
+v | reconocer | | | riconoscere, ammettere (reconozco) | recognise; admit | No te había reconocido. = Non ti avevo riconosciuto.
+v | sentir | | | sentire; dispiacere (siento) | feel; be sorry | Siento que no puedas venir. = Mi dispiace che tu non possa venire.
+v | olvidarse | | | dimenticarsi | forget | Me olvidé de llamarte. = Mi sono dimenticato di chiamarti.
+v | despertarse | | | svegliarsi (me despierto) | wake up | Me despierto a las siete. = Mi sveglio alle sette.
+v | ponerse a | | | mettersi a | start to | Se puso a llorar. = Si mise a piangere.
+v | llorar | | | piangere | cry | El niño llora. = Il bambino piange.
+v | reír | | | ridere (río) | laugh | Nos reímos mucho. = Abbiamo riso molto.
+v | cumplir | | | compiere; rispettare (promessa, legge) | turn (age); fulfil | Cumplo cuarenta años. = Compio quarant'anni.
+v | enseñar | | | insegnare; mostrare | teach; show | Te enseño la ciudad. = Ti mostro la città.
+
+## Società, ambiente e media
+n | medio ambiente | m | - | ambiente (natura) | environment | Hay que proteger el medio ambiente. = Bisogna proteggere l'ambiente.
+n | contaminación | f | - | inquinamento | pollution | La contaminación en las ciudades. = L'inquinamento nelle città.
+n | reciclaje | m | - | riciclo | recycling | El reciclaje es obligatorio. = Il riciclo è obbligatorio.
+v | reciclar | | | riciclare | recycle | Reciclo el plástico. = Riciclo la plastica.
+n | cambio climático | m | - | cambiamento climatico | climate change | El cambio climático es un problema global. = Il cambiamento climatico è un problema globale.
+n | sequía | f | sequías | siccità | drought | Hay sequía en el sur. = C'è siccità al sud.
+n | energía renovable | f | energías renovables | energia rinnovabile | renewable energy | España produce mucha energía renovable. = La Spagna produce molta energia rinnovabile.
+n | noticia | f | noticias | notizia | news | ¿Has visto las noticias? = Hai visto il telegiornale?
+n | prensa | f | - | stampa | press | Leo la prensa digital. = Leggo la stampa digitale.
+n | redes sociales | f | - | social network | social media | Paso mucho tiempo en las redes sociales. = Passo molto tempo sui social.
+n | gobierno | m | gobiernos | governo | government | El gobierno ha aprobado la ley. = Il governo ha approvato la legge.
+n | ley | f | leyes | legge | law | Una nueva ley. = Una nuova legge.
+n | elecciones | f | - | elezioni | elections | Las elecciones son en mayo. = Le elezioni sono a maggio.
+n | ciudadano | m f. ciudadana | ciudadanos | cittadino | citizen | Los ciudadanos protestan. = I cittadini protestano.
+n | sociedad | f | sociedades | società | society; company | Una sociedad moderna. = Una società moderna.
+adj | social | | | sociale | social | Un problema social. = Un problema sociale.
+adj | político | | | politico | political | La situación política. = La situazione politica.
+n | política | f | políticas | politica | politics; policy | No me interesa la política. = Non mi interessa la politica.
+adj | global | | | globale | global | Un problema global. = Un problema globale.
+adj | digital | | | digitale | digital | La prensa digital. = La stampa digitale.
+v | proteger | | | proteggere (protejo) | protect | Proteger la naturaleza. = Proteggere la natura.
+v | aprobar | | | approvare; essere promosso | approve; pass | He aprobado el examen. = Ho superato l'esame.
+v | suspender | | | bocciare, essere bocciato; sospendere | fail; suspend | He suspendido matemáticas. = Sono stato bocciato in matematica.
+v | construir | | | costruire (construyo) | build | Están construyendo un hospital. = Stanno costruendo un ospedale.
+n | naturaleza | f | - | natura | nature | Me encanta la naturaleza. = Adoro la natura.
+n | plástico | m | plásticos | plastica | plastic | Una bolsa de plástico. = Un sacchetto di plastica.
+
+## Salute e corpo (B1)
+n | síntoma | m | síntomas | sintomo (maschile) | symptom | ¿Qué síntomas tiene? = Che sintomi ha?
+n | herida | f | heridas | ferita | wound | Una herida en la mano. = Una ferita alla mano.
+v | herirse | | | ferirsi | get hurt | Se hirió jugando. = Si è ferito giocando.
+n | análisis de sangre | m | análisis de sangre | esame del sangue | blood test | Tengo que hacerme un análisis de sangre. = Devo fare un esame del sangue.
+n | seguro médico | m | seguros médicos | assicurazione sanitaria | health insurance | ¿Tiene seguro médico? = Ha un'assicurazione sanitaria?
+n | ciego | m f. ciega | ciegos | cieco | blind person | Se quedó ciego. = È diventato cieco.
+n | sordo | m f. sorda | sordos | sordo | deaf person | Mi abuelo está un poco sordo. = Mio nonno è un po' sordo.
+n | estrés | m | - | stress | stress | Tengo mucho estrés. = Ho molto stress.
+adj | loco | | | pazzo | mad | ¿Estás loco? = Sei pazzo?
+n | oruga | f | orugas | bruco | caterpillar | La oruga se convierte en mariposa. = Il bruco diventa farfalla.
+n | mariposa | f | mariposas | farfalla | butterfly | Una mariposa azul. = Una farfalla blu.
+
+## Connettivi e espressioni B1
+konj | aunque | | | anche se, sebbene | although | Aunque llueve, salgo. = Anche se piove, esco.
+adv | sin embargo | | | tuttavia, però | however | Es caro; sin embargo, lo compro. = È caro; tuttavia lo compro.
+adv | además | | | inoltre | besides | Además, es barato. = Inoltre, è economico.
+adv | por tanto | | | quindi, pertanto | therefore | No tengo dinero; por tanto, no voy. = Non ho soldi; quindi non vado.
+adv | por eso | | | per questo | that's why | Por eso te llamo. = Per questo ti chiamo.
+prep | a pesar de | | | nonostante | despite | A pesar de la lluvia, salimos. = Nonostante la pioggia, siamo usciti.
+adv | no obstante | | | tuttavia (formale) | nevertheless | No obstante, hay que esperar. = Tuttavia, bisogna aspettare.
+konj | ya que | | | dato che, visto che | since | Ya que estás aquí, ayúdame. = Visto che sei qui, aiutami.
+konj | puesto que | | | poiché | since | Puesto que no contestas, me voy. = Poiché non rispondi, me ne vado.
+konj | para que | | | affinché, perché (+ congiuntivo) | so that | Te lo explico para que lo entiendas. = Te lo spiego perché tu lo capisca.
+konj | en cuanto | | | non appena | as soon as | En cuanto llegue, te llamo. = Appena arrivo, ti chiamo.
+konj | hasta que | | | finché (non) | until | Espera hasta que vuelva. = Aspetta finché torno.
+konj | antes de que | | | prima che (+ congiuntivo) | before | Vete antes de que llueva. = Vattene prima che piova.
+konj | después de que | | | dopo che | after | Después de que te fuiste, llegó Ana. = Dopo che te ne sei andato, è arrivata Ana.
+konj | siempre que | | | ogni volta che; purché (+ congiuntivo) | whenever; provided | Siempre que viene, trae algo. = Ogni volta che viene, porta qualcosa.
+konj | tan pronto como | | | non appena | as soon as | Tan pronto como lo sepa, te aviso. = Appena lo so, ti avviso.
+phr | ojalá | | | magari, speriamo (+ congiuntivo) | hopefully; I wish | ¡Ojalá haga sol! = Speriamo che ci sia il sole!
+adv | a lo mejor | | | forse, magari (+ indicativo) | maybe | A lo mejor voy. = Forse vado.
+adv | quizás | | | forse | perhaps | Quizás tengas razón. = Forse hai ragione.
+adv | tal vez | | | forse | perhaps | Tal vez venga mañana. = Forse viene domani.
+phr | puede que | | | può darsi che (+ congiuntivo) | it may be that | Puede que llueva. = Può darsi che piova.
+phr | es que | | | il fatto è che (giustificazione) | the thing is | Es que tengo prisa. = Il fatto è che ho fretta.
+n | porqué | m | porqués | motivo, perché | reason | No sé el porqué. = Non so il motivo.
+phr | yo que tú | | | se fossi in te | if I were you | Yo que tú, iría. = Se fossi in te, ci andrei.
+phr | ¡que te mejores! | | | guarisci presto! | get well soon! | ¡Que te mejores pronto! = Guarisci presto!
+phr | ¡que aproveche! | | | buon appetito! | enjoy your meal! | ¡Que aproveche! = Buon appetito!
+phr | ¡que lo pases bien! | | | divertiti! | have a good time! | ¡Que lo pases bien en la fiesta! = Divertiti alla festa!
+adv | con antelación | | | in anticipo | in advance | Reserva con antelación. = Prenota in anticipo.
+adv | de niño | | | da bambino | as a child | De niño vivía en el campo. = Da bambino vivevo in campagna.
+n | campo | m | campos | campagna; campo | countryside; field | Vivo en el campo. = Abito in campagna.
+adj | evidente | | | evidente | obvious | Es evidente que miente. = È evidente che mente.
+adj | cierto | | | certo, vero | certain; true | Es cierto. = È vero.
+adj | obvio | | | ovvio | obvious | Es obvio. = È ovvio.
+adj | lógico | | | logico | logical | Es lógico que esté cansado. = È logico che sia stanco.
+adj | probable | | | probabile | likely | Es probable que llueva. = È probabile che piova.
+adv | despacio | | | piano, lentamente | slowly | Habla despacio, por favor. = Parla piano, per favore.
+adv | alto | | | ad alta voce | loudly | No hables tan alto. = Non parlare così forte.
+n | idea | f | ideas | idea | idea | ¡Qué buena idea! = Che bella idea!
+n | opinión | f | opiniones | opinione | opinion | En mi opinión… = Secondo me…
+n | resultado | m | resultados | risultato | result | El resultado del examen. = Il risultato dell'esame.
+n | situación | f | situaciones | situazione | situation | Una situación difícil. = Una situazione difficile.
+n | abrigo | m | abrigos | cappotto | coat | Ponte el abrigo. = Mettiti il cappotto.
+n | pulpo | m | pulpos | polpo | octopus | Pulpo a la gallega. = Polpo alla galiziana.
+n | coche usado | m | coches usados | auto usata | used car | Se venden coches usados. = Si vendono auto usate.
+n | autor | m f. autora | autores | autore | author | El autor de la novela. = L'autore del romanzo.
+n | escritor | m f. escritora | escritores | scrittore | writer | Un escritor famoso. = Uno scrittore famoso.
+adj | famoso | | | famoso | famous | Se hizo famoso. = È diventato famoso.
+n | presidente | m f. presidenta | presidentes | presidente | president | Llegó a ser presidente. = Arrivò a diventare presidente.
+n | ministro | m f. ministra | ministros | ministro | minister | La ministra de Cultura. = La ministra della Cultura.
+n | Asturias | f | - | Asturie | Asturias | Nunca había estado en Asturias. = Non ero mai stato nelle Asturie.
+n | público | m | - | pubblico; en público = in pubblico | audience | Hablar en público. = Parlare in pubblico.
+
+## Parole degli esempi B1
+n | churro | m | churros | churro (frittella allungata) | churro | Churros con chocolate. = Churros con cioccolata.
+adj | redondo | | | rotondo | round | La Tierra es redonda. = La Terra è rotonda.
+n | respuesta | f | respuestas | risposta | answer | Una respuesta clara. = Una risposta chiara.
+n | piano | m | pianos | pianoforte | piano | Toco el piano. = Suono il pianoforte.
+adj | agradable | | | piacevole | pleasant | Un sitio muy agradable. = Un posto molto piacevole.
+adj | brillante | | | brillante | brilliant | Una idea brillante. = Un'idea brillante.
+adj | mínimo | | | minimo; como mínimo = come minimo | minimum | El salario mínimo. = Il salario minimo.
+adj | completo | | | completo; pieno | complete; full | Jornada completa. = Tempo pieno.
+v | descargar | | | scaricare | download | Descarga la aplicación. = Scarica l'app.
+adj | internacional | | | internazionale | international | Un entorno internacional. = Un ambiente internazionale.
+n | derecho | m | derechos | diritto; Derecho = Giurisprudenza | right; law | Estudió Derecho. = Ha studiato Giurisprudenza.
+v | guardar | | | conservare, custodire (falso amico: guardare = mirar) | keep | Guarde los tiques. = Conservi gli scontrini.
+n | objeto | m | objetos | oggetto | object | Objetos perdidos. = Oggetti smarriti.
+v | introducir | | | inserire, introdurre (introduzco) | enter; insert | Introduzca el PIN. = Inserisca il PIN.
+v | producir | | | produrre (produzco) | produce | España produce mucho aceite. = La Spagna produce molto olio.
+v | protestar | | | protestare | protest | Los vecinos protestan. = I vicini protestano.
+adj | moderno | | | moderno | modern | Un edificio moderno. = Un edificio moderno.
+n | matemáticas | f | - | matematica | mathematics | Suspendí matemáticas. = Sono stato bocciato in matematica.
+n | prisa | f | prisas | fretta; tener prisa = avere fretta | hurry | Tengo prisa. = Ho fretta.
+v | mentir | | | mentire (miento) | lie | No me mientas. = Non mentirmi.
+adj | gallego | | | galiziano; a la gallega = alla galiziana | Galician | Pulpo a la gallega. = Polpo alla galiziana.
+n | cultura | f | culturas | cultura | culture | El Ministerio de Cultura. = Il ministero della Cultura.
+adj | normal | | | normale | normal | Es normal que estés cansado. = È normale che tu sia stanco.
+v | caber | | | starci, entrare (quepo) | fit | No cabe en la maleta. = Non entra nella valigia.
+v | valer | | | valere; costare (valgo) | be worth; cost | ¿Cuánto vale? = Quanto costa?
+pron | cuyo | | | il cui, la cui (concorda con la cosa posseduta) | whose | Un autor cuyos libros leo. = Un autore i cui libri leggo.
+v | parecer | | | sembrare (me parece que…) | seem | Me parece una buena idea. = Mi sembra una buona idea.
+n | apartamento | m | apartamentos | appartamento (piccolo, per vacanze) | apartment | Alquilamos un apartamento en la playa. = Affittiamo un appartamento al mare.
+adj | individual | | | individuale; autonomo | individual | Calefacción individual. = Riscaldamento autonomo.
+n | calma | f | - | calma | calm | Léelo con calma. = Leggilo con calma.
+v | amueblar | | | arredare | furnish | Un piso sin amueblar. = Un appartamento non arredato.
+n | cámara | f | cámaras | macchina fotografica; camera (parlamento) | camera | Una cámara de fotos. = Una macchina fotografica.
+adj | impresionante | | | impressionante, notevole | impressive | ¡Impresionante! = Notevole!
+adj | principal | | | principale | main | El problema principal. = Il problema principale.
+n | banda | f | bandas | banda; fascia; band musicale | band; range | La banda salarial. = La fascia retributiva.
+adj | salarial | | | salariale, retributivo | salary | Una subida salarial. = Un aumento di stipendio.
+n | punto | m | puntos | punto; punto débil / fuerte = punto debole / di forza | point | Mi punto débil. = Il mio punto debole.
+adj | débil | | | debole | weak | Me siento débil. = Mi sento debole.
+adj | graduado | | | laureato (grado) | graduate | Graduado en Economía. = Laureato in Economia.
+n | licenciatura | f | licenciaturas | laurea (vecchio ordinamento) | degree | Una licenciatura en Historia. = Una laurea in Storia.
+n | compañía | f | compañías | compagnia; azienda | company | La compañía aérea. = La compagnia aerea.
+adj | sabroso | | | saporito, gustoso | tasty | Un plato sabroso. = Un piatto saporito.
+n | mostrador | m | mostradores | bancone; sportello | counter | El mostrador de facturación. = Il banco del check-in.
+n | tamaño | m | tamaños | dimensione, taglia | size | ¿De qué tamaño es? = Di che dimensione è?
+n | material | m | materiales | materiale | material | ¿De qué material es? = Di che materiale è?
+n | sistema | m | sistemas | sistema (maschile) | system | Según el sistema… = Secondo il sistema…
+adv | dentro | | | dentro | inside | ¿Qué hay dentro? = Che cosa c'è dentro?
+n | acuerdo | m | acuerdos | accordo; de acuerdo = d'accordo | agreement | Estoy de acuerdo. = Sono d'accordo.
+v | llenar | | | riempire | fill | Llena la botella. = Riempi la bottiglia.
+n | módulo | m | módulos | modulo (di un corso, componente) | module | El primer módulo del curso. = Il primo modulo del corso.
+n | ticket | m | tickets | scontrino (anche tique) | receipt | ¿Me da el ticket? = Mi dà lo scontrino?
+n | mantenimiento | m | - | manutenzione; spese di gestione | maintenance | Comisión de mantenimiento. = Spese di gestione.
+v | recibir | | | ricevere | receive | Recibirá la tarjeta por correo. = Riceverà la carta per posta.
+n | información | f | informaciones | informazione, informazioni | information | Gracias por la información. = Grazie per le informazioni.
+n | identidad | f | identidades | identità | identity | Documento de identidad. = Documento d'identità.
+n | extranjero | m f. extranjera | extranjeros | straniero; el extranjero = l'estero | foreigner; abroad | Vivo en el extranjero. = Vivo all'estero.
+v | empadronarse | | | iscriversi all'anagrafe (padrón) | register as resident | Tienes que empadronarte. = Devi iscriverti all'anagrafe.
+n | ministerio | m | ministerios | ministero | ministry | El Ministerio de Cultura. = Il ministero della Cultura.
+n | economía | f | economías | economia | economy; economics | Estudié Economía. = Ho studiato economia.
+adj | aéreo | | | aereo | air | Una compañía aérea. = Una compagnia aerea.
+n | facturación | f | - | check-in (bagagli); fatturazione | check-in; invoicing | El mostrador de facturación. = Il banco del check-in.
+n | documento | m | documentos | documento | document | Documento de identidad. = Documento d'identità.

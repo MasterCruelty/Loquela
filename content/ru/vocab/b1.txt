@@ -1,0 +1,316 @@
+# Ле́ксика B1.
+
+## Verbi di moto con prefisso
+v | уезжа́ть | ipf; pf уе́хать | | partire, andarsene (con un mezzo) | leave | Он уезжа́ет за́втра. = Parte domani.
+v | уе́хать | pf; уе́ду, уе́дешь; ipf уезжа́ть | | partire (con un mezzo) | leave | Они́ уе́хали в Москву́. = Sono partiti per Mosca.
+v | входи́ть | ipf; вхожу́, вхо́дишь; pf войти́ | | entrare | enter | Входи́те, пожа́луйста! = Entri, prego!
+v | въезжа́ть | ipf; pf въе́хать | | entrare (con un mezzo); trasferirsi in una casa | drive in; move in | Мы въезжа́ем в но́вую кварти́ру. = Entriamo nel nuovo appartamento.
+v | въе́хать | pf; въе́ду, въе́дешь; ipf въезжа́ть | | entrare (con un mezzo); prendere possesso di una casa | drive in; move in | Когда́ я могу́ въе́хать? = Quando posso entrare?
+v | выезжа́ть | ipf; pf вы́ехать | | partire, uscire (con un mezzo) | drive out | Мы выезжа́ем в семь. = Partiamo alle sette.
+v | вы́ехать | pf; вы́еду, вы́едешь; ipf выезжа́ть | | partire (con un mezzo) | drive out | Мы вы́ехали ра́но. = Siamo partiti presto.
+v | подходи́ть | ipf; подхожу́, подхо́дишь; pf подойти́ | | avvicinarsi; andare bene (taglia) | approach; suit | Э́то пла́тье мне подхо́дит. = Questo vestito mi sta bene.
+v | подойти́ | pf; подойду́, подойдёшь; past подошёл, подошла́ | | avvicinarsi | approach | Подойди́те к окну́. = Si avvicini allo sportello.
+v | подъезжа́ть | ipf; pf подъе́хать | | avvicinarsi (con un mezzo) | drive up | По́езд подъезжа́ет к ста́нции. = Il treno si avvicina alla stazione.
+v | подъе́хать | pf; подъе́ду, подъе́дешь; ipf подъезжа́ть | | avvicinarsi (con un mezzo) | drive up | Авто́бус подъе́хал к остано́вке. = L'autobus si è avvicinato alla fermata.
+v | отходи́ть | ipf; отхожу́, отхо́дишь; pf отойти́ | | allontanarsi; partire (treni) | move away | По́езд отхо́дит. = Il treno parte.
+v | отойти́ | pf; отойду́, отойдёшь; past отошёл, отошла́ | | allontanarsi | step away | Отойди́те от двере́й! = Si allontani dalle porte!
+v | отъезжа́ть | ipf; pf отъе́хать | | allontanarsi (con un mezzo) | drive off | Маши́на отъезжа́ет. = La macchina si allontana.
+v | отъе́хать | pf; отъе́ду, отъе́дешь; ipf отъезжа́ть | | allontanarsi (con un mezzo) | drive off | Такси́ отъе́хало. = Il taxi è partito.
+v | переходи́ть | ipf; перехожу́, перехо́дишь; pf перейти́ | | attraversare | cross | Переходи́те у́лицу осторо́жно. = Attraversate la strada con prudenza.
+v | перейти́ | pf; перейду́, перейдёшь; past перешёл, перешла́ | | attraversare; passare a | cross | Перейди́те у́лицу на зелёный свет. = Attraversate con il verde.
+v | переезжа́ть | ipf; pf перее́хать | | trasferirsi, traslocare | move (house) | Мы ча́сто переезжа́ем. = Traslochiamo spesso.
+v | перее́хать | pf; перее́ду, перее́дешь; ipf переезжа́ть | | trasferirsi, traslocare | move (house) | Мы перее́хали в Мила́н. = Ci siamo trasferiti a Milano.
+v | проезжа́ть | ipf; pf прое́хать | | passare (con un mezzo) | drive past | Мы проезжа́ем ми́мо Кремля́. = Passiamo davanti al Cremlino.
+v | прое́хать | pf; прое́ду, прое́дешь; ipf проезжа́ть | | passare, percorrere; saltare (la fermata) | pass; miss | Я прое́хал свою́ остано́вку. = Ho saltato la mia fermata.
+v | заходи́ть | ipf; захожу́, захо́дишь; pf зайти́ | | fare un salto, passare da | drop in | Заходи́ в го́сти! = Passa a trovarci!
+v | зайти́ | pf; зайду́, зайдёшь; past зашёл, зашла́ | | fare un salto, passare da | drop in | Зайди́ ко мне по́сле рабо́ты! = Passa da me dopo il lavoro!
+v | заезжа́ть | ipf; pf зае́хать | | passare (con un mezzo) a prendere | call for | Я зае́ду за тобо́й. = Passo a prenderti.
+v | зае́хать | pf; зае́ду, зае́дешь; ipf заезжа́ть | | passare (con un mezzo) | call in | Зае́дем в магази́н? = Passiamo dal negozio?
+v | доходи́ть | ipf; дохожу́, дохо́дишь; pf дойти́ | | arrivare fino a (a piedi) | reach | Письмо́ дохо́дит за неде́лю. = La lettera arriva in una settimana.
+v | доезжа́ть | ipf; pf дое́хать | | arrivare fino a (con un mezzo) | reach | Как доезжа́ют до вокза́ла? = Come si arriva alla stazione?
+v | обходи́ть | ipf; обхожу́, обхо́дишь; pf обойти́ | | fare il giro di, aggirare | go round | Мы обхо́дим лу́жу. = Giriamo intorno alla pozzanghera.
+v | обойти́ | pf; обойду́, обойдёшь; past обошёл, обошла́ | | fare il giro di | go round | Мы обошли́ весь музе́й. = Abbiamo girato tutto il museo.
+v | объезжа́ть | ipf; pf объе́хать | | aggirare, girare (con un mezzo) | drive round | Мы объезжа́ем про́бку. = Aggiriamo l'ingorgo.
+v | объе́хать | pf; объе́ду, объе́дешь; ipf объезжа́ть | | aggirare (con un mezzo) | drive round | Мы объе́хали всю Ита́лию. = Abbiamo girato tutta l'Italia.
+prep | ми́мо | | | davanti a, oltre (+ genitivo) | past | Мы прошли́ ми́мо теа́тра. = Siamo passati davanti al teatro.
+prep | вокру́г | | | intorno a (+ genitivo) | around | Вокру́г до́ма сад. = Intorno alla casa c'è un giardino.
+
+## Verbi
+v | продолжа́ть | ipf; pf продо́лжить | | continuare | continue | Он продолжа́л рабо́тать. = Continuava a lavorare.
+v | ко́нчить | pf; ко́нчу, ко́нчишь; ipf конча́ть | | finire | finish | Я ко́нчил рабо́ту. = Ho finito il lavoro.
+v | устава́ть | ipf; устаю́, устаёшь; pf уста́ть | | stancarsi | get tired | Я устаю́ на рабо́те. = Mi stanco al lavoro.
+v | уста́ть | pf; уста́ну, уста́нешь; ipf устава́ть | | stancarsi | get tired | Я уста́л. = Sono stanco.
+v | дозвони́ться | pf; дозвоню́сь, дозвони́шься | | riuscire a parlare al telefono | get through | Я не могу́ дозвони́ться. = Non riesco a prendere la linea.
+v | умы́ться | pf; умо́юсь, умо́ешься; ipf умыва́ться | | lavarsi (viso e mani) | wash up | Он встал и умы́лся. = Si è alzato e si è lavato.
+v | постро́ить | pf; постро́ю, постро́ишь; ipf стро́ить | | costruire | build | Дом постро́или в 1900 году́. = La casa è stata costruita nel 1900.
+v | стро́ить | ipf; стро́ю, стро́ишь; pf постро́ить | | costruire | build | Здесь стро́ят но́вый мост. = Qui costruiscono un nuovo ponte.
+v | роди́ться | pf; рожу́сь, роди́шься; past роди́лся, родила́сь | | nascere | be born | Я роди́лся в Мила́не. = Sono nato a Milano.
+v | расска́зывать | ipf; pf рассказа́ть | | raccontare | tell | Расскажи́ о себе́. = Raccontami di te.
+v | рассказа́ть | pf; расскажу́, расска́жешь; ipf расска́зывать | | raccontare | tell | Расскажи́те немно́го о себе́. = Mi parli un po' di sé.
+v | заказа́ть | pf; закажу́, зака́жешь; ipf зака́зывать | | ordinare, prenotare | order; book | Я хоте́л бы заказа́ть сто́лик. = Vorrei prenotare un tavolo.
+v | оста́ться | pf; оста́нусь, оста́нешься; ipf остава́ться | | restare | stay | Мы оста́немся до́ма. = Restiamo a casa.
+v | встре́тить | pf; встре́чу, встре́тишь; ipf встреча́ть | | incontrare; andare a prendere | meet | Я тебя́ встре́чу на вокза́ле. = Ti vengo a prendere alla stazione.
+v | поговори́ть | pf; поговорю́, поговори́шь | | parlare un po', fare due chiacchiere | have a talk | Я пришёл поговори́ть. = Sono venuto a parlare.
+v | найти́ | pf; найду́, найдёшь; past нашёл, нашла́; ipf находи́ть | | trovare | find | Я нашёл кни́гу. = Ho trovato il libro.
+v | находи́ть | ipf; нахожу́, нахо́дишь; pf найти́ | | trovare | find | Я не нахожу́ ключи́. = Non trovo le chiavi.
+v | верну́ться | pf; верну́сь, вернёшься; ipf возвраща́ться | | tornare | return | Я подожду́, пока́ ты не вернёшься. = Aspetterò finché non torni.
+v | верну́ть | pf; верну́, вернёшь; ipf возвраща́ть | | restituire | give back | Банкома́т не верну́л ка́рту. = Il bancomat non ha restituito la carta.
+v | лечь | pf; ля́гу, ля́жешь; past лёг, легла́; imp ляг | | sdraiarsi; лечь спать = andare a letto | lie down | Он лёг спать. = È andato a dormire.
+v | запла́кать | pf; запла́чу, запла́чешь | | mettersi a piangere | burst into tears | Она́ запла́кала. = Si è messa a piangere.
+v | пла́кать | ipf; пла́чу, пла́чешь | | piangere | cry | Не плачь! = Non piangere!
+v | подожда́ть | pf; подожду́, подождёшь; past подожда́л, подождала́ | | aspettare (un po') | wait | Подожди́ мину́ту! = Aspetta un minuto!
+v | сдать | pf; pres сдам, сдашь, сдаст, сдади́м, сдади́те, сдаду́т; ipf сдава́ть | | consegnare; dare in affitto; superare (esame) | hand in; let; pass | Я сдал экза́мен. = Ho superato l'esame.
+v | сдава́ть | ipf; сдаю́, сдаёшь; pf сдать | | dare in affitto; sostenere (esame) | let; take (exam) | Он сдаёт кварти́ру. = Affitta l'appartamento.
+v | сдава́ться | ipf; pres сдаю́сь, сдаёшься, сдаётся, сдаёмся, сдаётесь, сдаю́тся | | essere dato in affitto; arrendersi | be let; give up | Кварти́ра сдаётся. = Si affitta appartamento.
+v | снять | pf; сниму́, сни́мешь; past снял, сняла́; ipf снима́ть | | prendere in affitto; togliere; filmare | rent; take off; shoot | Я хочу́ снять кварти́ру. = Voglio prendere in affitto un appartamento.
+v | снима́ть | ipf; pf снять | | prendere in affitto; togliere; filmare | rent; take off; film | Мы снима́ем кварти́ру. = Abitiamo in affitto.
+v | сни́зить | pf; сни́жу, сни́зишь; ipf снижа́ть | | abbassare, ridurre | lower | Сни́зьте це́ну, пожа́луйста. = Abbassi il prezzo, per favore.
+v | подписа́ть | pf; подпишу́, подпи́шешь; ipf подпи́сывать | | firmare | sign | Подпиши́те здесь. = Firmi qui.
+v | договори́ться | pf; договорю́сь, договори́шься; ipf догова́риваться | | mettersi d'accordo | agree | Договори́лись! = D'accordo!
+v | око́нчить | pf; око́нчу, око́нчишь; ipf ока́нчивать | | terminare; laurearsi (око́нчить университе́т) | finish; graduate | Я око́нчил университе́т в 2010 году́. = Mi sono laureato nel 2010.
+v | производи́ть | ipf; произвожу́, произво́дишь; pf произвести́ | | produrre | produce | Компа́ния произво́дит обору́дование. = L'azienda produce macchinari.
+v | руководи́ть | ipf; руковожу́, руководи́шь | | dirigere (+ strumentale) | manage | Я руковожу́ отде́лом. = Dirigo un reparto.
+v | сотру́дничать | ipf | | collaborare | cooperate | Мы сотру́дничаем с Ита́лией. = Collaboriamo con l'Italia.
+v | испо́льзовать | ipf/pf | | usare, utilizzare | use | Я испо́льзую свой о́пыт. = Uso la mia esperienza.
+v | развива́ть | ipf; pf разви́ть | | sviluppare | develop | Мы развива́ем свя́зи. = Sviluppiamo i rapporti.
+v | уме́ть | ipf | | sapere (fare), essere capace | be able to | Я уме́ю пла́вать. = So nuotare.
+v | зада́ть | pf; pres зада́м, зада́шь, зада́ст, задади́м, задади́те, зададу́т; ipf задава́ть | | porre (зада́ть вопро́с = fare una domanda) | ask (a question) | Мо́жно зада́ть вопро́с? = Posso fare una domanda?
+v | расти́ | ipf; расту́, растёшь; past рос, росла́ | | crescere | grow | Де́ти бы́стро расту́т. = I bambini crescono in fretta.
+v | связа́ться | pf; свяжу́сь, свя́жешься; ipf свя́зываться | | mettersi in contatto | contact | Мы свя́жемся с ва́ми. = La contatteremo.
+v | ввести́ | pf; введу́, введёшь; past ввёл, ввела́; ipf вводи́ть | | inserire, introdurre | enter | Введи́те ПИН-код. = Inserisca il PIN.
+v | появи́ться | pf; появлю́сь, появи́шься; ipf появля́ться | | comparire | appear | На экра́не появи́лась оши́бка. = Sullo schermo è comparso un errore.
+v | заблоки́ровать | pf | | bloccare | block | Банк заблоки́ровал ка́рту. = La banca ha bloccato la carta.
+v | наруша́ть | ipf; pf нару́шить | | violare, infrangere | break (a rule) | Не наруша́йте пра́вила! = Non violate le regole!
+v | заме́тить | pf; заме́чу, заме́тишь; ipf замеча́ть | | notare | notice | Систе́ма заме́тила опера́цию. = Il sistema ha notato l'operazione.
+v | списа́ть | pf; спишу́, спи́шешь; ipf спи́сывать | | addebitare; copiare | debit; copy | С ка́рты списа́ли де́ньги. = Hanno addebitato i soldi sulla carta.
+v | запо́лнить | pf; запо́лню, запо́лнишь; ipf заполня́ть | | compilare, riempire | fill in | Запо́лните бланк. = Compili il modulo.
+v | провести́ | pf; проведу́, проведёшь; past провёл, провела́; ipf проводи́ть | | condurre, effettuare; trascorrere | carry out; spend | Мы проведём прове́рку. = Faremo una verifica.
+v | получи́ть | pf; получу́, полу́чишь; ipf получа́ть | | ricevere, ottenere | receive | Я получи́л письмо́. = Ho ricevuto una lettera.
+v | получа́ть | ipf; pf получи́ть | | ricevere | receive | Ско́лько ты получа́ешь? = Quanto guadagni?
+v | присла́ть | pf; пришлю́, пришлёшь; ipf присыла́ть | | mandare, inviare | send | Мы пришлём СМС. = Le manderemo un SMS.
+v | соверша́ть | ipf; pf соверши́ть | | compiere, effettuare | perform | Я не соверша́л э́ту опера́цию. = Non ho effettuato questa operazione.
+v | сравни́ть | pf; сравню́, сравни́шь; ipf сра́внивать | | confrontare | compare | Я хочу́ сравни́ть кни́гу и фильм. = Voglio confrontare il libro e il film.
+v | получи́ться | pf; полу́чится | | riuscire, venire (bene/male) | turn out | Фильм получи́лся уда́чный. = Il film è venuto bene.
+v | понра́виться | pf; понра́влюсь, понра́вишься; ipf нра́виться | | piacere (una volta conosciuto) | like | Мне понра́вился фильм. = Mi è piaciuto il film.
+v | измени́ть | pf; изменю́, изме́нишь; ipf изменя́ть | | cambiare, modificare | change | Режиссёр мно́гое измени́л. = Il regista ha cambiato molto.
+v | сохрани́ть | pf; сохраню́, сохрани́шь; ipf сохраня́ть | | conservare; salvare (file) | keep; save | Он сохрани́л дух рома́на. = Ha conservato lo spirito del romanzo.
+v | хвата́ть | ipf; pf хвати́ть | | bastare; не хвата́ет + gen. = manca | be enough | Мне не хвата́ет вре́мени. = Mi manca il tempo.
+v | сжига́ть | ipf; pf сжечь | | bruciare (qualcosa) | burn | Он сжига́ет рома́н. = Brucia il romanzo.
+v | спаса́ть | ipf; pf спасти́ | | salvare | save | Она́ спаса́ет его́. = Lei lo salva.
+v | горе́ть | ipf; горю́, гори́шь | | bruciare, ardere | burn | Ру́кописи не горя́т. = I manoscritti non bruciano.
+v | перечита́ть | pf; ipf перечи́тывать | | rileggere | reread | Хочу́ перечита́ть рома́н. = Voglio rileggere il romanzo.
+v | обсуди́ть | pf; обсужу́, обсу́дишь; ipf обсужда́ть | | discutere | discuss | Обсу́дим Че́хова? = Discutiamo di Čechov?
+v | хоте́ться | ipf; хо́чется (impersonale) | | aver voglia (мне хо́чется = ho voglia) | feel like | Мне не хо́чется идти́. = Non ho voglia di andare.
+v | повезти́ | pf; повезёт; past повезло́ | | avere fortuna (una volta) | be lucky | Тебе́ повезло́! = Hai avuto fortuna!
+v | темне́ть | ipf; темне́ет | | fare buio, scurirsi | get dark | Зимо́й ра́но темне́ет. = D'inverno fa buio presto.
+v | света́ть | ipf; света́ет | | albeggiare | dawn | Уже́ света́ет. = Sta già albeggiando.
+v | похолода́ть | pf; похолода́ет | | rinfrescare (del tempo) | get colder | Вчера́ похолода́ло. = Ieri ha rinfrescato.
+v | спа́ться | ipf; спи́тся (impersonale) | | мне не спи́тся = non riesco a dormire | (can't) sleep | Мне не спи́тся. = Non riesco a dormire.
+v | жи́ться | ipf; живётся (impersonale) | | как тебе́ живётся? = come te la passi? | get on | Как тебе́ живётся в Москве́? = Come te la passi a Mosca?
+v | забы́ться | pf; забу́дусь, забу́дешься | | dimenticarsi; assopirsi | be forgotten | Тако́е не забу́дется. = Una cosa così non si dimentica.
+v | парко́вать | ipf; pf припаркова́ть | | parcheggiare | park | Где мо́жно парко́вать маши́ну? = Dove si può parcheggiare?
+
+## Casa, lavoro e banca
+n | аре́нда | f | - | affitto | rent | Аре́нда в ме́сяц. = L'affitto al mese.
+n | коммуна́льные услу́ги | pl | - | spese condominiali e utenze | utilities | Коммуна́льные услу́ги включены́. = Le spese sono incluse.
+n | коммуна́лка | f | коммуна́лки | spese (colloquiale); appartamento in coabitazione | utilities (coll.); communal flat | Пла́та за коммуна́лку. = Il pagamento delle spese.
+n | услу́га | f | услу́ги | servizio | service | Пла́тные услу́ги. = Servizi a pagamento.
+n | зало́г | m | зало́ги | deposito, cauzione | deposit | Зало́г за оди́н ме́сяц. = Un mese di deposito.
+n | метр | m | ме́тры | metro | metre | Со́рок квадра́тных ме́тров. = Quaranta metri quadrati.
+n | дива́н | m | дива́ны | divano | sofa | Удо́бный дива́н. = Un divano comodo.
+n | холоди́льник | m | холоди́льники | frigorifero | fridge | Молоко́ в холоди́льнике. = Il latte è nel frigorifero.
+n | стира́льная маши́на | f | стира́льные маши́ны | lavatrice | washing machine | Стира́льная маши́на не рабо́тает. = La lavatrice non funziona.
+n | двор | m gen. двора́ | дворы́ | cortile | courtyard | О́кна выхо́дят во двор. = Le finestre danno sul cortile.
+n | ремо́нт | m | - | riparazione; ristrutturazione; lavori | repair; renovation | Магази́н закры́т на ремо́нт. = Il negozio è chiuso per lavori.
+n | догово́р | m | догово́ры | contratto | contract | Подписа́ть догово́р. = Firmare il contratto.
+n | живо́тное | n | живо́тные | animale | animal | Без живо́тных. = Niente animali.
+n | вечери́нка | f | вечери́нки | festa (serata) | party | Шу́мная вечери́нка. = Una festa rumorosa.
+n | риэ́лтор | m | риэ́лторы | agente immobiliare | estate agent | Риэ́лтор пока́зывает кварти́ру. = L'agente mostra l'appartamento.
+n | одну́шка | f | одну́шки | monolocale (colloquiale) | one-room flat | Мы снима́ем одну́шку. = Abbiamo in affitto un monolocale.
+n | дву́шка | f | дву́шки | bilocale (colloquiale) | two-room flat | Дву́шка в це́нтре. = Un bilocale in centro.
+n | трёшка | f | трёшки | trilocale (colloquiale) | three-room flat | Больша́я трёшка. = Un grande trilocale.
+n | сад | m | сады́ | giardino; frutteto | garden | Вокру́г до́ма сад. = Intorno alla casa c'è un giardino.
+n | лу́жа | f | лу́жи | pozzanghera | puddle | Больша́я лу́жа. = Una grande pozzanghera.
+n | про́бка | f | про́бки | ingorgo; tappo | traffic jam; cork | Из-за пробо́к мы опозда́ли. = A causa del traffico siamo arrivati in ritardo.
+n | свет | m | - | luce; mondo | light; world | Зелёный свет. = Il verde (del semaforo).
+n | сто́лик | m | сто́лики | tavolino (al ristorante) | table | Сто́лик на двои́х. = Un tavolo per due.
+n | о́пыт | m | - | esperienza | experience | У меня́ большо́й о́пыт. = Ho molta esperienza.
+n | отде́л | m | отде́лы | reparto, ufficio | department | Я руковожу́ отде́лом. = Dirigo un reparto.
+n | обору́дование | n | - | macchinari, attrezzatura | equipment | Обору́дование для заво́дов. = Macchinari per fabbriche.
+n | заво́д | m | заво́ды | fabbrica | factory | Он рабо́тает на заво́де. = Lavora in fabbrica.
+n | связь | f | свя́зи | legame, rapporto; comunicazione | connection | Деловы́е свя́зи. = Rapporti d'affari.
+n | у́ровень | m gen. у́ровня | у́ровни | livello | level | Сре́дний у́ровень. = Livello intermedio.
+n | ка́чество | n | ка́чества | qualità | quality | Си́льное ка́чество. = Una qualità forte.
+n | кома́нда | f | кома́нды | squadra | team | Рабо́тать в кома́нде. = Lavorare in squadra.
+n | пробле́ма | f | пробле́мы | problema | problem | Нет пробле́м! = Nessun problema!
+n | срок | m | сро́ки | scadenza, termine | deadline | Коро́ткие сро́ки. = Scadenze strette.
+n | гра́фик | m | гра́фики | orario; grafico | schedule | Гра́фик рабо́ты. = L'orario di lavoro.
+n | возмо́жность | f | возмо́жности | possibilità | opportunity | Есть возмо́жность расти́. = C'è possibilità di crescita.
+n | пятидне́вка | f | - | settimana lavorativa di cinque giorni | five-day week | У нас пятидне́вка. = Lavoriamo cinque giorni.
+n | тече́ние | n | - | corso; в тече́ние + gen. = entro, nel corso di | course | В тече́ние неде́ли. = Entro una settimana.
+n | резюме́ | n | резюме́ | curriculum (invariabile) | CV | Пришли́те резюме́. = Mandi il curriculum.
+n | ме́неджер | m | ме́неджеры | manager, responsabile | manager | Ме́неджер по персона́лу. = Responsabile del personale.
+n | сотру́дник | m f. сотру́дница | сотру́дники | impiegato, collaboratore | employee | Сотру́дник ба́нка. = Un impiegato della banca.
+n | зарпла́та | f | зарпла́ты | stipendio | salary | Хоро́шая зарпла́та. = Un buon stipendio.
+n | экза́мен | m | экза́мены | esame | exam | Я сдал экза́мен. = Ho superato l'esame.
+n | сочине́ние | n | сочине́ния | tema, composizione | essay | Написа́ть сочине́ние. = Scrivere un tema.
+n | отделе́ние | n | отделе́ния | filiale; reparto | branch | Отделе́ние ба́нка. = La filiale della banca.
+n | банкома́т | m | банкома́ты | bancomat | cash machine | Банкома́т у вхо́да. = Il bancomat all'ingresso.
+n | вход | m | вхо́ды | ingresso | entrance | У вхо́да. = All'ingresso.
+n | вы́ход | m | вы́ходы | uscita | exit | Где вы́ход? = Dov'è l'uscita?
+n | экра́н | m | экра́ны | schermo | screen | На экра́не оши́бка. = Sullo schermo c'è un errore.
+n | оши́бка | f | оши́бки | errore | mistake | Э́то оши́бка. = È un errore.
+n | ПИН-код | m | - | PIN | PIN | Введи́те ПИН-код. = Inserisca il PIN.
+n | СМС | n | СМС | SMS (invariabile) | text message | Мы пришлём СМС. = Le manderemo un SMS.
+n | безопа́сность | f | - | sicurezza | safety; security | По соображе́ниям безопа́сности. = Per motivi di sicurezza.
+n | соображе́ние | n | соображе́ния | considerazione, motivo | consideration | По соображе́ниям безопа́сности. = Per motivi di sicurezza.
+n | систе́ма | f | систе́мы | sistema | system | Систе́ма заме́тила оши́бку. = Il sistema ha notato un errore.
+n | опера́ция | f | опера́ции | operazione | transaction | Подозри́тельная опера́ция. = Un'operazione sospetta.
+n | интерне́т | m | - | internet | internet | Я покупа́ю в интерне́те. = Compro online.
+n | интерне́т-магази́н | m | интерне́т-магази́ны | negozio online | online shop | Заказа́ть в интерне́т-магази́не. = Ordinare in un negozio online.
+n | моше́нник | m | моше́нники | truffatore | swindler | Осторо́жно, моше́нники! = Attenzione ai truffatori!
+n | заявле́ние | n | заявле́ния | richiesta scritta, domanda; dichiarazione | application; statement | Написа́ть заявле́ние. = Fare una richiesta scritta.
+n | бланк | m | бла́нки | modulo | form | Запо́лните бланк. = Compili il modulo.
+n | прове́рка | f | прове́рки | verifica, controllo | check | Мы проведём прове́рку. = Faremo una verifica.
+n | пра́вило | n | пра́вила | regola | rule | Пра́вила игры́. = Le regole del gioco.
+
+## Cultura, opinioni e vita
+n | рома́н | m | рома́ны | romanzo | novel | Я чита́ю рома́н. = Leggo un romanzo.
+n | актёр | m f. актри́са | актёры | attore | actor | Хоро́ший актёр. = Un bravo attore.
+n | режиссёр | m | режиссёры | regista | director | Изве́стный режиссёр. = Un regista famoso.
+n | иро́ния | f | - | ironia | irony | Мне не хвата́ло иро́нии. = Mi è mancata l'ironia.
+n | свобо́да | f | - | libertà | freedom | Рома́н о свобо́де. = Un romanzo sulla libertà.
+n | страх | m | - | paura | fear | Рома́н о стра́хе. = Un romanzo sulla paura.
+n | дух | m | - | spirito | spirit | Дух рома́на. = Lo spirito del romanzo.
+n | ру́копись | f | ру́кописи | manoscritto | manuscript | Ру́кописи не горя́т. = I manoscritti non bruciano.
+n | фра́за | f | фра́зы | frase | phrase | Моя́ люби́мая фра́за. = La mia frase preferita.
+n | взгляд | m | взгля́ды | sguardo; opinione; на мой взгляд = a mio avviso | look; view | На мой взгляд, э́то пра́вда. = A mio avviso è vero.
+n | пра́вда | f | - | verità; (avv.) davvero | truth | Э́то пра́вда. = È vero.
+n | мультфи́льм | m | мультфи́льмы | cartone animato | cartoon | Де́ти смо́трят мультфи́льмы. = I bambini guardano i cartoni.
+n | век | m | века́ | secolo | century | В девятна́дцатом ве́ке. = Nel diciannovesimo secolo.
+n | пла́тье | n | пла́тья | vestito (da donna) | dress | Краси́вое пла́тье. = Un bel vestito.
+n | де́вушка | f | де́вушки | ragazza | girl | Э́та де́вушка — моя́ сестра́. = Questa ragazza è mia sorella.
+n | студе́нтка | f | студе́нтки | studentessa | student (female) | Пять студе́нток. = Cinque studentesse.
+n | пассажи́рка | f | пассажи́рки | passeggera | passenger (female) | Пассажи́рка ждёт. = La passeggera aspetta.
+adj | двои́х | | | (genitivo di дво́е) per due: сто́лик на двои́х | for two | Сто́лик на двои́х. = Un tavolo per due.
+np | Сиби́рь | f | | Siberia | Siberia | Я хоте́л бы пое́хать в Сиби́рь. = Vorrei andare in Siberia.
+np | Кремль | m gen. Кремля́ | | il Cremlino | Kremlin | Мы проезжа́ем ми́мо Кремля́. = Passiamo davanti al Cremlino.
+np | Эрмита́ж | m | | l'Ermitage | Hermitage | Посмотре́ть Эрмита́ж. = Vedere l'Ermitage.
+
+## Aggettivi e participi
+adj | квадра́тный | | | quadrato | square | Квадра́тный метр. = Metro quadrato.
+adj | одноко́мнатный | | | di una stanza (appartamento) | one-room | Одноко́мнатная кварти́ра. = Un monolocale.
+adj | двухко́мнатный | | | di due stanze | two-room | Двухко́мнатная кварти́ра. = Un bilocale.
+adj | трёхко́мнатный | | | di tre stanze | three-room | Трёхко́мнатная кварти́ра. = Un trilocale.
+adj | коммуна́льный | | | comunale; коммуна́льная кварти́ра = appartamento condiviso | communal | Коммуна́льная кварти́ра. = Un appartamento in coabitazione.
+adj | обста́вленный | обста́влена, обста́влено, обста́влены | | arredato | furnished | Кварти́ра обста́влена. = L'appartamento è arredato.
+adj | стира́льный | | | per lavare | washing | Стира́льный порошо́к. = Detersivo per bucato.
+adj | све́тлый | | | luminoso; chiaro | light; bright | Све́тлая ко́мната. = Una stanza luminosa.
+adj | ти́хий | | | tranquillo, silenzioso | quiet | Ти́хая у́лица. = Una via tranquilla.
+adj | шу́мный | | | rumoroso | noisy | Шу́мный сосе́д. = Un vicino rumoroso.
+adj | про́шлый | | | scorso | last | В про́шлом году́. = L'anno scorso.
+adj | удо́бный | | | comodo | comfortable; convenient | Вам удо́бно? = Le va bene?
+adj | политехни́ческий | | | politecnico | polytechnic | Политехни́ческий университе́т. = Il Politecnico.
+adj | мила́нский | | | milanese | Milanese | Мила́нский собо́р. = Il Duomo di Milano.
+adj | родно́й | | | nativo; родно́й язы́к = madrelingua | native | Мой родно́й язы́к — италья́нский. = La mia madrelingua è l'italiano.
+adj | сре́дний | | | medio, intermedio | middle; average | Сре́дний у́ровень. = Livello intermedio.
+adj | си́льный | | | forte | strong | Си́льное ка́чество. = Una qualità forte.
+adj | коро́ткий | | | corto, breve | short | Коро́ткие сро́ки. = Scadenze brevi.
+adj | рабо́чий | | | lavorativo; operaio | working | Рабо́чий день. = Giornata lavorativa.
+adj | делово́й | | | d'affari | business | Деловы́е свя́зи. = Rapporti d'affari.
+adj | подозри́тельный | | | sospetto | suspicious | Подозри́тельная опера́ция. = Un'operazione sospetta.
+adj | заблоки́рованный | заблоки́рована, заблоки́ровано, заблоки́рованы | | bloccato | blocked | Ка́рта заблоки́рована. = La carta è bloccata.
+adj | пла́тный | | | a pagamento | paid | Пла́тная парко́вка. = Parcheggio a pagamento.
+adj | уда́чный | | | riuscito | successful | Уда́чный фильм. = Un film riuscito.
+adj | глубо́кий | глу́бже | | profondo | deep | Глубо́кая река́. = Un fiume profondo.
+adj | изве́стный | | | famoso, noto | famous | Изве́стный писа́тель. = Uno scrittore famoso.
+adj | люби́мый | | | preferito, amato | favourite | Моя́ люби́мая кни́га. = Il mio libro preferito.
+adj | уважа́емый | | | stimato; gentile (nelle formule) | dear (formal) | Уважа́емые пассажи́ры! = Gentili passeggeri!
+adj | сча́стлив | сча́стлива, сча́стливы | | felice (forma breve) | happy | Я хочу́, что́бы ты был сча́стлив. = Voglio che tu sia felice.
+adj | ску́чно | | | noioso; мне ску́чно = mi annoio | boring | Ей бы́ло ску́чно. = Si annoiava.
+adj | ве́село | | | allegro; нам ве́село = ci divertiamo | fun | Нам бы́ло ве́село. = Ci siamo divertiti.
+adj | чита́ющий | | | che legge (participio) | reading | Челове́к, чита́ющий газе́ту. = L'uomo che legge il giornale.
+adj | чита́вший | | | che leggeva, che ha letto (participio) | who read | Студе́нт, чита́вший кни́гу. = Lo studente che ha letto il libro.
+adj | прочи́танный | прочи́тана, прочи́тано, прочи́таны | | letto (participio passivo) | read | Прочи́танная кни́га. = Il libro letto.
+adj | напи́санный | напи́сана, напи́сано, напи́саны | | scritto | written | Письмо́ напи́сано. = La lettera è scritta.
+adj | постро́енный | постро́ен, постро́ена, постро́ено, постро́ены | | costruito | built | Дом был постро́ен в 1900 году́. = La casa fu costruita nel 1900.
+adj | забы́тый | забы́т, забы́та | | dimenticato | forgotten | Забы́тая кни́га. = Un libro dimenticato.
+adj | око́нченный | око́нчен, око́нчена | | terminato | finished | Рабо́та бу́дет око́нчена за́втра. = Il lavoro sarà finito domani.
+adj | жи́вший | | | che ha vissuto (participio) | who lived | Челове́к, жи́вший здесь. = L'uomo che ha vissuto qui.
+adj | нёсший | | | che portava (participio) | who carried | Челове́к, нёсший су́мку. = L'uomo che portava la borsa.
+adj | спи́санный | спи́саны | | addebitato | debited | Де́ньги бы́ли спи́саны. = I soldi sono stati addebitati.
+
+## Avverbi e congiunzioni
+adv | когда́-нибудь | | | mai (nelle domande); un giorno | ever | Ты когда́-нибудь был в Москве́? = Sei mai stato a Mosca?
+adv | наза́д | | | fa; indietro | ago; back | Три го́да наза́д. = Tre anni fa.
+adv | снача́ла | | | prima, all'inizio | first | Снача́ла я прочита́л рома́н. = Prima ho letto il romanzo.
+adv | тогда́ | | | allora | then | Тогда́ на́до написа́ть заявле́ние. = Allora bisogna fare una richiesta.
+adv | при́мерно | | | circa | approximately | При́мерно пять ты́сяч. = Circa cinquemila.
+adv | и́менно | | | proprio, precisamente | exactly | Почему́ и́менно у нас? = Perché proprio da noi?
+adv | свобо́дно | | | liberamente; correntemente (lingue) | fluently | Я свобо́дно говорю́ по-англи́йски. = Parlo correntemente inglese.
+adv | да́же | | | perfino, anche | even | Да́же когда́ сро́ки коро́ткие. = Anche quando le scadenze sono strette.
+adv | ти́хо | | | piano, in silenzio; è tranquillo | quietly | Здесь ти́хо. = Qui è tranquillo.
+adv | ра́но | | | presto | early | Зимо́й ра́но темне́ет. = D'inverno fa buio presto.
+adv | по́здно | | | tardi | late | Уже́ по́здно. = È già tardi.
+adv | гро́мче | | | più forte (comparativo di гро́мко) | louder | Говори́ гро́мче! = Parla più forte!
+adv | гро́мко | | | forte, ad alta voce | loudly | Не говори́ так гро́мко. = Non parlare così forte.
+adv | совсе́м | | | del tutto; не совсе́м = non del tutto | quite; completely | Не совсе́м согла́сна. = Non sono del tutto d'accordo.
+adv | по-тво́ему | | | secondo te | in your opinion | А по-тво́ему? = E secondo te?
+adv | мо́жет быть | | | forse, può darsi | maybe | Мо́жет быть, ты прав. = Forse hai ragione.
+adv | мо́жет | | | forse (colloquiale) | maybe | Мо́жет, пойдём? = Forse andiamo?
+adv | зна́чит | | | quindi, allora | so | Зна́чит, всё в поря́дке. = Quindi va tutto bene.
+adv | всё вре́мя | | | continuamente, sempre | all the time | Я всё вре́мя смея́лся. = Ridevo continuamente.
+phr | с тех пор | | | da allora | since then | С тех пор я живу́ здесь. = Da allora vivo qui.
+phr | алло́ | | | pronto (al telefono) | hello (phone) | Алло́, я вас слу́шаю. = Pronto, mi dica.
+phr | договори́лись | | | d'accordo, affare fatto | deal | Договори́лись, до за́втра! = D'accordo, a domani!
+phr | чем могу́ помо́чь | | | come posso aiutarla? | how can I help? | Здра́вствуйте! Чем могу́ помо́чь? = Buongiorno! Come posso aiutarla?
+konj | хотя́ | | | benché, anche se | although | Хотя́ бы́ло по́здно, мы пошли́ гуля́ть. = Benché fosse tardi, siamo usciti.
+konj | поэ́тому | | | perciò, per questo | therefore | Шёл дождь, поэ́тому мы оста́лись до́ма. = Pioveva, perciò siamo rimasti a casa.
+konj | так как | | | poiché | since | Так как шёл дождь, мы оста́лись до́ма. = Poiché pioveva, siamo rimasti a casa.
+konj | поско́льку | | | poiché, dato che | since | Поско́льку вре́мени ма́ло, начнём. = Dato che c'è poco tempo, cominciamo.
+konj | так что | | | così che, quindi | so | Я уста́л, так что пойду́ спать. = Sono stanco, quindi vado a dormire.
+konj | пока́ | | | mentre; пока́ не = finché non | while; until | Пока́ я гото́вил, де́ти игра́ли. = Mentre cucinavo, i bambini giocavano.
+konj | как то́лько | | | appena | as soon as | Позвони́, как то́лько прие́дешь. = Chiama appena arrivi.
+konj | одна́ко | | | tuttavia | however | Одна́ко он не пришёл. = Tuttavia non è venuto.
+konj | зато́ | | | in compenso | but then | Дорого́, зато́ вку́сно. = È caro, ma in compenso è buono.
+konj | что́бы | | | per, affinché; che (+ passato) | in order to; that | Я учу́ ру́сский, что́бы чита́ть Толсто́го. = Studio il russo per leggere Tolstoj.
+prep | из-за | | | a causa di (+ genitivo) | because of | Из-за дождя́ мы опозда́ли. = A causa della pioggia siamo arrivati in ritardo.
+prep | благодаря́ | | | grazie a (+ dativo) | thanks to | Благодаря́ тебе́ я сдал экза́мен. = Grazie a te ho superato l'esame.
+prep | несмотря́ на | | | nonostante (+ accusativo) | despite | Несмотря́ на пого́ду, мы пое́хали. = Nonostante il tempo, siamo partiti.
+prep | при | | | presso; durante; in presenza di (+ prepositivo) | at; in the presence of | При университе́те. = Presso l'università.
+pron | мно́гое | | | molte cose | much | Режиссёр мно́гое измени́л. = Il regista ha cambiato molto.
+pron | кто́-то | | | qualcuno | someone | Кто́-то открыва́л окно́. = Qualcuno ha aperto la finestra.
+pron | что́-то | | | qualcosa | something | Что́-то случи́лось. = È successo qualcosa.
+pron | свой | | | proprio (своя́, своё, свои́) | one's own | Я испо́льзую свой о́пыт. = Uso la mia esperienza.
+num | двадца́тый | | | ventesimo | twentieth | Двадца́того октября́. = Il venti ottobre.
+num | деся́тый | | | decimo | tenth | В две ты́сячи деся́том году́. = Nel 2010.
+num | девяно́стый | | | novantesimo | ninetieth | В девяно́стом году́. = Nel novanta.
+num | пятна́дцатый | | | quindicesimo | fifteenth | В две ты́сячи пятна́дцатом году́. = Nel 2015.
+num | девятна́дцатый | | | diciannovesimo | nineteenth | В девятна́дцатом ве́ке. = Nel diciannovesimo secolo.
+
+## Mesi
+n | февра́ль | m gen. февраля́ | - | febbraio | February | В феврале́ хо́лодно. = A febbraio fa freddo.
+n | март | m | - | marzo | March | Пя́того ма́рта. = Il cinque marzo.
+n | апре́ль | m | - | aprile | April | В апре́ле тепло́. = Ad aprile fa caldo.
+n | май | m | - | maggio | May | Пе́рвое ма́я. = Il primo maggio.
+n | ию́ль | m | - | luglio | July | В ию́ле жа́рко. = A luglio fa caldo.
+n | а́вгуст | m | - | agosto | August | В а́вгусте о́тпуск. = Ad agosto ci sono le ferie.
+n | октя́брь | m gen. октября́ | - | ottobre | October | Двадца́того октября́. = Il venti ottobre.
+n | ноя́брь | m gen. ноября́ | - | novembre | November | В ноябре́ идёт снег. = A novembre nevica.
+n | дека́брь | m gen. декабря́ | - | dicembre | December | В декабре́ пра́здники. = A dicembre ci sono le feste.
+
+## Altre parole
+v | смочь | pf; смогу́, смо́жешь; past смог, смогла́; ipf мочь | | riuscire, potere (una volta) | manage | Не зна́ю, смогу́ ли я прийти́. = Non so se riuscirò a venire.
+v | показа́ть | pf; покажу́, пока́жешь; ipf пока́зывать | | mostrare | show | Покажи́те па́спорт, пожа́луйста. = Mi mostri il passaporto, per favore.
+v | пока́зывать | ipf; pf показа́ть | | mostrare | show | Риэ́лтор пока́зывает кварти́ру. = L'agente mostra l'appartamento.
+v | случи́ться | pf; случи́тся; ipf случа́ться | | succedere | happen | Что случи́лось? = Che cosa è successo?
+v | возвраща́ть | ipf; pf верну́ть | | restituire | return | Банк возвраща́ет де́ньги. = La banca restituisce i soldi.
+v | возвраща́ться | ipf; pf верну́ться | | tornare | return | Я возвраща́юсь домо́й. = Torno a casa.
+n | персона́л | m | - | personale | staff | Ме́неджер по персона́лу. = Responsabile del personale.
+n | порошо́к | m gen. порошка́ | порошки́ | polvere; detersivo in polvere | powder | Стира́льный порошо́к. = Detersivo per bucato.
+n | парко́вка | f | парко́вки | parcheggio | car park | Пла́тная парко́вка. = Parcheggio a pagamento.
+n | поря́док | m gen. поря́дка | - | ordine; всё в поря́дке = va tutto bene | order | Всё в поря́дке. = Va tutto bene.
+n | проведе́ние | n | - | svolgimento, esecuzione | conducting | Проведе́ние прове́рки. = Lo svolgimento della verifica.
+n | возвра́т | m | - | restituzione, rimborso | refund | Возвра́т средств. = Il rimborso del denaro.
+n | сре́дство | n | сре́дства | mezzo; (pl.) fondi, denaro | means; funds | Возвра́т средств. = Il rimborso del denaro.
+adv | плюс | | | più (in un conto) | plus | Пятьдеся́т ты́сяч плюс коммуна́лка. = Cinquantamila più le spese.

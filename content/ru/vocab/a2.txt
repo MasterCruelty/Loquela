@@ -1,0 +1,291 @@
+# Ле́ксика A2.
+
+## Verbi di moto
+v | ходи́ть | ipf; хожу́, хо́дишь | | andare (a piedi: abitudine, andata e ritorno) | go (on foot, regularly) | Я ча́сто хожу́ в кино́. = Vado spesso al cinema.
+v | е́здить | ipf; е́зжу, е́здишь | | andare (con un mezzo: abitudine, andata e ritorno) | go (by transport, regularly) | Ле́том мы е́здим на мо́ре. = D'estate andiamo al mare.
+v | лете́ть | ipf; лечу́, лети́шь; pf полете́ть | | volare (una direzione) | fly | За́втра я лечу́ в Москву́. = Domani volo a Mosca.
+v | лета́ть | ipf | | volare (abitudine) | fly (regularly) | Я не люблю́ лета́ть. = Non mi piace volare.
+v | нести́ | ipf; несу́, несёшь; past нёс, несла́ | | portare (a piedi, una direzione) | carry | Что ты несёшь? = Che cosa porti?
+v | носи́ть | ipf; ношу́, но́сишь | | portare (abitudine); indossare | carry; wear | Она́ но́сит очки́. = Porta gli occhiali.
+v | везти́ | ipf; везу́, везёшь; past вёз, везла́ | | portare (con un mezzo, una direzione); мне везёт = ho fortuna | transport | Такси́ везёт нас в аэропо́рт. = Il taxi ci porta all'aeroporto.
+v | вози́ть | ipf; вожу́, во́зишь | | portare (con un mezzo, abitudine) | drive (regularly) | Па́па во́зит дете́й в шко́лу. = Papà porta i bambini a scuola.
+v | бе́гать | ipf | | correre (abitudine) | run | Я бе́гаю по утра́м. = Corro la mattina.
+v | бежа́ть | ipf; pres бегу́, бежи́шь, бежи́т, бежи́м, бежи́те, бегу́т | | correre (una direzione) | run | Куда́ ты бежи́шь? = Dove corri?
+v | пое́хать | pf; пое́ду, пое́дешь | | partire, andare (con un mezzo) | go (set off) | Пое́хали! = Partiamo!
+v | уйти́ | pf; уйду́, уйдёшь; past ушёл, ушла́ | | andarsene | leave | Он уже́ ушёл. = Se n'è già andato.
+v | прие́хать | pf; прие́ду, прие́дешь; imp приезжа́й; ipf приезжа́ть | | arrivare (con un mezzo) | arrive | Он прие́хал из Ита́лии. = È arrivato dall'Italia.
+v | приезжа́ть | ipf; pf прие́хать | | arrivare (con un mezzo) | arrive | Приезжа́йте к нам! = Venite a trovarci!
+v | приходи́ть | ipf; прихожу́, прихо́дишь; pf прийти́ | | arrivare, venire (a piedi) | come | Приходи́ ещё! = Torna ancora!
+v | уходи́ть | ipf; ухожу́, ухо́дишь; pf уйти́ | | andarsene | leave | Ты уже́ ухо́дишь? = Te ne vai già?
+adv | пешко́м | | | a piedi | on foot | Я хожу́ на рабо́ту пешко́м. = Vado al lavoro a piedi.
+
+## Verbi: coppie d'aspetto e altri
+v | дава́ть | ipf; даю́, даёшь; imp дава́й; pf дать | | dare | give | Он всегда́ даёт хоро́шие сове́ты. = Dà sempre buoni consigli.
+v | дать | pf; pres дам, дашь, даст, дади́м, дади́те, даду́т; past дал, дала́; imp дай | | dare | give | Да́йте, пожа́луйста, хлеб. = Mi dia il pane, per favore.
+v | брать | ipf; беру́, берёшь; past брал, брала́; pf взять | | prendere | take | Бери́ ещё! = Prendine ancora!
+v | взять | pf; возьму́, возьмёшь; past взял, взяла́; ipf брать | | prendere | take | Я возьму́ такси́. = Prenderò un taxi.
+v | начина́ть | ipf; pf нача́ть | | cominciare (qualcosa) | begin | Мы начина́ем уро́к. = Cominciamo la lezione.
+v | нача́ть | pf; начну́, начнёшь; past на́чал, начала́; ipf начина́ть | | cominciare | begin | Я начну́ за́втра. = Comincerò domani.
+v | начина́ться | ipf; pf нача́ться | | cominciare (da solo) | start | Фильм начина́ется в во́семь. = Il film comincia alle otto.
+v | конча́ться | ipf; pf ко́нчиться | | finire | end | Уро́к конча́ется в три. = La lezione finisce alle tre.
+v | открыва́ть | ipf; pf откры́ть | | aprire | open | Не открыва́йте окно́! = Non aprite la finestra!
+v | открыва́ться | ipf; pf откры́ться | | aprirsi | open | Магази́н открыва́ется в де́вять. = Il negozio apre alle nove.
+v | закрыва́ть | ipf; pf закры́ть | | chiudere | close | Мы закрыва́ем в семь. = Chiudiamo alle sette.
+v | встава́ть | ipf; встаю́, встаёшь; pf встать | | alzarsi | get up | Обы́чно я встаю́ в семь. = Di solito mi alzo alle sette.
+v | встать | pf; вста́ну, вста́нешь; ipf встава́ть | | alzarsi | get up | Сего́дня я встал в де́вять. = Oggi mi sono alzato alle nove.
+v | реша́ть | ipf; pf реши́ть | | risolvere; decidere | solve; decide | Он до́лго реша́л зада́чу. = Ha cercato a lungo di risolvere il problema.
+v | реши́ть | pf; решу́, реши́шь; ipf реша́ть | | risolvere; decidere | solve; decide | Я реши́л учи́ть ру́сский. = Ho deciso di studiare il russo.
+v | забыва́ть | ipf; pf забы́ть | | dimenticare | forget | Я всегда́ забыва́ю ключи́. = Dimentico sempre le chiavi.
+v | забы́ть | pf; забу́ду, забу́дешь; ipf забыва́ть | | dimenticare | forget | Не забу́дь ключи́! = Non dimenticare le chiavi!
+v | помни́ть | ipf; по́мню, по́мнишь | | ricordare | remember | Я по́мню э́тот день. = Ricordo quel giorno.
+v | дари́ть | ipf; дарю́, да́ришь; pf подари́ть | | regalare | give (a present) | Я дарю́ пода́рок бра́ту. = Regalo un regalo a mio fratello.
+v | нра́виться | ipf; нра́влюсь, нра́вишься; pf понра́виться | | piacere (a qualcuno: dativo) | like | Мне нра́вится Москва́. = Mi piace Mosca.
+v | стать | pf; ста́ну, ста́нешь; ipf станови́ться | | diventare (+ strumentale); mettersi a | become | Он хо́чет стать врачо́м. = Vuole diventare medico.
+v | интересова́ться | ipf | | interessarsi di (+ strumentale) | be interested | Я интересу́юсь исто́рией. = Mi interesso di storia.
+v | мыть | ipf; мо́ю, мо́ешь; pf помы́ть | | lavare | wash | Я мо́ю ру́ки. = Mi lavo le mani.
+v | мы́ться | ipf; мо́юсь, мо́ешься | | lavarsi | wash oneself | Ребёнок мо́ется. = Il bambino si lava.
+v | одева́ться | ipf; pf оде́ться | | vestirsi | get dressed | Я бы́стро одева́юсь. = Mi vesto in fretta.
+v | раздева́ться | ipf; pf разде́ться | | spogliarsi; togliersi il cappotto | take off one's coat | Раздева́йтесь, пожа́луйста. = Si tolga il cappotto, prego.
+v | встреча́ться | ipf; pf встре́титься | | incontrarsi, vedersi | meet | Мы встреча́емся по суббо́там. = Ci vediamo il sabato.
+v | встре́титься | pf; встре́чусь, встре́тишься; ipf встреча́ться | | incontrarsi | meet | Встре́тимся пе́ред теа́тром. = Ci vediamo davanti al teatro.
+v | знако́миться | ipf; знако́млюсь, знако́мишься; pf познако́миться | | fare conoscenza | get acquainted | Дава́йте познако́мимся! = Facciamo conoscenza!
+v | целова́ться | ipf; pf поцелова́ться | | baciarsi | kiss | Они́ целу́ются. = Si baciano.
+v | смея́ться | ipf; смею́сь, смеёшься | | ridere | laugh | Почему́ ты смеёшься? = Perché ridi?
+v | боя́ться | ipf; бою́сь, бои́шься | | avere paura (+ genitivo) | be afraid | Я бою́сь соба́к. = Ho paura dei cani.
+v | ку́шать | ipf | | mangiare (cortese, ai bambini) | eat | Ку́шайте, пожа́луйста! = Mangi, prego!
+v | попро́бовать | pf; попро́бую, попро́буешь; ipf про́бовать | | assaggiare, provare | try; taste | Мо́жно попро́бовать? = Posso assaggiare?
+v | плати́ть | ipf; плачу́, пла́тишь; pf заплати́ть | | pagare | pay | Я плачу́ ка́ртой. = Pago con la carta.
+v | лежа́ть | ipf; лежу́, лежи́шь | | stare sdraiato; trovarsi (oggetti) | lie | Вам на́до лежа́ть. = Deve stare a letto.
+v | сиде́ть | ipf; сижу́, сиди́шь | | stare seduto | sit | Вы сиди́те на моём ме́сте. = Lei è seduto al mio posto.
+v | стоя́ть | ipf; стою́, стои́шь | | stare in piedi; trovarsi | stand | Маши́на стои́т у до́ма. = La macchina è davanti a casa.
+v | принима́ть | ipf; pf приня́ть | | prendere (medicine); ricevere | take; receive | Принима́йте табле́тки два ра́за в день. = Prenda le compresse due volte al giorno.
+v | ка́шлять | ipf | | tossire | cough | Я немно́го ка́шляю. = Tossisco un po'.
+v | жа́ловаться | ipf; pf пожа́ловаться | | lamentarsi (на + acc.) | complain | На что жа́луетесь? = Che disturbi ha?
+v | выздора́вливать | ipf; pf вы́здороветь | | guarire | recover | Выздора́вливайте! = Guarisca presto!
+v | отправля́ться | ipf; pf отпра́виться | | partire (mezzi, viaggi) | depart | По́езд отправля́ется в де́сять. = Il treno parte alle dieci.
+v | прибыва́ть | ipf; pf прибы́ть | | arrivare (mezzi, ufficiale) | arrive | По́езд прибыва́ет в два. = Il treno arriva alle due.
+v | объявля́ть | ipf; pf объяви́ть | | annunciare | announce | Платфо́рму объявля́ют за полчаса́. = Il binario lo annunciano mezz'ora prima.
+v | каза́ться | ipf; ка́жется (impersonale) | | sembrare; мне ка́жется = mi sembra | seem | Ка́жется, вы сиди́те на моём ме́сте. = Mi sembra che lei sia al mio posto.
+v | угоща́ться | ipf | | servirsi (di cibo offerto) | help oneself | Угоща́йтесь! = Si serva!
+v | стесня́ться | ipf | | essere timido, fare complimenti | be shy | Не стесня́йся! = Non fare complimenti!
+v | отказа́ться | pf; откажу́сь, отка́жешься; ipf отка́зываться | | rifiutare (от + gen.) | refuse | От ча́я не откажу́сь. = Il tè non lo rifiuto.
+v | вы́пить | pf; вы́пью, вы́пьешь; ipf пить | | bere (tutto); fare un brindisi | drink | Дава́йте вы́пьем! = Beviamo!
+v | иска́ть | ipf; ищу́, и́щешь | | cercare | look for | Кого́ ты и́щешь? = Chi cerchi?
+v | пла́вать | ipf | | nuotare | swim | Я люблю́ пла́вать. = Mi piace nuotare.
+v | организова́ть | ipf/pf | | organizzare | organize | Мы организу́ем пра́здник. = Organizziamo una festa.
+
+## Casa, città e tempo libero
+n | ры́нок | m gen. ры́нка | ры́нки | mercato | market | Мы на ры́нке. = Siamo al mercato.
+n | суперма́ркет | m | суперма́ркеты | supermercato | supermarket | Суперма́ркет откры́т. = Il supermercato è aperto.
+n | паке́т | m | паке́ты | sacchetto | bag | Паке́т ну́жен? = Le serve un sacchetto?
+n | помидо́р | m | помидо́ры | pomodoro | tomato | Килогра́мм помидо́ров. = Un chilo di pomodori.
+n | огуре́ц | m gen. огурца́ | огурцы́ | cetriolo | cucumber | Полкило́ огурцо́в. = Mezzo chilo di cetrioli.
+n | карто́шка | f | - | patate (colloquiale) | potatoes | Жа́реная карто́шка. = Patate fritte.
+n | творо́г | m gen. творога́ | - | tvorog, formaggio fresco simile alla ricotta | cottage cheese | Творога́ нет. = Il tvorog non c'è.
+n | мёд | m | - | miele | honey | Чай с мёдом. = Tè con il miele.
+n | яйцо́ | n | я́йца | uovo | egg | Два яйца́. = Due uova.
+n | ма́сло | n | - | burro; olio | butter; oil | Хлеб с ма́слом. = Pane e burro.
+n | пирожо́к | m gen. пирожка́ | пирожки́ | pirožok, fagottino ripieno | small pie | Пирожки́ с капу́стой. = Pirožki al cavolo.
+n | голубцы́ | pl | - | involtini di cavolo | cabbage rolls | Ба́бушкины голубцы́. = Gli involtini della nonna.
+n | капу́ста | f | - | cavolo | cabbage | Суп из капу́сты. = Zuppa di cavolo.
+n | торт | m | то́рты | torta | cake | Торт к ча́ю. = Una torta per il tè.
+n | еда́ | f | - | cibo; pasto | food; meal | По́сле еды́. = Dopo i pasti.
+n | килогра́мм | m | килогра́ммы | chilogrammo | kilogram | Килогра́мм я́блок. = Un chilo di mele.
+n | кило́ | n | кило́ | chilo (colloquiale, invariabile); полкило́ = mezzo chilo | kilo | Полкило́ сы́ра. = Mezzo chilo di formaggio.
+n | грамм | m | гра́ммы | grammo | gram | Две́сти гра́ммов. = Duecento grammi.
+n | цвето́к | m gen. цветка́ | цветы́ | fiore | flower | Э́то тебе́ — цветы́. = Questi sono per te, dei fiori.
+n | та́почки | pl | - | pantofole | slippers | Та́почки вот здесь. = Le pantofole sono qui.
+n | го́сти | pl | - | ospiti; в го́сти = in visita | guests | Мы идём в го́сти. = Andiamo a trovare degli amici.
+n | хозя́йка | f | хозя́йки | padrona di casa | hostess | За хозя́йку! = Alla padrona di casa!
+n | хозя́ин | m | хозя́ева | padrone di casa | host | Хозя́ин до́ма. = Il padrone di casa.
+n | пра́здник | m | пра́здники | festa | holiday; party | С пра́здником! = Buona festa!
+n | день рожде́ния | m | дни рожде́ния | compleanno | birthday | С днём рожде́ния! = Buon compleanno!
+n | тост | m | то́сты | brindisi | toast | Пе́рвый тост. = Il primo brindisi.
+n | сове́т | m | сове́ты | consiglio | advice | Хоро́ший сове́т. = Un buon consiglio.
+n | зада́ча | f | зада́чи | problema, compito | task; problem | Тру́дная зада́ча. = Un problema difficile.
+n | аэропо́рт | m | аэропо́рты | aeroporto | airport | Мы е́дем в аэропо́рт. = Andiamo all'aeroporto.
+n | самолёт | m | самолёты | aereo | plane | Я лечу́ на самолёте. = Viaggio in aereo.
+n | ваго́н | m | ваго́ны | carrozza, vagone | carriage | Пя́тый ваго́н. = La carrozza cinque.
+n | платфо́рма | f | платфо́рмы | marciapiede, binario | platform | С тре́тьей платфо́рмы. = Dal binario tre.
+n | табло́ | n | табло́ | tabellone (invariabile) | departure board | Смотри́те на табло́. = Guardi il tabellone.
+n | па́спорт | m | паспорта́ | passaporto | passport | Ваш па́спорт, пожа́луйста. = Il suo passaporto, per favore.
+n | касси́р | m f. касси́рша | касси́ры | cassiere | cashier | Касси́р даёт биле́т. = Il cassiere dà il biglietto.
+n | пассажи́р | m | пассажи́ры | passeggero | passenger | Пассажи́ры ждут. = I passeggeri aspettano.
+n | внима́ние | n | - | attenzione | attention | Внима́ние! = Attenzione!
+n | прохо́д | m | прохо́ды | corridoio, passaggio | aisle | Ме́сто у прохо́да. = Posto corridoio.
+n | путеше́ствие | n | путеше́ствия | viaggio | journey | Интере́сное путеше́ствие. = Un viaggio interessante.
+n | о́тпуск | m | отпуска́ | ferie | holiday (leave) | Я в о́тпуске. = Sono in ferie.
+n | река́ | f | ре́ки | fiume | river | Река́ Нева́. = Il fiume Neva.
+n | лес | m | леса́ | bosco | forest | Мы гуля́ем в лесу́. = Passeggiamo nel bosco.
+n | да́ча | f | да́чи | dacia, casa di campagna | dacha | Ле́том мы на да́че. = D'estate siamo alla dacia.
+n | пляж | m | пля́жи | spiaggia | beach | На пля́же жа́рко. = In spiaggia fa caldo.
+n | кварта́л | m | кварта́лы | isolato; quartiere | block | В на́шем кварта́ле. = Nel nostro quartiere.
+n | собо́р | m | собо́ры | cattedrale | cathedral | Каза́нский собо́р. = La cattedrale di Kazan'.
+n | це́рковь | f gen. це́ркви | це́ркви | chiesa | church | Ста́рая це́рковь. = Una vecchia chiesa.
+n | дворе́ц | m gen. дворца́ | дворцы́ | palazzo (reale) | palace | Зи́мний дворе́ц. = Il Palazzo d'Inverno.
+n | ле́стница | f | ле́стницы | scala | stairs | Ле́стница на второ́й эта́ж. = La scala al primo piano.
+n | лифт | m | ли́фты | ascensore | lift | Лифт не рабо́тает. = L'ascensore non funziona.
+n | хо́бби | n | хо́бби | hobby (invariabile) | hobby | Како́е у тебя́ хо́бби? = Qual è il tuo hobby?
+n | фотогра́фия | f | фотогра́фии | fotografia | photo | Краси́вая фотогра́фия. = Una bella foto.
+n | игра́ | f | и́гры | gioco; partita | game | Интере́сная игра́. = Un gioco interessante.
+n | вы́ставка | f | вы́ставки | mostra | exhibition | Мы ходи́ли на вы́ставку. = Siamo stati a una mostra.
+n | ка́рточка | f | ка́рточки | tessera, cartoncino | card | Ка́рточка метро́. = La tessera della metro.
+n | сда́ча | f | - | resto | change | Без сда́чи? = Ha i soldi giusti?
+n | де́ньги | pl gen. де́нег | - | soldi | money | У меня́ нет де́нег. = Non ho soldi.
+n | цена́ | f | це́ны | prezzo | price | Хоро́шая цена́. = Un buon prezzo.
+n | раз | m | разы́ | volta; два ра́за = due volte | time (occurrence) | Два ра́за в день. = Due volte al giorno.
+n | полчаса́ | m | - | mezz'ora | half an hour | Че́рез полчаса́. = Tra mezz'ora.
+
+## Corpo e salute
+n | поликли́ника | f | поликли́ники | poliambulatorio | clinic | Я иду́ в поликли́нику. = Vado al poliambulatorio.
+n | до́ктор | m | доктора́ | dottore | doctor | Спаси́бо, до́ктор! = Grazie, dottore!
+n | го́рло | n | - | gola | throat | У меня́ боли́т го́рло. = Mi fa male la gola.
+n | живо́т | m gen. живота́ | животы́ | pancia | stomach | У меня́ боли́т живо́т. = Mi fa male la pancia.
+n | зуб | m | зу́бы | dente | tooth | У меня́ боля́т зу́бы. = Mi fanno male i denti.
+n | спина́ | f | спи́ны | schiena | back | У меня́ боли́т спина́. = Mi fa male la schiena.
+n | рот | m gen. рта | рты | bocca | mouth | Откро́йте рот. = Apra la bocca.
+n | у́хо | n | у́ши | orecchio | ear | У меня́ боли́т у́хо. = Mi fa male l'orecchio.
+n | лицо́ | n | ли́ца | viso | face | Краси́вое лицо́. = Un bel viso.
+n | се́рдце | n | сердца́ | cuore | heart | Здоро́вое се́рдце. = Un cuore sano.
+n | температу́ра | f | температу́ры | temperatura; febbre | temperature; fever | У меня́ температу́ра. = Ho la febbre.
+n | ка́шель | m gen. ка́шля | - | tosse | cough | У меня́ ка́шель. = Ho la tosse.
+n | на́сморк | m | - | raffreddore (naso chiuso) | runny nose | У меня́ на́сморк. = Ho il naso che cola.
+n | просту́да | f | просту́ды | raffreddore | cold | Э́то просту́да. = È un raffreddore.
+n | грипп | m | - | influenza | flu | У него́ грипп. = Ha l'influenza.
+n | лека́рство | n | лека́рства | medicina | medicine | Лека́рство от ка́шля. = Una medicina per la tosse.
+n | реце́пт | m | реце́пты | ricetta (medica e di cucina) | prescription; recipe | Вот реце́пт. = Ecco la ricetta.
+n | табле́тка | f | табле́тки | compressa | pill | Принима́йте табле́тки. = Prenda le compresse.
+n | здоро́вье | n | - | salute | health | За ва́ше здоро́вье! = Alla sua salute!
+n | сон | m gen. сна | сны | sonno; sogno | sleep; dream | Мне ма́ло сна. = Dormo poco.
+adj | здоро́вый | | | sano | healthy | Здоро́вая еда́. = Cibo sano.
+adj | больно́й | | | malato | ill | Больно́й ребёнок. = Un bambino malato.
+adj | сыт | сыта́, сы́ты | | sazio (forma breve) | full | Я уже́ сыт. = Sono già sazio.
+adj | ну́жен | нужна́, ну́жно, нужны́ | | necessario, che serve (forma breve) | needed | Мне ну́жен биле́т. = Mi serve un biglietto.
+
+## Aggettivi e comparativi
+adj | сла́дкий | сла́ще | | dolce | sweet | Сла́дкие помидо́ры. = Pomodori dolci.
+adj | ме́дленный | | | lento | slow | Ме́дленный по́езд. = Un treno lento.
+adj | ближа́йший | | | il più vicino | nearest | Ближа́йшая апте́ка. = La farmacia più vicina.
+adj | прекра́сный | | | splendido | wonderful | Прекра́сный ве́чер. = Una splendida serata.
+adj | скоростно́й | | | veloce, ad alta velocità | high-speed | Скоростно́й по́езд. = Un treno ad alta velocità.
+adj | откры́тый | | | aperto | open | Откры́тое окно́. = Una finestra aperta.
+adj | закры́тый | | | chiuso | closed | Магази́н закры́т. = Il negozio è chiuso.
+adj | ка́ждый | | | ogni | every | Ка́ждый день. = Ogni giorno.
+adj | са́мый | | | il più (superlativo) | the most | Са́мый большо́й го́род. = La città più grande.
+adj | второ́й | | | secondo | second | Второ́й эта́ж. = Il secondo piano.
+adj | тре́тий | тре́тья, тре́тье, тре́тьи, тре́тьего, тре́тьей, тре́тьему, тре́тью, тре́тьим, тре́тьем | | terzo (тре́тья, тре́тье) | third | Тре́тья платфо́рма. = Il terzo binario.
+adj | четвёртый | | | quarto | fourth | Четвёртый ваго́н. = La quarta carrozza.
+adj | шесто́й | | | sesto | sixth | Шесто́й ваго́н. = La sesta carrozza.
+adj | интере́снее | | | più interessante (invariabile) | more interesting | Кни́га интере́снее фи́льма. = Il libro è più interessante del film.
+adj | лу́чше | | | meglio, migliore (comparativo di хоро́ший) | better | Так лу́чше. = Così è meglio.
+adj | ху́же | | | peggio, peggiore (comparativo di плохо́й) | worse | Сего́дня ху́же. = Oggi va peggio.
+adj | бо́льше | | | più (grande) (comparativo di большо́й, мно́го) | bigger; more | Москва́ бо́льше. = Mosca è più grande.
+adj | ме́ньше | | | meno, più piccolo | smaller; less | Рим ме́ньше. = Roma è più piccola.
+adj | доро́же | | | più caro | more expensive | Э́то доро́же. = Questo è più caro.
+adj | деше́вле | | | più economico | cheaper | Там деше́вле. = Là costa meno.
+adj | моло́же | | | più giovane | younger | Она́ моло́же меня́. = È più giovane di me.
+adj | ста́рше | | | più grande (età) | older | Брат ста́рше меня́. = Mio fratello è più grande di me.
+adj | вы́ше | | | più alto | higher | Он вы́ше меня́. = È più alto di me.
+adj | ле́гче | | | più facile, più leggero | easier | Так ле́гче. = Così è più facile.
+adj | быстре́е | | | più veloce | faster | По́езд быстре́е. = Il treno è più veloce.
+adj | тепле́е | | | più caldo | warmer | Сего́дня тепле́е. = Oggi fa più caldo.
+adj | ме́дленнее | | | più lento, più lentamente | slower | Говори́те ме́дленнее. = Parli più lentamente.
+
+## Avverbi, preposizioni e parole utili
+adv | обы́чно | | | di solito | usually | Обы́чно я встаю́ в семь. = Di solito mi alzo alle sette.
+adv | наконе́ц | | | finalmente, alla fine | finally | Наконе́ц ты пришёл! = Finalmente sei arrivato!
+adv | вдруг | | | all'improvviso | suddenly | Вдруг пошёл дождь. = All'improvviso è cominciato a piovere.
+adv | сра́зу | | | subito | immediately | Я сра́зу по́нял. = Ho capito subito.
+adv | до́лго | | | a lungo | for a long time | Мы до́лго гуля́ли. = Abbiamo passeggiato a lungo.
+adv | ну́жно | | | bisogna, è necessario (+ dativo) | it is necessary | Мне ну́жно идти́. = Devo andare.
+adv | нельзя́ | | | non si può, è vietato | must not | Здесь нельзя́ кури́ть. = Qui non si può fumare.
+adv | пора́ | | | è ora; мне пора́ = devo andare | it's time | Мне пора́. = Devo andare.
+adv | осо́бенно | | | soprattutto | especially | Осо́бенно но́чью. = Soprattutto di notte.
+adv | отсю́да | | | da qui | from here | Отсю́да далеко́? = È lontano da qui?
+adv | отту́да | | | da là | from there | Он прие́хал отту́да. = È arrivato da là.
+adv | так | | | così | so; like this | Так лу́чше. = Così è meglio.
+adv | по-мо́ему | | | secondo me | in my opinion | По-мо́ему, э́то хорошо́. = Secondo me va bene.
+phr | к сожале́нию | | | purtroppo | unfortunately | К сожале́нию, нет. = Purtroppo no.
+phr | всё вме́сте | | | in tutto | altogether | Всё вме́сте ты́сяча рубле́й. = In tutto mille rubli.
+phr | что вам | | | che cosa desidera? | what would you like? | Что вам? — Хлеб. = Che cosa desidera? — Pane.
+phr | здоро́во | | | ciao (molto informale, tra uomini) | hey | Здоро́во, Серёга! = Ciao, Serëga!
+phr | добро́ пожа́ловать | | | benvenuto | welcome | Добро́ пожа́ловать! = Benvenuti!
+phr | ой | | | oh, ahi (esclamazione) | oh | Ой, извини́те! = Oh, mi scusi!
+prep | по́сле | | | dopo (+ genitivo) | after | По́сле обе́да. = Dopo pranzo.
+prep | о́коло | | | vicino a; circa (+ genitivo) | near; about | О́коло до́ма. = Vicino a casa.
+prep | напро́тив | | | di fronte a (+ genitivo) | opposite | Напро́тив вокза́ла. = Di fronte alla stazione.
+prep | по | | | per, lungo (+ dativo); по суббо́там = il sabato | along; by | Мы гуля́ем по го́роду. = Passeggiamo per la città.
+prep | ме́жду | | | tra (+ strumentale) | between | Ме́жду до́мом и па́рком. = Tra la casa e il parco.
+prep | над | | | sopra (+ strumentale) | above | Ла́мпа над столо́м. = La lampada sopra il tavolo.
+prep | под | | | sotto (+ strumentale: stato; + accusativo: moto) | under | Кот под столо́м. = Il gatto è sotto il tavolo.
+prep | пе́ред | | | davanti a; prima di (+ strumentale) | in front of; before | Пе́ред теа́тром. = Davanti al teatro.
+prep | ря́дом | | | accanto; ря́дом с + strumentale | next to | Ря́дом с метро́. = Accanto alla metro.
+prep | про | | | di, su (+ accusativo, colloquiale) | about | Фильм про любо́вь. = Un film d'amore.
+konj | чем | | | che, di (nei paragoni) | than | Лу́чше, чем вчера́. = Meglio di ieri.
+pron | себя́ | | | sé, se stesso | oneself | Он ду́мает о себе́. = Pensa a sé.
+pron | весь | | | tutto (вся, всё, все) | all | Весь день. = Tutto il giorno.
+pron | сам | | | stesso (сама́, само́, са́ми) | oneself | Я сам. = Da solo / Io stesso.
+
+## Numeri
+num | оди́ннадцать | | | undici | eleven | Оди́ннадцать часо́в. = Le undici.
+num | двена́дцать | | | dodici | twelve | Двена́дцать ме́сяцев. = Dodici mesi.
+num | трина́дцать | | | tredici | thirteen | Трина́дцать лет. = Tredici anni.
+num | четы́рнадцать | | | quattordici | fourteen | В четы́рнадцать пятна́дцать. = Alle quattordici e quindici.
+num | пятна́дцать | | | quindici | fifteen | Пятна́дцать мину́т. = Quindici minuti.
+num | шестна́дцать | | | sedici | sixteen | Шестна́дцать лет. = Sedici anni.
+num | семна́дцать | | | diciassette | seventeen | Семна́дцать часо́в. = Le diciassette.
+num | восемна́дцать | | | diciotto | eighteen | Восемна́дцать лет. = Diciotto anni.
+num | девятна́дцать | | | diciannove | nineteen | Девятна́дцать рубле́й. = Diciannove rubli.
+num | шестьдеся́т | | | sessanta | sixty | Шестьдеся́т лет. = Sessant'anni.
+num | се́мьдесят | | | settanta | seventy | Се́мьдесят рубле́й. = Settanta rubli.
+num | во́семьдесят | | | ottanta | eighty | Во́семьдесят лет. = Ottant'anni.
+num | две́сти | | | duecento | two hundred | Две́сти гра́ммов. = Duecento grammi.
+num | три́ста | | | trecento | three hundred | Три́ста рубле́й. = Trecento rubli.
+num | четы́реста | | | quattrocento | four hundred | Четы́реста рубле́й. = Quattrocento rubli.
+num | шестьсо́т | | | seicento | six hundred | Шестьсо́т рубле́й. = Seicento rubli.
+num | семьсо́т | | | settecento | seven hundred | Семьсо́т рубле́й. = Settecento rubli.
+num | восемьсо́т | | | ottocento | eight hundred | Восемьсо́т рубле́й. = Ottocento rubli.
+num | девятьсо́т | | | novecento | nine hundred | Девятьсо́т рубле́й. = Novecento rubli.
+num | миллио́н | | | milione | million | Миллио́н рубле́й. = Un milione di rubli.
+
+## Grammatica: i nomi dei casi
+n | паде́ж | m gen. падежа́ | падежи́ | caso (grammaticale) | case | В ру́сском языке́ шесть падеже́й. = In russo ci sono sei casi.
+adj | имени́тельный | | | nominativo | nominative | Имени́тельный паде́ж. = Il caso nominativo.
+adj | роди́тельный | | | genitivo | genitive | Роди́тельный паде́ж. = Il caso genitivo.
+adj | да́тельный | | | dativo | dative | Да́тельный паде́ж. = Il caso dativo.
+adj | вини́тельный | | | accusativo | accusative | Вини́тельный паде́ж. = Il caso accusativo.
+adj | твори́тельный | | | strumentale | instrumental | Твори́тельный паде́ж. = Il caso strumentale.
+adj | предло́жный | | | prepositivo | prepositional | Предло́жный паде́ж. = Il caso prepositivo.
+n | вид | m | ви́ды | aspetto (del verbo); vista | aspect; view | Соверше́нный вид. = Aspetto perfettivo.
+adj | соверше́нный | | | perfettivo; perfetto | perfective; perfect | Соверше́нный вид. = Aspetto perfettivo.
+adj | несоверше́нный | | | imperfettivo | imperfective | Несоверше́нный вид. = Aspetto imperfettivo.
+
+## Persone e nomi
+n | колле́га | m | колле́ги | collega | colleague | Мой но́вый колле́га. = Il mio nuovo collega.
+n | продаве́ц | m gen. продавца́ f. продавщи́ца | продавцы́ | venditore, commesso | shop assistant | Продаве́ц в магази́не. = Il commesso nel negozio.
+n | официа́нт | m f. официа́нтка | официа́нты | cameriere | waiter | Официа́нт, счёт! = Cameriere, il conto!
+n | терапе́вт | m | терапе́вты | medico di base | GP | Я иду́ к терапе́вту. = Vado dal medico di base.
+n | больни́чный | m | больни́чные | certificato di malattia | sick note | Мне ну́жен больни́чный. = Mi serve il certificato di malattia.
+
+## Viaggi in treno e altre parole delle situazioni
+n | купе́ | n | купе́ | scompartimento (invariabile) | compartment | Мы е́дем в купе́. = Viaggiamo in scompartimento.
+n | плацка́рт | m | - | vagone con cuccette aperte | open sleeper car | Биле́т в плацка́рт. = Un biglietto in cuccetta aperta.
+n | перро́н | m | перро́ны | marciapiede (della stazione) | platform | Мы ждём на перро́не. = Aspettiamo sul marciapiede.
+n | эконо́м | m | - | classe economica (colloquiale) | economy class | Ваго́н эконо́м. = Carrozza economy.
+n | би́знес | m | - | affari; classe business | business | Ваго́н би́знес. = Carrozza business.
+n | полкило́ | n | - | mezzo chilo (+ genitivo) | half a kilo | Полкило́ сы́ра. = Mezzo chilo di formaggio.
+n | сы́рники | pl | - | frittelle di tvorog | cottage cheese pancakes | На за́втрак сы́рники. = A colazione sirniki.
+n | горчи́чники | pl | - | impacchi di senape | mustard plasters | Ба́бушка ста́вит горчи́чники. = La nonna mette gli impacchi di senape.
+adv | почём | | | a quanto? (prezzo, colloquiale) | how much (each)? | Почём помидо́ры? = A quanto sono i pomodori?
+adv | по утра́м | | | la mattina (abitualmente) | in the mornings | Я бе́гаю по утра́м. = Corro la mattina.
+adj | жа́реный | | | fritto, arrostito | fried | Жа́реная карто́шка. = Patate fritte.
+adj | ба́бушкин | ба́бушкина, ба́бушкино, ба́бушкины, ба́бушкиной | | della nonna | grandma's | Ба́бушкин пиро́г. = La torta della nonna.
+adj | каза́нский | | | di Kazan' | Kazan (adj.) | Каза́нский вокза́л. = La stazione Kazanskij.
+adj | зи́мний | | | invernale | winter (adj.) | Зи́мний дворе́ц. = Il Palazzo d'Inverno.
+adj | ленингра́дский | | | di Leningrado | Leningrad (adj.) | Ленингра́дский вокза́л. = La stazione Leningradskij.
+v | кури́ть | ipf; курю́, ку́ришь | | fumare | smoke | Здесь нельзя́ кури́ть. = Qui non si può fumare.
+np | Каза́нь | f | | Kazan' | Kazan | Мы е́дем в Каза́нь. = Andiamo a Kazan'.
+np | Нева́ | f | | Neva (fiume) | Neva | Река́ Нева́. = Il fiume Neva.
+np | Санкт-Петербу́рг | m | | San Pietroburgo (nome ufficiale) | Saint Petersburg | По́езд Москва́ — Санкт-Петербу́рг. = Il treno Mosca–San Pietroburgo.
+n | пиро́г | m gen. пирога́ | пироги́ | torta salata o dolce, pasticcio | pie | Ба́бушкин пиро́г. = La torta della nonna.
+v | ста́вить | ipf; ста́влю, ста́вишь; pf поста́вить | | mettere (in piedi), posare | put | Я ста́влю ча́шку на стол. = Metto la tazza sul tavolo.

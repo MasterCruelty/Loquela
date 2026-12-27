@@ -1,0 +1,94 @@
+# Parole ammesse senza voce nel dizionario.
+# Nomi propri di persona usati negli esempi
+Weber
+Max
+Lisa
+Roberto
+Schmidt
+Anna
+Paolo
+Thomas
+Goethe
+Peter
+Marco
+Paul
+Huber
+Lea
+Mozart
+Ludwig
+Maria
+Marias
+Pauls
+Peters
+Annas
+Lena
+Becker
+Anton
+Jonas
+Mia
+Felix
+Rossi
+Schneider
+Keller
+Pohl
+Resi
+Sepp
+Jana
+Brandt
+# Sigle e marchi
+BMW
+Siemens
+LMU
+ICE
+IC
+DB
+MVG
+MVV
+KVR
+WG
+EG
+WLAN
+TEAM
+Dr
+Wi-Fi
+App
+# Interiezioni
+Oh
+Ah
+Hm
+Hä
+Hey
+Hi
+Na
+Ach
+Sorry
+cool
+# Abbreviazioni da chat
+hdl
+lg
+vlt
+hab
+lieb
+# Nomi di strade e fermate usati negli esempi
+Goethestraße Bahnhofstraße Fürstenried West Freilassing
+# Abbreviazioni grammaticali (spiegate dove compaiono)
+Dat Akk Gen Nom Konj dat nom acc II
+# Parole inglesi usate nei confronti
+the all have where you Tomorrow his mustn get seven engineer doctor buffet house four-and-twenty blackbirds when whenever whether if fast-est more interesting wait for dream of car friend waiting best end less costless able small talk tracking casting start-up standard self-service dessert checkout check-out WhatsApp Navigator Releases Meeting Marketing Budget Software Laptop
+# Parole italiane rare non riconosciute automaticamente
+usa coniugatore Coniugatore Declinatore declinatore tabelle uno-e-venti unità-decina Austria Bologna Berta arrotata vocalizza Prenotation sostantiva subordinante dopo-tavola riascoltarsi controargomento imparali Nominalizza argomentarla interesse dev
+# Frammenti di parola (suffissi e prefissi spiegati nelle regole)
+eln ern ung heit keit schaft ion chen lein ling ismus ver zer ent emp miss ieren ura nis lich ig sam tät ment ess oge graf ns Ka Ge sten esten
+# Trascrizioni di pronuncia
+bit-tè peu scion taak taa-ghe ghe-en biia faata folks-vaa-ghen vain uain bain biine sciule scule scp sct sctraase zion in-for-ma-zion TÄT ei-napfel iot fau tset ve-laan ge-arbeit-et an-ge-rufen wohn-te-n Te-Ka-Mo-Lo TeKaMoLo
+# Forme sbagliate citate per spiegare l'errore
+heißst sammele provieren validieren brezel wärest Internet-Funk
+# Marche
+Fiat
+DOGFUB Tak
+biografie
+Dürer drittgrößte
+Obatzdn suffa
+PDF Kolumbus
+verbs fast-er aus-bei-mit-nach-seit-von-zu
+zig arbeits

@@ -1,0 +1,387 @@
+# Léxico A2.
+
+## Viaggi e vacanze
+n | viaje | m | viajes | viaggio (maschile) | trip | ¡Buen viaje! = Buon viaggio!
+n | maleta | f | maletas | valigia | suitcase | Tengo que hacer la maleta. = Devo fare la valigia.
+n | equipaje | m | equipajes | bagaglio | luggage | He perdido el equipaje. = Ho perso il bagaglio.
+n | pasaporte | m | pasaportes | passaporto | passport | ¿Tiene el pasaporte? = Ha il passaporto?
+n | reserva | f | reservas | prenotazione | booking | Tengo una reserva a nombre de Rossi. = Ho una prenotazione a nome Rossi.
+v | reservar | | | prenotare | book | He reservado una mesa para dos. = Ho prenotato un tavolo per due.
+n | vuelo | m | vuelos | volo | flight | El vuelo sale con retraso. = Il volo parte in ritardo.
+n | retraso | m | retrasos | ritardo | delay | El tren lleva veinte minutos de retraso. = Il treno ha venti minuti di ritardo.
+n | salida | f | salidas | uscita; partenza | exit; departure | La salida está a la derecha. = L'uscita è a destra.
+n | llegada | f | llegadas | arrivo | arrival | La llegada está prevista a las diez. = L'arrivo è previsto alle dieci.
+n | ida y vuelta | f | - | andata e ritorno | return | Un billete de ida y vuelta a Toledo. = Un biglietto di andata e ritorno per Toledo.
+n | mapa | m | mapas | mappa, cartina (maschile!) | map | ¿Tiene un mapa de la ciudad? = Ha una cartina della città?
+n | turista | mf | turistas | turista | tourist | Hay muchos turistas en agosto. = Ad agosto ci sono molti turisti.
+n | oficina de turismo | f | oficinas de turismo | ufficio turistico | tourist office | Pregunta en la oficina de turismo. = Chiedi all'ufficio turistico.
+n | alojamiento | m | alojamientos | alloggio | accommodation | Busco alojamiento barato. = Cerco un alloggio economico.
+n | recepción | f | recepciones | reception | reception | Deja la llave en recepción. = Lascia la chiave alla reception.
+n | habitación doble | f | habitaciones dobles | camera doppia | double room | Una habitación doble con baño. = Una camera doppia con bagno.
+n | mar | m | mares | mare (anche femminile in poesia: la mar) | sea | Me encanta el mar. = Adoro il mare.
+n | montaña | f | montañas | montagna | mountain | Este verano vamos a la montaña. = Quest'estate andiamo in montagna.
+n | isla | f | islas | isola | island | Mallorca es una isla preciosa. = Maiorca è un'isola bellissima.
+n | río | m | ríos | fiume | river | El río Guadalquivir pasa por Sevilla. = Il fiume Guadalquivir passa per Siviglia.
+n | sitio | m | sitios | posto, luogo | place | Es un sitio muy tranquilo. = È un posto molto tranquillo.
+n | lugar | m | lugares | luogo | place | Es el mejor lugar para comer. = È il posto migliore per mangiare.
+v | visitar | | | visitare | visit | Quiero visitar el Museo Reina Sofía. = Voglio visitare il museo Reina Sofía.
+v | coger | | | prendere (Spagna; in America si dice tomar) | take | Cogemos el tren de las ocho. = Prendiamo il treno delle otto.
+v | perder | | | perdere | lose; miss | He perdido el tren. = Ho perso il treno.
+v | alquilar | | | affittare, noleggiare | rent | Alquilamos un coche. = Noleggiamo una macchina.
+v | descansar | | | riposare | rest | En vacaciones solo quiero descansar. = In vacanza voglio solo riposare.
+v | bañarse | | | fare il bagno | swim; bathe | Nos bañamos en el mar. = Facciamo il bagno al mare.
+
+## Casa e vita quotidiana
+n | alquiler | m | alquileres | affitto | rent | El alquiler es muy caro en Madrid. = L'affitto è molto caro a Madrid.
+n | casero | m f. casera | caseros | padrone di casa | landlord | El casero vive en el piso de abajo. = Il padrone di casa abita al piano di sotto.
+n | compañero de piso | m f. compañera de piso | compañeros de piso | coinquilino | flatmate | Tengo dos compañeros de piso. = Ho due coinquilini.
+n | nevera | f | neveras | frigorifero | fridge | La leche está en la nevera. = Il latte è in frigo.
+n | lavadora | f | lavadoras | lavatrice | washing machine | La lavadora no funciona. = La lavatrice non funziona.
+n | calefacción | f | - | riscaldamento | heating | No funciona la calefacción. = Non funziona il riscaldamento.
+n | luz | f | luces | luce; corrente elettrica | light; electricity | Apaga la luz. = Spegni la luce.
+n | factura | f | facturas | bolletta; fattura | bill; invoice | La factura de la luz. = La bolletta della luce.
+n | basura | f | - | spazzatura | rubbish | ¿Bajas la basura? = Porti giù la spazzatura?
+n | mueble | m | muebles | mobile | piece of furniture | El piso está amueblado, con todos los muebles. = L'appartamento è ammobiliato, con tutti i mobili.
+n | sofá | m | sofás | divano (maschile) | sofa | El sofá es muy cómodo. = Il divano è molto comodo.
+n | armario | m | armarios | armadio | wardrobe | La ropa está en el armario. = I vestiti sono nell'armadio.
+n | terraza | f | terrazas | terrazza; dehors (del bar) | terrace | Tomamos algo en una terraza. = Prendiamo qualcosa in un dehors.
+n | balcón | m | balcones | balcone | balcony | El piso tiene balcón. = L'appartamento ha il balcone.
+adj | amueblado | | | ammobiliato | furnished | Busco un piso amueblado. = Cerco un appartamento ammobiliato.
+adj | cómodo | | | comodo | comfortable | Estos zapatos son muy cómodos. = Queste scarpe sono molto comode.
+adj | tranquilo | | | tranquillo | quiet | Es un barrio tranquilo. = È un quartiere tranquillo.
+adj | ruidoso | | | rumoroso | noisy | La calle es muy ruidosa. = La strada è molto rumorosa.
+adj | limpio | | | pulito | clean | La habitación está limpia. = La camera è pulita.
+adj | sucio | | | sporco | dirty | El baño está sucio. = Il bagno è sporco.
+v | limpiar | | | pulire | clean | Limpio la casa los sábados. = Pulisco la casa il sabato.
+v | lavar | | | lavare | wash | Lavo los platos. = Lavo i piatti.
+v | apagar | | | spegnere | switch off | Apaga la tele. = Spegni la TV.
+v | encender | | | accendere | switch on | Enciende la luz. = Accendi la luce.
+v | funcionar | | | funzionare | work | El ascensor no funciona. = L'ascensore non funziona.
+v | arreglar | | | aggiustare, sistemare | fix | ¿Me puedes arreglar la bici? = Mi puoi aggiustare la bici?
+v | mudarse | | | traslocare | move house | Me mudo a Valencia en mayo. = A maggio mi trasferisco a Valencia.
+v | compartir | | | condividere | share | Comparto piso con dos chicas. = Divido l'appartamento con due ragazze.
+
+## Cibo, cucina e ristorante
+n | primer plato | m | primeros platos | primo piatto | starter | De primer plato, gazpacho. = Come primo, gazpacho.
+n | segundo plato | m | segundos platos | secondo piatto | main course | De segundo, merluza. = Come secondo, nasello.
+n | postre | m | postres | dolce, dessert | dessert | ¿Qué hay de postre? = Cosa c'è per dolce?
+n | carta | f | cartas | menù (alla carta); lettera (la carta da scrivere è «papel») | menu; letter | ¿Nos trae la carta? = Ci porta il menù? || Te escribo una carta. = Ti scrivo una lettera.
+n | propina | f | propinas | mancia | tip | La propina no es obligatoria. = La mancia non è obbligatoria.
+n | gazpacho | m | gazpachos | gazpacho (zuppa fredda di pomodoro) | gazpacho | El gazpacho es perfecto en verano. = Il gazpacho è perfetto d'estate.
+n | paella | f | paellas | paella | paella | La paella valenciana lleva pollo y conejo. = La paella valenciana ha pollo e coniglio.
+n | croqueta | f | croquetas | crocchetta | croquette | Croquetas de jamón caseras. = Crocchette al prosciutto fatte in casa.
+n | calamar | m | calamares | calamaro | squid | Un bocadillo de calamares. = Un panino con calamari fritti.
+n | merluza | f | merluzas | nasello | hake | Merluza a la plancha. = Nasello alla piastra.
+n | gamba | f | gambas | gambero | prawn | Gambas al ajillo. = Gamberi all'aglio.
+n | ajo | m | ajos | aglio | garlic | No me gusta el ajo. = Non mi piace l'aglio.
+n | aceite | m | aceites | olio | oil | Aceite de oliva virgen extra. = Olio extravergine d'oliva.
+n | tomate | m | tomates | pomodoro | tomato | Pan con tomate. = Pane con pomodoro.
+n | cebolla | f | cebollas | cipolla | onion | La tortilla, ¿con cebolla o sin cebolla? = La frittata, con o senza cipolla?
+n | lechuga | f | lechugas | lattuga | lettuce | Una ensalada de lechuga y tomate. = Un'insalata di lattuga e pomodoro.
+n | plátano | m | plátanos | banana (Spagna) | banana | Los plátanos de Canarias. = Le banane delle Canarie.
+n | fresa | f | fresas | fragola | strawberry | Fresas con nata. = Fragole con panna.
+n | nata | f | natas | panna | cream | Un café con nata. = Un caffè con panna.
+n | mantequilla | f | mantequillas | burro (non «burro»: quello è l'asino!) | butter | Pan con mantequilla. = Pane e burro.
+n | chorizo | m | chorizos | salame piccante spagnolo | chorizo | Un bocadillo de chorizo. = Un panino al chorizo.
+n | botella | f | botellas | bottiglia | bottle | Una botella de agua. = Una bottiglia d'acqua.
+n | vaso | m | vasos | bicchiere (non «vaso»!) | glass | Un vaso de agua, por favor. = Un bicchiere d'acqua, per favore.
+n | copa | f | copas | calice; drink | wine glass; drink | Una copa de vino. = Un calice di vino. || ¿Tomamos una copa? = Prendiamo qualcosa da bere?
+n | taza | f | tazas | tazza | cup | Una taza de té. = Una tazza di tè.
+n | cuchara | f | cucharas | cucchiaio | spoon | Necesito una cuchara. = Mi serve un cucchiaio.
+n | tenedor | m | tenedores | forchetta | fork | El tenedor y el cuchillo. = La forchetta e il coltello.
+n | cuchillo | m | cuchillos | coltello | knife | Este cuchillo no corta. = Questo coltello non taglia.
+v | probar | | | assaggiare; provare | taste; try | ¿Quieres probar el jamón? = Vuoi assaggiare il prosciutto?
+v | traer | | | portare (verso chi parla) | bring | ¿Nos trae la cuenta? = Ci porta il conto?
+v | invitar | | | invitare; offrire | invite; treat | Te invito a cenar. = Ti offro la cena.
+adj | picante | | | piccante | spicy | La salsa es un poco picante. = La salsa è un po' piccante.
+adj | salado | | | salato | salty | La sopa está demasiado salada. = La minestra è troppo salata.
+adj | dulce | | | dolce | sweet | Me encantan los dulces. = Adoro i dolci.
+adj | fresco | | | fresco | fresh; cool | El pescado es muy fresco. = Il pesce è freschissimo.
+adj | vegetariano | | | vegetariano | vegetarian | ¿Tienen platos vegetarianos? = Avete piatti vegetariani?
+adj | casero | | | fatto in casa; casalingo | homemade | Flan casero. = Crème caramel fatto in casa.
+
+## Negozi e mercato
+n | mercado | m | mercados | mercato | market | El mercado de San Miguel. = Il mercato di San Miguel.
+n | panadería | f | panaderías | panetteria | bakery | Compro el pan en la panadería. = Compro il pane in panetteria.
+n | frutería | f | fruterías | fruttivendolo | greengrocer's | En la frutería venden fruta fresca. = Dal fruttivendolo vendono frutta fresca.
+n | carnicería | f | carnicerías | macelleria | butcher's | La carnicería está al lado. = La macelleria è accanto.
+n | pescadería | f | pescaderías | pescheria | fishmonger's | En la pescadería hay merluza. = In pescheria c'è il nasello.
+n | caja | f | cajas | cassa; scatola | till; box | Pague en la caja, por favor. = Paghi alla cassa, per favore.
+n | bolsa | f | bolsas | borsa, sacchetto | bag | ¿Quiere bolsa? = Vuole un sacchetto?
+n | cambio | m | cambios | resto; cambio | change | Quédese con el cambio. = Tenga il resto.
+n | oferta | f | ofertas | offerta | offer | Las fresas están de oferta. = Le fragole sono in offerta.
+n | rebajas | pl | rebajas | saldi | sales | En enero empiezan las rebajas. = A gennaio cominciano i saldi.
+n | probador | m | probadores | camerino | fitting room | ¿Dónde están los probadores? = Dove sono i camerini?
+n | gramo | m | gramos | grammo | gram | Doscientos gramos de jamón. = Duecento grammi di prosciutto.
+n | docena | f | docenas | dozzina | dozen | Una docena de huevos. = Una dozzina di uova.
+n | trozo | m | trozos | pezzo | piece | Un trozo de queso. = Un pezzo di formaggio.
+v | vender | | | vendere | sell | Venden fruta en la esquina. = Vendono frutta all'angolo.
+v | cambiar | | | cambiare | change | ¿Puedo cambiar esta camisa? = Posso cambiare questa camicia?
+v | devolver | | | restituire; rendere | give back; return | Quiero devolver estos zapatos. = Voglio restituire queste scarpe.
+v | probarse | | | provarsi (vestiti) | try on | ¿Me lo puedo probar? = Posso provarlo?
+v | quedar bien | | | stare bene (vestiti) | suit | Te queda muy bien. = Ti sta molto bene.
+
+## Salute
+n | farmacéutico | m f. farmacéutica | farmacéuticos | farmacista | pharmacist | Pregunta al farmacéutico. = Chiedi al farmacista.
+n | receta | f | recetas | ricetta (medica e di cucina) | prescription; recipe | Sin receta no se puede. = Senza ricetta non si può.
+n | pastilla | f | pastillas | pastiglia, compressa | pill | Tome una pastilla cada ocho horas. = Prenda una compressa ogni otto ore.
+n | medicamento | m | medicamentos | medicina, farmaco | medicine | ¿Toma algún medicamento? = Prende qualche farmaco?
+n | fiebre | f | fiebres | febbre | fever | Tengo fiebre. = Ho la febbre.
+n | tos | f | - | tosse | cough | Tengo tos desde hace tres días. = Ho la tosse da tre giorni.
+n | gripe | f | gripes | influenza | flu | Tengo la gripe. = Ho l'influenza.
+n | resfriado | m | resfriados | raffreddore | cold | Es solo un resfriado. = È solo un raffreddore.
+n | cita | f | citas | appuntamento | appointment; date | Tengo cita con el médico. = Ho appuntamento dal medico.
+n | urgencias | pl | urgencias | pronto soccorso | A&E | Fuimos a urgencias. = Siamo andati al pronto soccorso.
+n | centro de salud | m | centros de salud | ambulatorio (sanità pubblica) | health centre | Pide cita en el centro de salud. = Prendi appuntamento all'ambulatorio.
+n | garganta | f | gargantas | gola | throat | Me duele la garganta. = Mi fa male la gola.
+n | espalda | f | espaldas | schiena | back | Me duele la espalda. = Mi fa male la schiena.
+n | brazo | m | brazos | braccio | arm | Me he roto el brazo. = Mi sono rotto il braccio.
+n | pierna | f | piernas | gamba | leg | Me duele la pierna. = Mi fa male la gamba.
+n | diente | m | dientes | dente | tooth | Me duele un diente. = Mi fa male un dente.
+n | dentista | mf | dentistas | dentista | dentist | Tengo que ir al dentista. = Devo andare dal dentista.
+n | alergia | f | alergias | allergia | allergy | Tengo alergia a los frutos secos. = Sono allergico alla frutta secca.
+v | sentirse | | | sentirsi | feel | Me siento mal. = Mi sento male.
+v | tomarse | | | prendersi (una medicina, qualcosa) | take | Tómate esta pastilla. = Prendi questa pastiglia.
+v | toser | | | tossire | cough | Toso mucho por la noche. = Tossisco molto di notte.
+v | romperse | | | rompersi | break | Se ha roto la pierna. = Si è rotto la gamba.
+adj | grave | | | grave | serious | No es nada grave. = Non è niente di grave.
+adj | mareado | | | che ha la nausea, le vertigini | dizzy | Estoy un poco mareado. = Mi gira un po' la testa.
+
+## Tempo libero e relazioni
+n | cine | m | cines | cinema | cinema | ¿Vamos al cine? = Andiamo al cinema?
+n | película | f | películas | film | film | Una película de terror. = Un film dell'orrore.
+n | concierto | m | conciertos | concerto | concert | El concierto empieza a las nueve. = Il concerto comincia alle nove.
+n | entrada | f | entradas | biglietto (spettacoli); ingresso | ticket; entrance | Tengo dos entradas para el concierto. = Ho due biglietti per il concerto.
+n | partido | m | partidos | partita; partito | match; party | Vemos el partido en el bar. = Guardiamo la partita al bar.
+n | fútbol | m | - | calcio | football | Me gusta el fútbol. = Mi piace il calcio.
+n | equipo | m | equipos | squadra; attrezzatura | team | ¿De qué equipo eres? = Per che squadra tifi?
+n | gimnasio | m | gimnasios | palestra | gym | Voy al gimnasio tres veces por semana. = Vado in palestra tre volte a settimana.
+n | fiesta | f | fiestas | festa | party; holiday | Mañana es fiesta. = Domani è festa.
+n | regalo | m | regalos | regalo | present | Es un regalo para ti. = È un regalo per te.
+n | plan | m | planes | programma, piano | plan | ¿Qué planes tienes? = Che programmi hai?
+n | música | f | - | musica | music | Escucho música todo el día. = Ascolto musica tutto il giorno.
+n | canción | f | canciones | canzone | song | Es mi canción favorita. = È la mia canzone preferita.
+n | foto | f | fotos | foto (femminile!) | photo | Hacemos una foto. = Facciamo una foto.
+n | novela | f | novelas | romanzo | novel | Leo una novela de Javier Marías. = Leggo un romanzo di Javier Marías.
+v | quedar con | | | vedersi con, darsi appuntamento con | meet | He quedado con Ana a las siete. = Ho appuntamento con Ana alle sette.
+v | invitar a | | | invitare a | invite | Te invito a mi cumpleaños. = Ti invito al mio compleanno.
+v | celebrar | | | festeggiare | celebrate | Celebramos tu cumpleaños el sábado. = Festeggiamo il tuo compleanno sabato.
+v | divertirse | | | divertirsi | have fun | ¡Que os divirtáis! = Divertitevi!
+v | conocer a | | | conoscere (qualcuno), incontrare per la prima volta | meet | Conocí a Marta en Valencia. = Ho conosciuto Marta a Valencia.
+v | casarse | | | sposarsi | get married | Se casan en junio. = Si sposano a giugno.
+v | enamorarse | | | innamorarsi | fall in love | Se enamoró de una chica de Cádiz. = Si è innamorato di una ragazza di Cadice.
+v | nacer | | | nascere | be born | Nací en 1990. = Sono nato nel 1990.
+v | morir | | | morire | die | Mi abuelo murió hace dos años. = Mio nonno è morto due anni fa.
+v | contar | | | raccontare; contare | tell; count | Cuéntame qué pasó. = Raccontami cos'è successo.
+v | recordar | | | ricordare | remember | No recuerdo su nombre. = Non ricordo il suo nome.
+v | olvidar | | | dimenticare | forget | He olvidado las llaves. = Ho dimenticato le chiavi.
+v | enviar | | | inviare, mandare | send | Te envío la dirección. = Ti mando l'indirizzo.
+v | mandar | | | mandare | send | Mándame un mensaje. = Mandami un messaggio.
+v | sonar | | | suonare (telefono, sveglia) | ring | Ha sonado el despertador. = È suonata la sveglia.
+
+## Lavoro
+n | jefe | m f. jefa | jefes | capo | boss | Mi jefe es muy exigente. = Il mio capo è molto esigente.
+n | compañero | m f. compañera | compañeros | collega; compagno | colleague | Mis compañeros de trabajo son simpáticos. = I miei colleghi sono simpatici.
+n | reunión | f | reuniones | riunione | meeting | Tengo una reunión a las diez. = Ho una riunione alle dieci.
+n | sueldo | m | sueldos | stipendio | salary | El sueldo no es muy alto. = Lo stipendio non è molto alto.
+n | horario | m | horarios | orario | timetable; hours | Tengo un horario flexible. = Ho un orario flessibile.
+n | proyecto | m | proyectos | progetto | project | Trabajo en un proyecto nuevo. = Lavoro a un progetto nuovo.
+n | cliente | mf | clientes | cliente | client | El cliente siempre tiene razón. = Il cliente ha sempre ragione.
+n | entrevista | f | entrevistas | colloquio; intervista | interview | Mañana tengo una entrevista de trabajo. = Domani ho un colloquio di lavoro.
+v | ganar | | | guadagnare; vincere | earn; win | Gana mucho dinero. = Guadagna molti soldi.
+v | buscar trabajo | | | cercare lavoro | look for a job | Estoy buscando trabajo. = Sto cercando lavoro.
+adj | exigente | | | esigente | demanding | Es un trabajo exigente. = È un lavoro impegnativo.
+adj | flexible | | | flessibile | flexible | Horario flexible. = Orario flessibile.
+
+## Tempo e meteo
+n | nieve | f | nieves | neve | snow | En la sierra hay nieve. = In montagna c'è la neve.
+v | nevar | | | nevicare | snow | En Madrid nieva poco. = A Madrid nevica poco.
+n | viento | m | vientos | vento | wind | Hace mucho viento. = C'è molto vento.
+n | nube | f | nubes | nuvola | cloud | El cielo está lleno de nubes. = Il cielo è pieno di nuvole.
+n | grado | m | grados | grado | degree | Estamos a treinta grados. = Ci sono trenta gradi.
+n | cielo | m | cielos | cielo | sky | El cielo está despejado. = Il cielo è sereno.
+adj | nublado | | | nuvoloso | cloudy | Hoy está nublado. = Oggi è nuvoloso.
+n | tormenta | f | tormentas | temporale | storm | Esta tarde habrá tormenta. = Stasera ci sarà un temporale.
+
+## Aggettivi utili
+adj | listo | | | pronto (estar listo); intelligente (ser listo) | ready; clever | ¿Estás listo? = Sei pronto?
+adj | preocupado | | | preoccupato | worried | Estoy preocupado por el examen. = Sono preoccupato per l'esame.
+adj | nervioso | | | nervoso, agitato | nervous | Estoy nervioso antes de la entrevista. = Sono agitato prima del colloquio.
+adj | aburrido | | | annoiato (estar); noioso (ser) | bored; boring | Estoy aburrido. = Mi annoio. || La película es aburrida. = Il film è noioso.
+adj | divertido | | | divertente | fun | La fiesta fue muy divertida. = La festa è stata molto divertente.
+adj | enfadado | | | arrabbiato (America: enojado) | angry | Está enfadado conmigo. = È arrabbiato con me.
+adj | triste | | | triste | sad | ¿Por qué estás triste? = Perché sei triste?
+adj | tímido | | | timido | shy | Mi hijo es muy tímido. = Mio figlio è molto timido.
+adj | amable | | | gentile | kind | Es usted muy amable. = Lei è molto gentile.
+adj | lleno | | | pieno | full | El bar está lleno. = Il bar è pieno.
+adj | vacío | | | vuoto | empty | La calle está vacía. = La strada è vuota.
+adj | seguro | | | sicuro | sure; safe | ¿Estás seguro? = Sei sicuro?
+adj | posible | | | possibile | possible | ¿Es posible cambiar la reserva? = È possibile cambiare la prenotazione?
+adj | necesario | | | necessario | necessary | No es necesario. = Non è necessario.
+adj | mayor | | | maggiore, più grande; anziano | older | Mi hermano mayor. = Mio fratello maggiore.
+adj | menor | | | minore, più piccolo | younger | Mi hermana menor. = Mia sorella minore.
+adj | buenísimo | | | buonissimo | very good | La tarta está buenísima. = La torta è buonissima.
+adj | precioso | | | bellissimo, prezioso | beautiful | ¡Qué vestido tan precioso! = Che vestito bellissimo!
+
+## Parole funzionali A2
+pron | alguno | | | qualche, alcuno (algún davanti a nome maschile) | some | ¿Tienes alguna pregunta? = Hai qualche domanda?
+pron | ninguno | | | nessuno (ningún davanti a nome maschile) | none | No hay ningún problema. = Non c'è nessun problema.
+adv | nunca jamás | | | mai più | never ever | Nunca jamás vuelvo a ese hotel. = In quell'hotel non ci torno mai più.
+adv | jamás | | | mai | never | Jamás he visto algo así. = Non ho mai visto niente del genere.
+adv | todavía no | | | non ancora | not yet | Todavía no he comido. = Non ho ancora mangiato.
+adv | ya no | | | non più | no longer | Ya no vivo allí. = Non abito più lì.
+adv | alguna vez | | | qualche volta, mai (nelle domande) | ever | ¿Has estado alguna vez en Cuba? = Sei mai stato a Cuba?
+adv | anoche | | | ieri sera, stanotte (passata) | last night | Anoche dormí mal. = Stanotte ho dormito male.
+adv | anteayer | | | l'altro ieri | the day before yesterday | Anteayer llegué a Madrid. = L'altro ieri sono arrivato a Madrid.
+adv | pasado mañana | | | dopodomani | the day after tomorrow | Pasado mañana es fiesta. = Dopodomani è festa.
+adv | de repente | | | all'improvviso | suddenly | De repente empezó a llover. = All'improvviso cominciò a piovere.
+adv | enseguida | | | subito | right away | Enseguida vuelvo. = Torno subito.
+adv | casi | | | quasi | almost | Casi siempre. = Quasi sempre.
+adv | sobre todo | | | soprattutto | above all | Me gusta España, sobre todo el sur. = Mi piace la Spagna, soprattutto il sud.
+adv | por fin | | | finalmente | at last | ¡Por fin es viernes! = Finalmente è venerdì!
+konj | mientras | | | mentre | while | Mientras cocino, escucho la radio. = Mentre cucino, ascolto la radio.
+konj | como | | | siccome (a inizio frase); come | as; like | Como llovía, nos quedamos en casa. = Siccome pioveva, siamo rimasti a casa.
+konj | así que | | | quindi, perciò | so | Estaba cansado, así que me acosté. = Ero stanco, quindi sono andato a letto.
+konj | sino | | | ma, bensì (dopo una negazione) | but rather | No es italiano, sino español. = Non è italiano, ma spagnolo.
+prep | durante | | | durante | during | Durante el viaje dormí. = Durante il viaggio ho dormito.
+prep | hacia | | | verso | towards | Vamos hacia el centro. = Andiamo verso il centro.
+prep | según | | | secondo | according to | Según el médico, no es grave. = Secondo il medico non è grave.
+prep | contra | | | contro | against | Estoy contra la guerra. = Sono contro la guerra.
+prep | detrás de | | | dietro | behind | El parque está detrás del hotel. = Il parco è dietro l'hotel.
+prep | delante de | | | davanti a | in front of | Te espero delante del cine. = Ti aspetto davanti al cinema.
+prep | debajo de | | | sotto | under | El gato está debajo de la mesa. = Il gatto è sotto il tavolo.
+prep | encima de | | | sopra | on top of | Las llaves están encima de la mesa. = Le chiavi sono sopra il tavolo.
+adv | hace | | | fa (hace dos días = due giorni fa) | ago | Llegué hace dos semanas. = Sono arrivato due settimane fa.
+
+## Falsi amici
+adj | embarazada | | | incinta (non imbarazzata!) | pregnant | Mi hermana está embarazada. = Mia sorella è incinta.
+n | burro | m f. burra | burros | asino (il burro è «mantequilla») | donkey | En el pueblo hay burros. = In paese ci sono degli asini.
+v | subir | | | salire; alzare | go up | Subimos al quinto piso. = Saliamo al quinto piano.
+v | bajar | | | scendere; abbassare; bajarse una app = scaricare (America) | go down | Bajo en la próxima parada. = Scendo alla prossima fermata.
+adj | guapo | | | bello (persone) | good-looking | ¡Qué guapa estás! = Come sei bella!
+n | rato | m | ratos | momento, po' di tempo (non «ratto»!) | while | Espera un rato. = Aspetta un momento.
+n | papel | m | papeles | carta (materiale); ruolo | paper; role | Una hoja de papel. = Un foglio di carta.
+adj | constipado | | | raffreddato (non stitico!) | having a cold | Estoy constipado. = Sono raffreddato.
+v | quitar | | | togliere | remove | Quita los platos de la mesa. = Togli i piatti dal tavolo.
+v | aparcar | | | parcheggiare | park | No se puede aparcar aquí. = Qui non si può parcheggiare.
+
+## Parole delle situazioni A2
+adj | último | | | ultimo | last | ¿Quién es el último? = Chi è l'ultimo?
+adj | maduro | | | maturo | ripe; mature | Estos plátanos no están maduros. = Queste banane non sono mature.
+n | melocotón | m | melocotones | pesca (frutto; in America durazno) | peach | Un kilo de melocotones. = Un chilo di pesche.
+n | aire acondicionado | m | - | aria condizionata (maschile) | air conditioning | El aire acondicionado no funciona. = L'aria condizionata non funziona.
+n | ruido | m | ruidos | rumore | noise | La nevera hace mucho ruido. = Il frigorifero fa molto rumore.
+n | técnico | m f. técnica | técnicos | tecnico | technician | Ahora viene el técnico. = Ora arriva il tecnico.
+n | disculpa | f | disculpas | scusa; pedir disculpas = chiedere scusa | apology | Le pido disculpas. = Le chiedo scusa.
+n | molestia | f | molestias | disturbo, disagio | inconvenience | Disculpe las molestias. = Ci scusi per il disagio.
+n | contraseña | f | contraseñas | password, parola d'ordine | password | ¿Cuál es la contraseña del wifi? = Qual è la password del wifi?
+n | vista | f | vistas | vista; con vistas al mar = con vista sul mare | view | Una habitación con vistas al mar. = Una camera con vista sul mare.
+adj | alérgico | | | allergico | allergic | Soy alérgico a la penicilina. = Sono allergico alla penicillina.
+v | mejorar | | | migliorare | improve | Si no mejora, vuelva. = Se non migliora, torni.
+v | apetecer | | | andare, avere voglia (come gustar: me apetece) | feel like | ¿Te apetece un café? = Ti va un caffè?
+v | apuntarse | | | iscriversi; aggiungersi (¡Me apunto! = ci sto!) | sign up; join in | Me he apuntado a un curso de cocina. = Mi sono iscritto a un corso di cucina.
+n | finde | m | findes | fine settimana (colloquiale, da fin de semana) | weekend | ¿Qué haces este finde? = Che fai questo fine settimana?
+n | sierra | f | sierras | catena montuosa; sega | mountain range; saw | Los domingos vamos a la sierra. = La domenica andiamo in montagna.
+adj | genial | | | geniale; fantastico | great | ¡Genial, nos vemos mañana! = Fantastico, ci vediamo domani!
+adj | hecho | | | fatto; ¡Hecho! = affare fatto, d'accordo | done | ¡Hecho! Nos vemos a las diez. = D'accordo! Ci vediamo alle dieci.
+v | romper | | | rompere (participio roto) | break | He roto un vaso. = Ho rotto un bicchiere.
+
+## Parole degli esempi A2
+adj | previsto | | | previsto | expected | La llegada está prevista a las diez. = L'arrivo è previsto alle dieci.
+adj | obligatorio | | | obbligatorio | compulsory | La propina no es obligatoria. = La mancia non è obbligatoria.
+n | conejo | m | conejos | coniglio | rabbit | Paella con conejo. = Paella con coniglio.
+n | plancha | f | planchas | piastra; ferro da stiro; a la plancha = alla piastra | grill; iron | Merluza a la plancha. = Nasello alla piastra.
+n | ajillo | m | - | aglio tritato; al ajillo = all'aglio | garlic sauce | Gambas al ajillo. = Gamberi all'aglio.
+n | oliva | f | olivas | oliva; aceite de oliva = olio d'oliva | olive | Aceite de oliva virgen extra. = Olio extravergine d'oliva.
+adj | virgen | | | vergine; virgen extra = extravergine | virgin | Aceite virgen extra. = Olio extravergine.
+adj | extra | | | extra | extra | Una hora extra. = Un'ora in più.
+n | salsa | f | salsas | salsa, sugo | sauce | Una salsa picante. = Una salsa piccante.
+n | flan | m | flanes | crème caramel | crème caramel | Flan casero. = Crème caramel fatto in casa.
+n | fruto | m | frutos | frutto; frutos secos = frutta secca | fruit; nut | Soy alérgico a los frutos secos. = Sono allergico alla frutta secca.
+adj | seco | | | secco | dry | Un clima seco. = Un clima secco.
+n | terror | m | terrores | terrore; película de terror = film horror | terror | Una película de terror. = Un film dell'orrore.
+n | despertador | m | despertadores | sveglia | alarm clock | El despertador suena a las siete. = La sveglia suona alle sette.
+adj | despejado | | | sereno (cielo) | clear | El cielo está despejado. = Il cielo è sereno.
+n | radio | f | radios | radio (femminile) | radio | Escucho la radio. = Ascolto la radio.
+n | guerra | f | guerras | guerra | war | Una película sobre la guerra. = Un film sulla guerra.
+n | wifi | m | - | wi-fi | wifi | ¿Hay wifi? = C'è il wi-fi?
+n | penicilina | f | - | penicillina | penicillin | Soy alérgico a la penicilina. = Sono allergico alla penicillina.
+n | informe | m | informes | relazione, rapporto | report | Tengo que terminar el informe. = Devo finire la relazione.
+n | ahorro | m | ahorros | risparmio | saving | Ahorro para un viaje. = Risparmio per un viaggio.
+n | pescador | m f. pescadora | pescadores | pescatore | fisherman | Mi abuelo era pescador. = Mio nonno era pescatore.
+adv | a menudo | | | spesso | often | Vamos a menudo al cine. = Andiamo spesso al cinema.
+n | escote | m | escotes | scollatura; pagar a escote = fare alla romana | neckline | Pagamos a escote. = Facciamo alla romana.
+phr | ¡marchando! | | | arriva subito! (al bar) | coming up! | ¡Marchando una caña! = Una birra, arriva!
+n | tercio | m | tercios | terzo; bottiglia di birra da 33 cl | third | Un tercio de cerveza. = Una birra in bottiglia.
+n | cortado | m | cortados | caffè macchiato | macchiato | Un cortado, por favor. = Un macchiato, per favore.
+n | intercambio | m | intercambios | scambio | exchange | Un intercambio de idiomas. = Uno scambio linguistico.
+n | energía | f | energías | energia | energy | Tiene mucha energía. = Ha molta energia.
+n | tilde | f | tildes | accento grafico; tilde della ñ | accent mark | «Café» lleva tilde. = «Café» ha l'accento.
+n | estadio | m | estadios | stadio | stadium | El estadio Santiago Bernabéu. = Lo stadio Santiago Bernabéu.
+n | jardín | m | jardines | giardino; jardín botánico = orto botanico | garden | El Jardín Botánico. = L'orto botanico.
+adj | botánico | | | botanico | botanical | Un jardín botánico. = Un orto botanico.
+n | tribunal | m | tribunales | tribunale | court | Metro Tribunal. = Fermata Tribunal.
+v | disfrutar | | | godersi, divertirsi | enjoy | ¡Disfrute de la visita! = Si goda la visita!
+n | cola | f | colas | fila, coda; hacer cola = fare la fila | queue | Hay mucha cola. = C'è molta fila.
+n | durazno | m | duraznos | pesca (America) | peach | Un jugo de durazno. = Un succo di pesca.
+n | cariño | m | cariños | affetto; tesoro (vocativo) | affection; darling | Gracias, cariño. = Grazie, tesoro.
+v | intentar | | | provare, tentare | try | He intentado llamar. = Ho provato a chiamare.
+n | reclamación | f | reclamaciones | reclamo; hoja de reclamaciones = modulo di reclamo | complaint | Quiero poner una reclamación. = Voglio fare un reclamo.
+v | avisar | | | avvisare | warn; let know | Ahora aviso al técnico. = Ora avviso il tecnico.
+n | señal | f | señales | segnale | signal | No hay señal. = Non c'è segnale.
+v | disculpar | | | scusare; disculpe = mi scusi | excuse | Disculpe, ¿tiene hora? = Mi scusi, ha l'ora?
+adj | molesto | | | fastidioso; seccato | annoying; annoyed | Es un ruido molesto. = È un rumore fastidioso.
+n | décima | f | décimas | decimo; unas décimas = qualche linea di febbre | tenth | Tengo unas décimas. = Ho qualche linea di febbre.
+n | faringitis | f | - | faringite | pharyngitis | Es una faringitis. = È una faringite.
+n | antibiótico | m | antibióticos | antibiotico | antibiotic | Tome el antibiótico. = Prenda l'antibiotico.
+n | par | m | pares | paio | pair; couple | Un par de días. = Un paio di giorni.
+n | oído | m | oídos | orecchio (interno), udito | ear; hearing | Me duelen los oídos. = Mi fanno male le orecchie.
+adj | estreñido | | | stitico | constipated | Estoy estreñido. = Sono stitico.
+phr | porfa | | | per favore (colloquiale) | please | Ven, porfa. = Vieni, per favore.
+n | cochinillo | m | cochinillos | maialino da latte | suckling pig | Cochinillo asado. = Maialino arrosto.
+n | humor | m | humores | umore; umorismo | humour; mood | Está de buen humor. = È di buon umore.
+
+## Parole delle regole sul genere
+n | motocicleta | f | motocicletas | motocicletta (la moto) | motorcycle | La moto es una motocicleta. = La moto è una motocicletta.
+n | garaje | m | garajes | garage | garage | El coche está en el garaje. = La macchina è in garage.
+n | paisaje | m | paisajes | paesaggio | landscape | Un paisaje precioso. = Un paesaggio bellissimo.
+n | olor | m | olores | odore (maschile) | smell | Un olor raro. = Un odore strano.
+n | flor | f | flores | fiore (femminile!) | flower | Una flor roja. = Un fiore rosso.
+n | labor | f | labores | lavoro, compito (femminile) | task | Una labor difícil. = Un compito difficile.
+n | programa | m | programas | programma (maschile) | programme | Un programa de radio. = Un programma radiofonico.
+n | broma | f | bromas | scherzo (femminile) | joke | Es una broma. = È uno scherzo.
+n | planeta | m | planetas | pianeta (maschile) | planet | El planeta Tierra. = Il pianeta Terra.
+n | decisión | f | decisiones | decisione | decision | Una decisión difícil. = Una decisione difficile.
+n | libertad | f | libertades | libertà | freedom | La libertad de expresión. = La libertà di espressione.
+n | actitud | f | actitudes | atteggiamento (femminile) | attitude | Una actitud positiva. = Un atteggiamento positivo.
+n | costumbre | f | costumbres | abitudine, usanza (femminile) | custom; habit | Es una costumbre española. = È un'usanza spagnola.
+n | cumbre | f | cumbres | vetta; vertice | summit | La cumbre de la montaña. = La vetta della montagna.
+n | legumbre | f | legumbres | legume | pulse | Como muchas legumbres. = Mangio molti legumi.
+n | vejez | f | - | vecchiaia | old age | Una vejez tranquila. = Una vecchiaia tranquilla.
+n | belleza | f | bellezas | bellezza | beauty | La belleza del paisaje. = La bellezza del paesaggio.
+n | tristeza | f | tristezas | tristezza | sadness | Siento tristeza. = Provo tristezza.
+n | pez | m | peces | pesce (vivo; quello da mangiare è pescado) | fish | Un pez en el río. = Un pesce nel fiume.
+n | ajedrez | m | - | scacchi (singolare) | chess | Juego al ajedrez. = Gioco a scacchi.
+n | crisis | f | crisis | crisi | crisis | Una crisis económica. = Una crisi economica.
+n | tesis | f | tesis | tesi | thesis | Escribo la tesis. = Scrivo la tesi.
+n | bronquitis | f | - | bronchite | bronchitis | Tiene bronquitis. = Ha la bronchite.
+n | análisis | m | análisis | analisi (maschile!) | analysis; test | Un análisis de sangre. = Un esame del sangue.
+n | énfasis | m | - | enfasi (maschile!) | emphasis | Con mucho énfasis. = Con molta enfasi.
+n | paréntesis | m | paréntesis | parentesi (maschile!) | parenthesis | Entre paréntesis. = Tra parentesi.
+n | sangre | f | - | sangue (femminile!) | blood | La sangre es roja. = Il sangue è rosso.
+n | nariz | f | narices | naso (femminile!) | nose | Tengo la nariz roja. = Ho il naso rosso.
+n | miel | f | mieles | miele (femminile!) | honey | La miel es dulce. = Il miele è dolce.
+n | aula | f | aulas | aula (el aula, las aulas) | classroom | El aula está llena. = L'aula è piena.
+
+## Parole della pronuncia
+n | pingüino | m | pingüinos | pinguino | penguin | Un pingüino. = Un pinguino.
+n | guitarra | f | guitarras | chitarra | guitar | Toco la guitarra. = Suono la chitarra.
+n | jota | f | jotas | jota (lettera j; danza aragonese) | letter j | La jota es fuerte. = La j è forte.
+n | lago | m | lagos | lago | lake | Un lago azul. = Un lago azzurro.
+n | ola | f | olas | onda | wave | Las olas del mar. = Le onde del mare.
+n | rosa | f | rosas | rosa | rose | Una rosa roja. = Una rosa rossa.
+n | verdad | f | verdades | verità; ¿verdad? = vero? | truth | Es verdad. = È vero.
+n | computadora | f | computadoras | computer (America; in Spagna ordenador) | computer | Mi computadora es nueva. = Il mio computer è nuovo.
+n | celular | m | celulares | cellulare (America; in Spagna móvil) | mobile phone | Llámame al celular. = Chiamami al cellulare.
+n | madera | f | maderas | legno | wood | Una mesa de madera. = Un tavolo di legno.
+pron | vos | | | tu (Argentina, Uruguay, America centrale) | you | Vos sos de Buenos Aires. = Tu sei di Buenos Aires.

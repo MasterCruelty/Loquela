@@ -1,0 +1,540 @@
+# Lessico A2. Formato: pos | parola | grammatica | plurale | significati (;) | inglese | esempi (de = it, separati da ||)
+
+## Vita quotidiana e routine
+n | Alltag | m | - | vita quotidiana, quotidianità | | Im Alltag spreche ich viel Deutsch. = Nella vita di tutti i giorni parlo molto tedesco.
+n | Haushalt | m | Haushalte | faccende domestiche; economia domestica | household | Wir teilen uns die Arbeit im Haushalt. = Ci dividiamo le faccende di casa.
+n | Wäsche | f | - | bucato; biancheria | | Ich muss noch die Wäsche waschen. = Devo ancora fare il bucato.
+n | Müll | m | - | spazzatura | | In Deutschland trennt man den Müll. = In Germania si fa la raccolta differenziata.
+n | Gewohnheit | f | Gewohnheiten | abitudine | | Das ist eine schlechte Gewohnheit. = È una cattiva abitudine.
+n | Pause | f | Pausen | pausa | pause | Machen wir eine kurze Pause! = Facciamo una breve pausa!
+n | Feierabend | m | Feierabende | fine della giornata lavorativa | | Um fünf habe ich Feierabend. = Alle cinque finisco di lavorare.
+v | sich waschen | | | lavarsi | | Ich wasche mich jeden Morgen kalt. = Ogni mattina mi lavo con l'acqua fredda.
+v | sich duschen | | | farsi la doccia | | Ich dusche mich nach dem Sport. = Mi faccio la doccia dopo lo sport.
+v | sich die Zähne putzen | sich + Dat | | lavarsi i denti | | Putz dir die Zähne! = Lavati i denti!
+v | sich anziehen | sich | | vestirsi | | Die Kinder ziehen sich an. = I bambini si vestono.
+v | sich ausziehen | sich | | spogliarsi | | Zieh dich aus und geh ins Bett! = Spogliati e vai a letto!
+v | sich umziehen | sich | | cambiarsi d'abito | | Ich ziehe mich schnell um. = Mi cambio in fretta.
+v | aufwachen | | | svegliarsi | wake up | Ich wache jeden Tag um sechs auf. = Mi sveglio ogni giorno alle sei.
+v | einschlafen | | | addormentarsi | | Ich bin vor dem Fernseher eingeschlafen. = Mi sono addormentato davanti alla TV.
+v | sich beeilen | | | sbrigarsi | | Beeil dich, der Zug fährt gleich! = Sbrigati, il treno parte tra poco!
+v | aufräumen | | | mettere in ordine | | Räum bitte dein Zimmer auf! = Metti in ordine la tua camera, per favore!
+v | spülen | | | lavare i piatti; sciacquare | | Wer spült heute? = Chi lava i piatti oggi?
+v | abholen | | | andare a prendere | | Ich hole dich am Bahnhof ab. = Ti vengo a prendere alla stazione.
+v | vergessen | | | dimenticare | forget | Ich habe meinen Schirm vergessen. = Ho dimenticato l'ombrello.
+v | sich erinnern | an + Akk | | ricordarsi | | Erinnerst du dich an unseren Urlaub? = Ti ricordi della nostra vacanza?
+v | benutzen | | | usare | | Darf ich dein Handy benutzen? = Posso usare il tuo cellulare?
+v | funktionieren | | | funzionare | function | Die Heizung funktioniert nicht. = Il riscaldamento non funziona.
+v | reparieren | | | riparare | repair | Kannst du mein Fahrrad reparieren? = Puoi riparare la mia bici?
+v | ausmachen | | | spegnere; concordare | | Mach bitte das Licht aus. = Spegni la luce, per favore. || Wir haben einen Termin ausgemacht. = Abbiamo fissato un appuntamento.
+v | anmachen | | | accendere | | Kannst du die Heizung anmachen? = Puoi accendere il riscaldamento?
+v | stellen | | | mettere (in verticale) | | Stell die Flasche in den Kühlschrank. = Metti la bottiglia in frigo.
+v | legen | | | mettere (in orizzontale), posare | lay | Ich lege das Buch auf den Tisch. = Poso il libro sul tavolo.
+v | setzen | sich | | mettere a sedere; sedersi (sich) | set | Setz dich bitte! = Siediti, per favore!
+v | hängen | | | appendere; essere appeso | hang | Ich hänge das Bild an die Wand. = Appendo il quadro alla parete. || Das Bild hängt an der Wand. = Il quadro è appeso alla parete.
+v | stecken | | | infilare; trovarsi (infilato) | stick | Der Schlüssel steckt in der Tür. = La chiave è nella serratura.
+
+## Casa e trasloco
+n | Möbel | pl | - | mobili | | Wir brauchen neue Möbel. = Ci servono mobili nuovi.
+n | Kühlschrank | m | Kühlschränke | frigorifero | | Die Milch steht im Kühlschrank. = Il latte è in frigo.
+n | Herd | m | Herde | fornello, cucina (elettrodomestico) | | Der Topf steht auf dem Herd. = La pentola è sul fornello.
+n | Waschmaschine | f | Waschmaschinen | lavatrice | | Die Waschmaschine ist kaputt. = La lavatrice è rotta.
+n | Heizung | f | Heizungen | riscaldamento; termosifone | | Mach bitte die Heizung an! = Accendi il riscaldamento, per favore!
+n | Licht | n | Lichter | luce | light | Mach das Licht aus! = Spegni la luce!
+n | Wand | f | Wände | parete, muro | wall | Die Wände sind weiß. = Le pareti sono bianche.
+n | Boden | m | Böden | pavimento; terreno | | Die Tasche liegt auf dem Boden. = La borsa è per terra.
+n | Teppich | m | Teppiche | tappeto | | Der Teppich ist aus Persien. = Il tappeto viene dalla Persia.
+n | Regal | n | Regale | scaffale | | Die Bücher stehen im Regal. = I libri sono sullo scaffale.
+n | Spiegel | m | Spiegel | specchio | | Im Bad hängt ein großer Spiegel. = In bagno c'è un grande specchio.
+n | Vermieter | m | Vermieter | padrone di casa (locatore) | | Der Vermieter will die Miete erhöhen. = Il padrone di casa vuole aumentare l'affitto.
+n | Mieter | m | Mieter | inquilino | | Die Mieter haben sich beschwert. = Gli inquilini si sono lamentati.
+n | Umzug | m | Umzüge | trasloco | | Der Umzug ist am Samstag. = Il trasloco è sabato.
+n | Nebenkosten | pl | - | spese condominiali | | Die Miete ist 900 Euro plus Nebenkosten. = L'affitto è di 900 euro più spese.
+n | Anzeige | f | Anzeigen | annuncio; denuncia | | Ich habe die Wohnung über eine Anzeige gefunden. = Ho trovato l'appartamento tramite un annuncio.
+v | mieten | | | prendere in affitto | | Wir mieten eine Ferienwohnung. = Prendiamo in affitto una casa vacanze.
+v | vermieten | | | dare in affitto | | Zimmer zu vermieten! = Affittasi camera!
+v | umziehen | | | traslocare | | Wir sind letztes Jahr umgezogen. = Abbiamo traslocato l'anno scorso.
+v | einziehen | | | trasferirsi (in una casa) | | Wann zieht ihr in die neue Wohnung ein? = Quando vi trasferite nella nuova casa?
+v | ausziehen | | | lasciare un'abitazione | | Mein Mitbewohner zieht im Mai aus. = Il mio coinquilino se ne va a maggio.
+adj | hell | | | luminoso, chiaro | | Die Wohnung ist hell und ruhig. = L'appartamento è luminoso e tranquillo.
+adj | dunkel | dunkler, am dunkelsten | | buio, scuro | dark | Im Winter wird es früh dunkel. = D'inverno fa buio presto.
+adj | gemütlich | | | accogliente, confortevole | | Das Café ist sehr gemütlich. = Il bar è molto accogliente.
+adj | modern | | | moderno | modern | Die Küche ist ganz modern. = La cucina è modernissima.
+adj | praktisch | | | pratico | practical | Die Tasche ist sehr praktisch. = La borsa è molto pratica.
+adj | bequem | | | comodo | | Das Sofa ist bequem. = Il divano è comodo.
+
+## Al ristorante e in cucina
+n | Vorspeise | f | Vorspeisen | antipasto | | Als Vorspeise nehme ich eine Suppe. = Come antipasto prendo una zuppa.
+n | Hauptgericht | n | Hauptgerichte | piatto principale | | Was nehmen Sie als Hauptgericht? = Cosa prende come piatto principale?
+n | Nachtisch | m | Nachtische | dessert | | Zum Nachtisch gibt es Apfelstrudel. = Per dessert c'è lo strudel di mele.
+n | Gericht | n | Gerichte | piatto (pietanza); tribunale | | Schweinebraten ist ein typisches bayerisches Gericht. = L'arrosto di maiale è un piatto tipico bavarese.
+n | Portion | f | Portionen | porzione | portion | Die Portionen sind riesig. = Le porzioni sono enormi.
+n | Trinkgeld | n | Trinkgelder | mancia | | In Deutschland gibt man etwa zehn Prozent Trinkgeld. = In Germania si lascia circa il dieci per cento di mancia.
+n | Biergarten | m | Biergärten | birreria all'aperto | | Im Sommer sitzen wir im Biergarten. = D'estate stiamo al Biergarten.
+n | Rezept | n | Rezepte | ricetta (di cucina); ricetta (medica) | recipe | Gibst du mir das Rezept? = Mi dai la ricetta? || Für dieses Medikament brauchen Sie ein Rezept. = Per questo medicinale serve la ricetta.
+n | Topf | m | Töpfe | pentola | | Das Wasser kocht im Topf. = L'acqua bolle nella pentola.
+n | Pfanne | f | Pfannen | padella | pan | Brate das Fleisch in der Pfanne. = Rosola la carne in padella.
+n | Schweinefleisch | n | - | carne di maiale | | Ich esse kein Schweinefleisch. = Non mangio carne di maiale.
+n | Rindfleisch | n | - | carne di manzo | | Das Gulasch ist aus Rindfleisch. = Il gulasch è di manzo.
+n | Zwiebel | f | Zwiebeln | cipolla | | Schneide die Zwiebeln klein. = Taglia le cipolle a pezzetti.
+n | Knoblauch | m | - | aglio | | Zu viel Knoblauch! = Troppo aglio!
+n | Öl | n | Öle | olio | oil | Ein bisschen Olivenöl, bitte. = Un po' d'olio d'oliva, per favore.
+n | Sahne | f | - | panna | | Kaffee mit Sahne? = Caffè con panna?
+n | Senf | m | - | senape | | Weißwurst isst man mit süßem Senf. = La Weißwurst si mangia con la senape dolce.
+n | Mehl | n | - | farina | meal | Für den Kuchen braucht man 500 Gramm Mehl. = Per la torta servono 500 grammi di farina.
+n | Vegetarier | m | Vegetarier | vegetariano (persona) | vegetarian | Ich bin Vegetarier. = Sono vegetariano.
+v | braten | | | friggere, arrostire in padella | | Ich brate die Kartoffeln. = Faccio le patate in padella.
+v | backen | | | cuocere al forno | bake | Am Sonntag backe ich einen Kuchen. = Domenica faccio una torta.
+v | schneiden | | | tagliare | | Kannst du das Brot schneiden? = Puoi tagliare il pane?
+v | probieren | | | assaggiare; provare | | Probier mal den Käse! = Assaggia il formaggio!
+v | empfehlen | | | consigliare | | Was können Sie uns empfehlen? = Cosa ci può consigliare?
+v | reservieren | | | prenotare | reserve | Ich möchte einen Tisch für vier reservieren. = Vorrei prenotare un tavolo per quattro.
+adj | scharf | schärfer, am schärfsten | | piccante; affilato | sharp | Das Essen ist sehr scharf. = Il cibo è molto piccante.
+adj | sauer | saurer, am sauersten | | acido, aspro; arrabbiato (fam.) | sour | Die Zitrone ist sauer. = Il limone è aspro.
+adj | bitter | | | amaro | bitter | Der Kaffee ist bitter. = Il caffè è amaro.
+adj | frisch | | | fresco | fresh | Das Brot ist ganz frisch. = Il pane è freschissimo.
+adj | satt | | | sazio | | Danke, ich bin satt. = Grazie, sono sazio.
+adj | vegetarisch | | | vegetariano | vegetarian | Haben Sie auch vegetarische Gerichte? = Avete anche piatti vegetariani?
+
+## Viaggi e alloggio
+n | Ferien | pl | - | vacanze (scolastiche) | | Die Kinder haben jetzt Ferien. = I bambini ora sono in vacanza.
+n | Ausflug | m | Ausflüge | gita | | Am Sonntag machen wir einen Ausflug nach Salzburg. = Domenica facciamo una gita a Salisburgo.
+n | Sehenswürdigkeit | f | Sehenswürdigkeiten | attrazione turistica | | Welche Sehenswürdigkeiten gibt es in München? = Quali attrazioni ci sono a Monaco?
+n | Stadtplan | m | Stadtpläne | pianta della città | | Haben Sie einen Stadtplan? = Ha una pianta della città?
+n | Führung | f | Führungen | visita guidata | | Die Führung beginnt um elf Uhr. = La visita guidata comincia alle undici.
+n | Unterkunft | f | Unterkünfte | alloggio | | Wir suchen eine günstige Unterkunft. = Cerchiamo un alloggio economico.
+n | Rezeption | f | Rezeptionen | reception | reception | Den Schlüssel bekommen Sie an der Rezeption. = La chiave la riceve alla reception.
+n | Einzelzimmer | n | Einzelzimmer | camera singola | | Ich hätte gern ein Einzelzimmer. = Vorrei una camera singola.
+n | Doppelzimmer | n | Doppelzimmer | camera doppia | | Ein Doppelzimmer kostet 120 Euro. = Una camera doppia costa 120 euro.
+n | Übernachtung | f | Übernachtungen | pernottamento | | Eine Übernachtung mit Frühstück, bitte. = Un pernottamento con colazione, per favore.
+n | Gepäck | n | - | bagaglio | | Wo kann ich mein Gepäck lassen? = Dove posso lasciare il bagaglio?
+n | Verspätung | f | Verspätungen | ritardo | | Der Zug hat zwanzig Minuten Verspätung. = Il treno ha venti minuti di ritardo.
+n | Abfahrt | f | Abfahrten | partenza | | Die Abfahrt ist um 9.15 Uhr. = La partenza è alle 9.15.
+n | Ankunft | f | Ankünfte | arrivo | | Die Ankunft in München ist um 14 Uhr. = L'arrivo a Monaco è alle 14.
+n | Fahrplan | m | Fahrpläne | orario (dei mezzi) | | Laut Fahrplan kommt der Bus um acht. = Secondo l'orario l'autobus arriva alle otto.
+n | Rückfahrkarte | f | Rückfahrkarten | biglietto di andata e ritorno | | Eine Rückfahrkarte nach Augsburg, bitte. = Un biglietto andata e ritorno per Augusta, per favore.
+n | Grenze | f | Grenzen | confine | | Wir fahren über die Grenze nach Österreich. = Passiamo il confine con l'Austria.
+n | Ausland | n | - | estero | | Ich arbeite gern im Ausland. = Mi piace lavorare all'estero.
+n | Tourist | m+n | Touristen | turista | tourist | Im Sommer kommen viele Touristen. = D'estate arrivano molti turisti.
+n | Strand | m | Strände | spiaggia | strand | Wir liegen den ganzen Tag am Strand. = Stiamo tutto il giorno in spiaggia.
+n | Insel | f | Inseln | isola | island | Rügen ist eine Insel in der Ostsee. = Rügen è un'isola nel Mar Baltico.
+n | Natur | f | - | natura | nature | Ich bin gern in der Natur. = Mi piace stare nella natura.
+n | Wald | m | Wälder | bosco, foresta | | Wir gehen im Wald spazieren. = Andiamo a passeggiare nel bosco.
+n | Fluss | m | Flüsse | fiume | | Die Isar ist der Fluss von München. = L'Isar è il fiume di Monaco.
+n | Himmel | m | - | cielo | | Der Himmel ist wolkenlos. = Il cielo è senza nuvole.
+n | Wolke | f | Wolken | nuvola | | Heute gibt es viele Wolken. = Oggi ci sono molte nuvole.
+n | Wind | m | Winde | vento | wind | Der Wind ist sehr stark. = Il vento è molto forte.
+n | Gewitter | n | Gewitter | temporale | | Am Abend gibt es ein Gewitter. = Stasera ci sarà un temporale.
+n | Temperatur | f | Temperaturen | temperatura | temperature | Die Temperatur steigt auf 30 Grad. = La temperatura sale a 30 gradi.
+v | buchen | | | prenotare (viaggio, hotel) | book | Wir haben ein Hotel am See gebucht. = Abbiamo prenotato un hotel sul lago.
+v | übernachten | | | pernottare | | Wir übernachten in einer Jugendherberge. = Pernottiamo in un ostello.
+v | packen | | | fare (la valigia), impacchettare | pack | Ich muss noch meinen Koffer packen. = Devo ancora fare la valigia.
+v | landen | | | atterrare | land | Das Flugzeug ist pünktlich gelandet. = L'aereo è atterrato puntuale.
+v | verpassen | | | perdere (un mezzo) | | Ich habe den Zug verpasst. = Ho perso il treno.
+v | erreichen | | | raggiungere; prendere (in tempo) | reach | Wir haben den Zug gerade noch erreicht. = Abbiamo preso il treno appena in tempo.
+v | besichtigen | | | visitare (monumenti) | | Morgen besichtigen wir das Schloss Neuschwanstein. = Domani visitiamo il castello di Neuschwanstein.
+v | sich verlaufen | | | perdersi (a piedi) | | Ich habe mich in der Altstadt verlaufen. = Mi sono perso nel centro storico.
+adj | pünktlich | | | puntuale | punctual | Der Zug ist pünktlich. = Il treno è puntuale.
+adj | direkt | | | diretto | direct | Gibt es eine direkte Verbindung? = C'è un collegamento diretto?
+adj | bewölkt | | | nuvoloso | | Es ist bewölkt, aber warm. = È nuvoloso, ma fa caldo.
+adj | neblig | | | nebbioso | | Morgens ist es oft neblig. = La mattina c'è spesso nebbia.
+
+## Salute e corpo
+n | Gesundheit | f | - | salute | | Gesundheit! = Salute! (dopo uno starnuto) || Rauchen schadet der Gesundheit. = Il fumo nuoce alla salute.
+n | Krankheit | f | Krankheiten | malattia | | Er hat eine schwere Krankheit. = Ha una malattia grave.
+n | Erkältung | f | Erkältungen | raffreddore | | Ich habe eine Erkältung. = Ho il raffreddore.
+n | Grippe | f | - | influenza | | Sie liegt mit Grippe im Bett. = È a letto con l'influenza.
+n | Husten | m | - | tosse | | Gegen Husten hilft Tee mit Honig. = Contro la tosse aiuta il tè col miele.
+n | Schnupfen | m | - | raffreddore (naso che cola) | | Ich habe Schnupfen. = Ho il naso chiuso.
+n | Praxis | f | Praxen | studio medico; pratica | | Die Praxis ist am Mittwochnachmittag geschlossen. = Lo studio è chiuso il mercoledì pomeriggio.
+n | Versicherung | f | Versicherungen | assicurazione | | Haben Sie Ihre Versicherungskarte dabei? = Ha con sé la tessera sanitaria?
+n | Unfall | m | Unfälle | incidente | | Auf der Autobahn gab es einen Unfall. = In autostrada c'è stato un incidente.
+n | Notruf | m | Notrufe | numero d'emergenza | | Der Notruf ist 112. = Il numero d'emergenza è il 112.
+n | Herz | n+n | Herzen | cuore | heart | Mein Herz schlägt schnell. = Il cuore mi batte forte.
+n | Magen | m | Mägen | stomaco | | Mir ist schlecht, ich habe etwas mit dem Magen. = Sto male, ho qualcosa allo stomaco.
+n | Gesicht | n | Gesichter | viso | | Sie hat ein freundliches Gesicht. = Ha un viso simpatico.
+n | Knie | n | Knie | ginocchio | knee | Mein Knie tut beim Laufen weh. = Mi fa male il ginocchio quando corro.
+v | sich fühlen | | | sentirsi | feel | Ich fühle mich nicht gut. = Non mi sento bene.
+v | sich ausruhen | | | riposarsi | | Du musst dich ausruhen. = Devi riposarti.
+v | sich verletzen | | | farsi male, ferirsi | | Ich habe mich beim Fußball verletzt. = Mi sono fatto male giocando a calcio.
+v | untersuchen | | | visitare (medico); esaminare | | Der Arzt untersucht den Patienten. = Il medico visita il paziente.
+v | husten | | | tossire | | Das Kind hustet die ganze Nacht. = Il bambino tossisce tutta la notte.
+v | rauchen | | | fumare | | Hier darf man nicht rauchen. = Qui non si può fumare.
+v | abnehmen | | | dimagrire; togliere | | Ich möchte fünf Kilo abnehmen. = Vorrei dimagrire di cinque chili.
+v | zunehmen | | | ingrassare; aumentare | | Im Urlaub habe ich zugenommen. = In vacanza sono ingrassato.
+adj | schwanger | | | incinta | | Meine Schwester ist schwanger. = Mia sorella è incinta.
+adj | fit | | | in forma | fit | Ich halte mich mit Sport fit. = Mi tengo in forma con lo sport.
+
+## Lavoro e formazione
+n | Stelle | f | Stellen | posto (di lavoro); punto | | Ich suche eine neue Stelle. = Cerco un nuovo posto di lavoro.
+n | Job | m | Jobs | lavoro (informale) | job | Sie hat einen Job im Café. = Ha un lavoretto al bar.
+n | Bewerbung | f | Bewerbungen | candidatura | | Ich schreibe eine Bewerbung. = Scrivo una candidatura.
+n | Lebenslauf | m | Lebensläufe | curriculum vitae | | Schicken Sie uns Ihren Lebenslauf. = Ci mandi il suo curriculum.
+n | Gehalt | n | Gehälter | stipendio | | Das Gehalt ist gut. = Lo stipendio è buono.
+n | Erfahrung | f | Erfahrungen | esperienza | | Ich habe viel Erfahrung im Verkauf. = Ho molta esperienza nelle vendite.
+n | Ausbildung | f | Ausbildungen | formazione professionale, apprendistato | | Er macht eine Ausbildung als Koch. = Fa l'apprendistato come cuoco.
+n | Praktikum | n | Praktika | tirocinio, stage | | Ich mache ein Praktikum bei BMW. = Faccio uno stage alla BMW.
+n | Besprechung | f | Besprechungen | riunione | | Die Besprechung dauert bis elf. = La riunione dura fino alle undici.
+n | Kunde | m+n | Kunden | cliente | | Der Kunde ist König. = Il cliente ha sempre ragione.
+n | Kundin | f | Kundinnen | cliente (donna) | | Die Kundin möchte etwas umtauschen. = La cliente vuole cambiare qualcosa.
+n | Arbeitgeber | m | Arbeitgeber | datore di lavoro | | Mein Arbeitgeber zahlt das Ticket. = Il mio datore di lavoro paga l'abbonamento.
+n | Arbeitnehmer | m | Arbeitnehmer | lavoratore dipendente | | Arbeitnehmer haben 30 Tage Urlaub. = I dipendenti hanno 30 giorni di ferie.
+n | Zeugnis | n | Zeugnisse | pagella; attestato di lavoro | | Das Zeugnis ist sehr gut. = La pagella è molto buona.
+n | Fach | n | Fächer | materia (scolastica) | | Mein Lieblingsfach ist Mathe. = La mia materia preferita è matematica.
+n | Note | f | Noten | voto; nota | note | In Deutschland ist eins die beste Note. = In Germania uno è il voto migliore.
+n | Unterricht | m | - | lezione, insegnamento | | Der Unterricht beginnt um acht. = Le lezioni cominciano alle otto.
+n | Hausaufgabe | f | Hausaufgaben | compito a casa | | Habt ihr die Hausaufgaben gemacht? = Avete fatto i compiti?
+n | Fehler | m | Fehler | errore | | Ich mache noch viele Fehler. = Faccio ancora molti errori.
+v | sich bewerben | um + Akk | | candidarsi | | Ich bewerbe mich um die Stelle als Ingenieur. = Mi candido per il posto da ingegnere.
+v | verdienen | | | guadagnare; meritare | | Er verdient gut. = Guadagna bene.
+v | kündigen | | | licenziarsi; disdire | | Ich habe meine Stelle gekündigt. = Mi sono licenziato.
+v | unterschreiben | | | firmare | | Unterschreiben Sie bitte hier. = Firmi qui, per favore.
+v | schicken | | | mandare, spedire | | Ich schicke dir die Unterlagen. = Ti mando i documenti.
+v | drucken | | | stampare | | Kannst du das für mich drucken? = Puoi stamparmelo?
+v | korrigieren | | | correggere | correct | Die Lehrerin korrigiert die Tests. = L'insegnante corregge i test.
+v | üben | | | esercitarsi, fare pratica | | Ich übe jeden Tag Aussprache. = Ogni giorno mi esercito sulla pronuncia.
+v | bestehen | | | superare (esame); esistere | | Ich habe die Prüfung bestanden! = Ho superato l'esame!
+v | erledigen | | | sbrigare | | Ich muss noch einiges erledigen. = Devo ancora sbrigare alcune cose.
+adj | selbstständig | | | autonomo; lavoratore autonomo | | Sie ist selbstständig. = È una libera professionista.
+adj | arbeitslos | | | disoccupato | | Er ist seit drei Monaten arbeitslos. = È disoccupato da tre mesi.
+adj | fleißig | | | diligente, laborioso | | Sie ist eine fleißige Schülerin. = È una studentessa diligente.
+
+## Comunicazione e media
+n | Nachricht | f | Nachrichten | messaggio; notizia (al pl.: telegiornale) | | Ich schicke dir eine Nachricht. = Ti mando un messaggio. || Hast du die Nachrichten gesehen? = Hai visto il telegiornale?
+n | Brief | m | Briefe | lettera | | Ich schreibe einen Brief an die Behörde. = Scrivo una lettera all'ufficio.
+n | Paket | n | Pakete | pacco | packet | Das Paket kommt morgen an. = Il pacco arriva domani.
+n | Briefmarke | f | Briefmarken | francobollo | | Eine Briefmarke nach Italien, bitte. = Un francobollo per l'Italia, per favore.
+n | Sendung | f | Sendungen | trasmissione; spedizione | | Die Sendung beginnt um 20.15 Uhr. = La trasmissione comincia alle 20.15.
+n | Programm | n | Programme | programma | programme | Was kommt heute im Programm? = Cosa danno oggi in TV?
+n | Werbung | f | - | pubblicità | | Im Fernsehen gibt es zu viel Werbung. = In TV c'è troppa pubblicità.
+n | Zeitschrift | f | Zeitschriften | rivista | | Ich lese eine Zeitschrift über Reisen. = Leggo una rivista di viaggi.
+n | Bildschirm | m | Bildschirme | schermo | | Der Bildschirm ist zu klein. = Lo schermo è troppo piccolo.
+n | Passwort | n | Passwörter | password | password | Ich habe mein Passwort vergessen. = Ho dimenticato la password.
+n | Gespräch | n | Gespräche | conversazione, colloquio | | Wir hatten ein langes Gespräch. = Abbiamo avuto una lunga conversazione.
+n | Meinung | f | Meinungen | opinione | | Was ist deine Meinung? = Qual è la tua opinione?
+v | herunterladen | | | scaricare | download | Ich lade die App herunter. = Scarico l'app.
+v | speichern | | | salvare (dati) | | Hast du die Datei gespeichert? = Hai salvato il file?
+v | chatten | | | chattare | chat | Wir chatten jeden Abend. = Chattiamo ogni sera.
+v | sich unterhalten | über + Akk | | conversare, chiacchierare; divertirsi | | Wir haben uns lange unterhalten. = Abbiamo chiacchierato a lungo.
+v | erzählen | | | raccontare | | Erzähl mal, wie war der Urlaub? = Racconta, com'è andata la vacanza?
+v | berichten | über + Akk | | riferire, fare un resoconto | | Die Zeitung berichtet über den Unfall. = Il giornale riferisce dell'incidente.
+v | meinen | | | intendere; pensare, ritenere | mean | Was meinst du damit? = Cosa intendi con questo? || Ich meine, das ist richtig. = Penso che sia giusto.
+v | sich melden | bei + Dat | | farsi sentire; annunciarsi | | Melde dich, wenn du in München bist! = Fatti sentire quando sei a Monaco!
+v | diskutieren | über + Akk | | discutere | discuss | Wir diskutieren über Politik. = Discutiamo di politica.
+
+## Relazioni, sentimenti e carattere
+n | Liebe | f | - | amore | love | Liebe auf den ersten Blick. = Amore a prima vista.
+n | Hochzeit | f | Hochzeiten | matrimonio (festa) | | Die Hochzeit ist im Juni. = Il matrimonio è a giugno.
+n | Paar | n | Paare | coppia | pair | Sie sind ein schönes Paar. = Sono una bella coppia.
+n | Gast | m | Gäste | ospite | guest | Wir haben heute Abend Gäste. = Stasera abbiamo ospiti.
+n | Geschenk | n | Geschenke | regalo | | Das ist ein Geschenk für dich. = Questo è un regalo per te.
+n | Fest | n | Feste | festa | feast | Das Oktoberfest ist das größte Fest der Welt. = L'Oktoberfest è la festa più grande del mondo.
+n | Weihnachten | n | - | Natale | | Frohe Weihnachten! = Buon Natale!
+n | Ostern | n | - | Pasqua | Easter | Frohe Ostern! = Buona Pasqua!
+n | Glück | n | - | fortuna; felicità | luck | Viel Glück bei der Prüfung! = In bocca al lupo per l'esame!
+n | Angst | f | Ängste | paura | angst | Ich habe Angst vor Hunden. = Ho paura dei cani.
+n | Spaß | m | Späße | divertimento | | Das macht mir viel Spaß! = Mi diverte molto!
+n | Lust | f | - | voglia | lust | Hast du Lust auf ein Bier? = Hai voglia di una birra?
+n | Problem | n | Probleme | problema | problem | Kein Problem! = Nessun problema!
+n | Streit | m | Streite | litigio | | Sie hatten einen Streit. = Hanno litigato.
+v | heiraten | | | sposarsi, sposare | | Wir heiraten im Mai. = Ci sposiamo a maggio.
+v | feiern | | | festeggiare | | Wir feiern meinen Geburtstag im Biergarten. = Festeggiamo il mio compleanno al Biergarten.
+v | gratulieren | + Dat | | fare gli auguri, congratularsi | congratulate | Ich gratuliere dir zum Geburtstag! = Tanti auguri di compleanno!
+v | schenken | | | regalare | | Was schenkst du deiner Mutter? = Cosa regali a tua madre?
+v | sich freuen | auf + Akk / über + Akk | | rallegrarsi; non vedere l'ora (auf) | | Ich freue mich auf den Urlaub. = Non vedo l'ora della vacanza. || Ich freue mich über das Geschenk. = Sono contento del regalo.
+v | sich ärgern | über + Akk | | arrabbiarsi | | Ich ärgere mich über den Lärm. = Mi arrabbio per il rumore.
+v | sich verlieben | in + Akk | | innamorarsi | | Er hat sich in eine Münchnerin verliebt. = Si è innamorato di una ragazza di Monaco.
+v | sich streiten | | | litigare | | Die Kinder streiten sich ständig. = I bambini litigano in continuazione.
+v | lachen | | | ridere | laugh | Wir haben viel gelacht. = Abbiamo riso molto.
+v | weinen | | | piangere | | Warum weinst du? = Perché piangi?
+v | hoffen | | | sperare | hope | Ich hoffe, du kommst bald. = Spero che tu venga presto.
+v | vermissen | | | sentire la mancanza di | miss | Ich vermisse dich. = Mi manchi.
+v | sich kümmern | um + Akk | | occuparsi di, prendersi cura di | | Wer kümmert sich um den Hund? = Chi si occupa del cane?
+v | sich entschuldigen | bei + Dat / für + Akk | | scusarsi | | Ich entschuldige mich für die Verspätung. = Mi scuso per il ritardo.
+v | sich interessieren | für + Akk | | interessarsi di | | Ich interessiere mich für Geschichte. = Mi interesso di storia.
+v | sich treffen | mit + Dat | | incontrarsi | | Wir treffen uns um acht vor dem Kino. = Ci vediamo alle otto davanti al cinema.
+v | warten | auf + Akk | | aspettare (qualcuno/qualcosa) | wait for | Ich warte auf den Bus. = Aspetto l'autobus.
+v | denken | an + Akk | | pensare a | think of | Ich denke oft an dich. = Penso spesso a te.
+adj | böse | | | cattivo; arrabbiato | | Bist du mir böse? = Sei arrabbiato con me?
+adj | lustig | | | divertente, spiritoso | | Der Film war sehr lustig. = Il film era molto divertente.
+adj | ernst | | | serio | earnest | Das ist ein ernstes Problem. = È un problema serio.
+adj | sympathisch | | | simpatico | | Dein Bruder ist sehr sympathisch. = Tuo fratello è molto simpatico.
+adj | höflich | | | educato, cortese | | In Deutschland siezt man höflich Fremde. = In Germania si dà del Lei agli sconosciuti per cortesia.
+adj | ehrlich | | | sincero, onesto | | Sei ehrlich! = Sii sincero!
+adj | geduldig | | | paziente | | Du musst geduldig sein. = Devi essere paziente.
+adj | neugierig | | | curioso | | Ich bin neugierig auf das Ergebnis. = Sono curioso del risultato.
+adj | zufrieden | mit + Dat | | soddisfatto | | Ich bin mit dem Hotel sehr zufrieden. = Sono molto soddisfatto dell'hotel.
+adj | verliebt | in + Akk | | innamorato | | Sie ist verliebt. = È innamorata.
+adj | nervös | | | nervoso, agitato | nervous | Vor der Prüfung bin ich nervös. = Prima dell'esame sono agitato.
+adj | allein | | | da solo; solitario | alone | Ich reise gern allein. = Mi piace viaggiare da solo.
+
+## Città, servizi e uffici
+n | Amt | n | Ämter | ufficio pubblico | | Ich muss zum Bürgeramt. = Devo andare all'anagrafe.
+n | Behörde | f | Behörden | autorità, ufficio pubblico | | Die Behörde schickt einen Brief. = L'ufficio manda una lettera.
+n | Formular | n | Formulare | modulo | form | Füllen Sie bitte das Formular aus. = Compili il modulo, per favore.
+n | Ausweis | m | Ausweise | documento d'identità | | Zeigen Sie bitte Ihren Ausweis. = Mostri il documento, per favore.
+n | Polizei | f | - | polizia | police | Ruf die Polizei! = Chiama la polizia!
+n | Feuerwehr | f | Feuerwehren | vigili del fuoco | | Die Feuerwehr kommt sofort. = I pompieri arrivano subito.
+n | Konto | n | Konten | conto (bancario) | | Ich möchte ein Konto eröffnen. = Vorrei aprire un conto.
+n | Geldautomat | m+n | Geldautomaten | bancomat (sportello) | | Wo ist der nächste Geldautomat? = Dov'è il bancomat più vicino?
+n | Gebühr | f | Gebühren | tassa, commissione | fee | Die Gebühr beträgt fünf Euro. = La commissione è di cinque euro.
+n | Öffnungszeit | f | Öffnungszeiten | orario d'apertura | | Wie sind die Öffnungszeiten? = Quali sono gli orari d'apertura?
+n | Verkehr | m | - | traffico | | Um acht ist viel Verkehr. = Alle otto c'è molto traffico.
+n | Stau | m | Staus | coda, ingorgo | | Auf der A9 ist Stau. = Sulla A9 c'è coda.
+n | Kreuzung | f | Kreuzungen | incrocio | | An der Kreuzung links abbiegen. = All'incrocio giri a sinistra.
+n | Brücke | f | Brücken | ponte | bridge | Wir gehen über die Brücke. = Attraversiamo il ponte.
+n | Altstadt | f | Altstädte | centro storico | | Die Altstadt ist autofrei. = Il centro storico è chiuso alle auto.
+n | Rathaus | n | Rathäuser | municipio | | Das Glockenspiel ist am Rathaus. = Il carillon si trova sul municipio.
+n | Schloss | n | Schlösser | castello; serratura | | Schloss Nymphenburg ist sehr schön. = Il castello di Nymphenburg è molto bello.
+n | Kneipe | f | Kneipen | bar, osteria | | Wir gehen noch in eine Kneipe. = Andiamo ancora in un pub.
+v | ausfüllen | | | compilare | fill in | Bitte füllen Sie das Formular aus. = Compili il modulo, per favore.
+v | abbiegen | | | svoltare | | Biegen Sie an der Ampel rechts ab. = Al semaforo svolti a destra.
+v | überqueren | | | attraversare | | Überqueren Sie die Straße an der Ampel. = Attraversi la strada al semaforo.
+v | parken | | | parcheggiare | park | Hier darf man nicht parken. = Qui non si può parcheggiare.
+v | abheben | | | prelevare (denaro) | | Ich muss Geld abheben. = Devo prelevare dei soldi.
+v | überweisen | | | fare un bonifico | | Ich überweise dir das Geld morgen. = Ti faccio il bonifico domani.
+v | wechseln | | | cambiare (soldi, argomento) | | Können Sie mir 50 Euro wechseln? = Mi può cambiare 50 euro?
+v | umtauschen | | | cambiare (un acquisto) | | Kann ich die Hose umtauschen? = Posso cambiare i pantaloni?
+v | anmelden | sich | | iscriversi, registrarsi | | Ich muss mich beim Bürgeramt anmelden. = Devo registrarmi all'anagrafe.
+adj | gültig | | | valido | | Der Pass ist nicht mehr gültig. = Il passaporto non è più valido.
+
+## Shopping e abbigliamento
+n | Angebot | n | Angebote | offerta | | Heute sind Tomaten im Angebot. = Oggi i pomodori sono in offerta.
+n | Kaufhaus | n | Kaufhäuser | grande magazzino | | Im Kaufhaus findest du alles. = Nel grande magazzino trovi di tutto.
+n | Quittung | f | Quittungen | ricevuta | | Kann ich eine Quittung haben? = Posso avere la ricevuta?
+n | Kassenbon | m | Kassenbons | scontrino | | Ohne Kassenbon kein Umtausch. = Senza scontrino niente cambio.
+n | Mode | f | Moden | moda | mode | Sie interessiert sich für Mode. = Si interessa di moda.
+n | Tasche | f | Taschen | borsa; tasca | | Die Tasche ist aus Leder. = La borsa è di pelle.
+n | Mütze | f | Mützen | berretto | | Im Winter trage ich eine Mütze. = D'inverno porto un berretto.
+n | Brille | f | Brillen | occhiali | | Ohne Brille sehe ich nichts. = Senza occhiali non vedo niente.
+n | Schmuck | m | - | gioielli | | Sie trägt wenig Schmuck. = Porta pochi gioielli.
+n | Anzug | m | Anzüge | abito (da uomo), completo | | Zur Hochzeit trage ich einen Anzug. = Al matrimonio porto un abito.
+n | Socke | f | Socken | calza, calzino | sock | Ich brauche warme Socken. = Mi servono calzini caldi.
+n | Stiefel | m | Stiefel | stivale | | Die Stiefel sind wasserdicht. = Gli stivali sono impermeabili.
+n | Tracht | f | Trachten | costume tradizionale | | Auf dem Oktoberfest tragen viele Leute Tracht. = All'Oktoberfest molti indossano il costume tradizionale.
+n | Dirndl | n | Dirndl | dirndl (abito tradizionale femminile) | | Sie hat ein neues Dirndl gekauft. = Ha comprato un nuovo dirndl.
+n | Lederhose | f | Lederhosen | pantaloni di cuoio tradizionali | | Zur Lederhose trägt man ein kariertes Hemd. = Con la Lederhose si porta una camicia a quadri.
+v | anprobieren | | | provare (un capo) | | Kann ich die Jacke anprobieren? = Posso provare la giacca?
+v | stehen | + Dat | | stare bene (di aspetto) | | Die Farbe steht dir gut. = Il colore ti sta bene.
+v | aussehen | | | sembrare, avere l'aspetto | | Du siehst müde aus. = Sembri stanco.
+adj | eng | | | stretto | | Die Hose ist zu eng. = I pantaloni sono troppo stretti.
+adj | weit | | | largo | wide | Der Pullover ist mir zu weit. = Il maglione mi è troppo largo.
+adj | elegant | | | elegante | elegant | Du siehst elegant aus! = Sei elegante!
+adj | kariert | | | a quadri | | Er trägt ein kariertes Hemd. = Indossa una camicia a quadri.
+
+## Parole funzionali e avverbi
+adv | sofort | | | subito | | Komm sofort her! = Vieni subito qui!
+adv | gerade | | | proprio ora; diritto | | Ich habe gerade keine Zeit. = Proprio adesso non ho tempo.
+adv | endlich | | | finalmente | | Endlich Wochenende! = Finalmente il fine settimana!
+adv | zuerst | | | prima, per prima cosa | | Zuerst gehen wir essen, danach ins Kino. = Prima andiamo a mangiare, dopo al cinema.
+adv | danach | | | dopo, in seguito | | Danach haben wir einen Spaziergang gemacht. = Dopo abbiamo fatto una passeggiata.
+adv | zum Schluss | | | alla fine | | Zum Schluss gab es Kaffee und Kuchen. = Alla fine ci sono stati caffè e torta.
+adv | plötzlich | | | improvvisamente | | Plötzlich hat es geregnet. = Improvvisamente ha piovuto.
+adv | trotzdem | | | lo stesso, comunque | | Es regnet, trotzdem gehen wir spazieren. = Piove, ma andiamo a passeggiare lo stesso.
+adv | deshalb | | | perciò | | Ich bin krank, deshalb bleibe ich zu Hause. = Sono malato, perciò resto a casa.
+adv | sonst | | | altrimenti; di solito | | Beeil dich, sonst verpasst du den Bus. = Sbrigati, altrimenti perdi l'autobus.
+adv | außerdem | | | inoltre | | Das Hotel ist zentral, außerdem ist es günstig. = L'hotel è centrale, inoltre è economico.
+adv | besonders | | | particolarmente | | Das Bier hier ist besonders gut. = La birra qui è particolarmente buona.
+adv | ziemlich | | | piuttosto, abbastanza | | Es ist ziemlich kalt. = Fa piuttosto freddo.
+adv | wirklich | | | davvero | | Das ist wirklich schön! = È davvero bello!
+adv | natürlich | | | naturalmente | naturally | Natürlich helfe ich dir. = Naturalmente ti aiuto.
+adv | leider | | | purtroppo | | Leider kann ich nicht kommen. = Purtroppo non posso venire.
+adv | hoffentlich | | | speriamo che | hopefully | Hoffentlich regnet es morgen nicht. = Speriamo che domani non piova.
+adv | unbedingt | | | assolutamente | | Du musst unbedingt den Englischen Garten sehen. = Devi assolutamente vedere l'Englischer Garten.
+adv | fast | | | quasi | | Ich bin fast fertig. = Ho quasi finito.
+adv | etwa | | | circa | | Die Fahrt dauert etwa zwei Stunden. = Il viaggio dura circa due ore.
+adv | überall | | | dappertutto | | Überall sind Touristen. = Ci sono turisti dappertutto.
+adv | irgendwo | | | da qualche parte | | Meine Brille liegt irgendwo hier. = I miei occhiali sono da qualche parte qui.
+adv | draußen | | | fuori | | Wir sitzen draußen. = Ci sediamo fuori.
+adv | drinnen | | | dentro | | Es ist kalt, gehen wir nach drinnen. = Fa freddo, andiamo dentro.
+adv | oben | | | sopra, di sopra | | Das Zimmer ist oben. = La camera è di sopra.
+adv | unten | | | sotto, di sotto | | Ich warte unten. = Aspetto di sotto.
+adv | vorne | | | davanti | | Wir sitzen vorne. = Ci sediamo davanti.
+adv | hinten | | | dietro | | Die Toiletten sind hinten links. = I bagni sono in fondo a sinistra.
+adv | nebenan | | | nella stanza/casa accanto | | Die Nachbarn nebenan sind laut. = I vicini della porta accanto sono rumorosi.
+adj | letzt- | | | ultimo; scorso (letzte Woche) | last | Letzte Woche war ich in Wien. = La settimana scorsa ero a Vienna.
+adj | nächst- | | | prossimo (nächste Woche) | next | Nächstes Jahr fahre ich nach Bayern. = L'anno prossimo vado in Baviera.
+konj | weil | | | perché (subordinata, verbo in fondo) | | Ich lerne Deutsch, weil ich in München arbeiten will. = Studio tedesco perché voglio lavorare a Monaco.
+konj | dass | | | che (subordinata) | that | Ich glaube, dass er recht hat. = Credo che abbia ragione.
+konj | wenn | | | se; quando (ripetuto o futuro) | when | Wenn ich Zeit habe, komme ich. = Se ho tempo, vengo.
+konj | als | | | quando (una volta nel passato); di (nei paragoni) | | Als ich Kind war, lebte ich am Meer. = Quando ero bambino vivevo al mare. || Er ist größer als ich. = È più alto di me.
+konj | ob | | | se (domanda indiretta) | | Ich weiß nicht, ob er kommt. = Non so se viene.
+pron | jemand | | | qualcuno | | Hat jemand meinen Schlüssel gesehen? = Qualcuno ha visto la mia chiave?
+pron | niemand | | | nessuno | | Niemand ist zu Hause. = Non c'è nessuno a casa.
+pron | jeder | | | ogni; ognuno | | Jeder Tag ist anders. = Ogni giorno è diverso.
+pron | beide | | | entrambi | both | Wir kommen beide. = Veniamo entrambi.
+pron | einige | | | alcuni | | Einige Freunde kommen auch. = Vengono anche alcuni amici.
+pron | mehrere | | | parecchi, diversi | | Ich war schon mehrere Male in Wien. = Sono già stato a Vienna diverse volte.
+prep | durch | + Akk | | attraverso, per | through | Wir gehen durch den Park. = Passiamo per il parco.
+prep | gegen | + Akk | | contro; verso (ora approssimativa) | | Ich komme gegen acht. = Vengo verso le otto.
+prep | bis | + Akk | | fino a | | Der Laden ist bis 20 Uhr offen. = Il negozio è aperto fino alle 20.
+prep | gegenüber | + Dat | | di fronte a | | Die Apotheke ist gegenüber der Kirche. = La farmacia è di fronte alla chiesa.
+prep | über | + Dat/Akk | | sopra (senza contatto); attraverso; su (argomento) | over | Die Lampe hängt über dem Tisch. = La lampada pende sopra il tavolo.
+prep | unter | + Dat/Akk | | sotto; tra | under | Die Katze liegt unter dem Bett. = Il gatto è sotto il letto.
+prep | neben | + Dat/Akk | | accanto a | | Das Hotel ist neben dem Bahnhof. = L'hotel è accanto alla stazione.
+prep | hinter | + Dat/Akk | | dietro | | Der Garten ist hinter dem Haus. = Il giardino è dietro la casa.
+prep | zwischen | + Dat/Akk | | tra, fra | | Die Bank ist zwischen der Post und dem Café. = La banca è tra la posta e il bar.
+prep | während | + Gen | | durante | | Während des Essens schaut er aufs Handy. = Durante il pasto guarda il cellulare.
+prep | wegen | + Gen | | a causa di | | Wegen des Wetters bleiben wir zu Hause. = A causa del tempo restiamo a casa.
+
+## Luoghi (nomi propri)
+np | Augsburg | | | Augusta (città a ovest di Monaco) | | Nach Augsburg fährt man eine halbe Stunde. = Ad Augusta ci vuole mezz'ora.
+np | Graz | | | Graz (città austriaca) | | Graz liegt in Österreich. = Graz si trova in Austria.
+np | Persien | | | Persia (oggi Iran) | Persia | Der Teppich kommt aus Persien. = Il tappeto viene dalla Persia.
+np | Rügen | | | Rügen (la più grande isola tedesca, nel Baltico) | | Rügen ist die größte Insel Deutschlands. = Rügen è la più grande isola della Germania.
+np | Ostsee | | | mar Baltico (femminile: die Ostsee) | Baltic Sea | Im Sommer fahren wir an die Ostsee. = D'estate andiamo sul Baltico.
+np | Neuschwanstein | | | Neuschwanstein (il castello di Ludovico II) | | Schloss Neuschwanstein ist sehr berühmt. = Il castello di Neuschwanstein è molto famoso.
+np | Nymphenburg | | | Nymphenburg (castello e parco a Monaco) | | Im Park von Nymphenburg gehen wir spazieren. = Passeggiamo nel parco di Nymphenburg.
+np | Hirschgarten | | | Hirschgarten (grande Biergarten di Monaco) | | Der Hirschgarten ist einer der größten Biergärten. = L'Hirschgarten è uno dei Biergarten più grandi.
+np | Augustiner-Keller | | | Augustiner-Keller (Biergarten storico vicino alla stazione) | | Treffen wir uns im Augustiner-Keller? = Ci vediamo all'Augustiner-Keller?
+np | Seehaus | | | Seehaus (Biergarten sul lago dell'Englischer Garten) | | Im Seehaus sitzt man direkt am Wasser. = Al Seehaus si sta proprio sull'acqua.
+
+## Altre parole A2
+prep | plus | | | più (anche nei calcoli: zwei plus drei) | plus | Die Miete ist 800 Euro plus Nebenkosten. = L'affitto è 800 euro più le spese.
+n | Ferienwohnung | f | Ferienwohnungen | casa vacanze | holiday flat | Wir mieten eine Ferienwohnung am See. = Affittiamo una casa vacanze al lago.
+n | Apfelstrudel | m | Apfelstrudel | strudel di mele | | Zum Nachtisch gibt es Apfelstrudel. = Per dessert c'è lo strudel di mele.
+n | Schweinebraten | m | Schweinebraten | arrosto di maiale (piatto bavarese) | roast pork | Schweinebraten mit Knödeln ist ein typisch bayerisches Gericht. = Arrosto di maiale con canederli è un piatto tipico bavarese.
+adj | bayerisch | | | bavarese | Bavarian | Das ist ein bayerisches Gericht. = È un piatto bavarese.
+adj | riesig | | | enorme | huge | Die Portion ist riesig. = La porzione è enorme.
+n | Gulasch | n | Gulasche | gulasch (anche maschile) | goulash | Das Gulasch ist mit Rindfleisch. = Il gulasch è di manzo.
+n | Olivenöl | n | Olivenöle | olio d'oliva | olive oil | Ich koche nur mit Olivenöl. = Cucino solo con l'olio d'oliva.
+adj | wolkenlos | | | senza nuvole, sereno | cloudless | Der Himmel ist wolkenlos. = Il cielo è sereno.
+adj | stark | stärker, am stärksten | | forte | strong | Heute weht ein starker Wind. = Oggi soffia un vento forte.
+n | Jugendherberge | f | Jugendherbergen | ostello della gioventù | youth hostel | Wir übernachten in einer Jugendherberge. = Pernottiamo in un ostello.
+n | Verbindung | f | Verbindungen | collegamento; connessione | connection | Gibt es eine direkte Verbindung nach Wien? = C'è un collegamento diretto per Vienna?
+v | schaden | + Dat | | nuocere, fare male | harm | Rauchen schadet der Gesundheit. = Il fumo nuoce alla salute.
+n | Mittwochnachmittag | m | Mittwochnachmittage | mercoledì pomeriggio | | Am Mittwochnachmittag ist die Praxis zu. = Il mercoledì pomeriggio lo studio è chiuso.
+n | Versicherungskarte | f | Versicherungskarten | tessera sanitaria (della cassa malattia) | health insurance card | Haben Sie Ihre Versicherungskarte dabei? = Ha con sé la tessera sanitaria?
+n | Autobahn | f | Autobahnen | autostrada | motorway | Auf der Autobahn gab es einen Unfall. = In autostrada c'è stato un incidente.
+n | Patient | m+n | Patienten | paziente | patient | Der Arzt untersucht den Patienten. = Il medico visita il paziente.
+n | König | m | Könige | re | king | Der Kunde ist König. = Il cliente ha sempre ragione.
+n | Lieblingsfach | n | Lieblingsfächer | materia preferita | favourite subject | Mein Lieblingsfach war Mathe. = La mia materia preferita era matematica.
+n | Mathe | f | - | matematica (colloquiale per Mathematik) | maths | In Mathe war ich nie gut. = In matematica non sono mai stato bravo.
+n | Unterlagen | pl | Unterlagen | documenti, documentazione (sempre plurale) | documents | Schicken Sie mir bitte die Unterlagen. = Mi mandi per favore i documenti.
+n | Test | m | Tests | test, verifica | test | Die Lehrerin korrigiert die Tests. = L'insegnante corregge le verifiche.
+n | Aussprache | f | - | pronuncia | pronunciation | Ich übe die Aussprache. = Mi esercito nella pronuncia.
+n | Schülerin | f | Schülerinnen | alunna, studentessa (scuola) | pupil | Sie ist eine fleißige Schülerin. = È una studentessa diligente.
+n | Blick | m | Blicke | sguardo; vista | look; view | Es war Liebe auf den ersten Blick. = È stato amore a prima vista.
+n | Welt | f | Welten | mondo | world | Das Oktoberfest ist das größte Volksfest der Welt. = L'Oktoberfest è la più grande festa popolare del mondo.
+adj | froh | | | contento, lieto (froh über + Akk) | glad | Frohe Weihnachten! = Buon Natale! || Ich bin froh, dass du da bist. = Sono contento che tu ci sia.
+n | Münchnerin | f | Münchnerinnen | monacense (donna di Monaco) | | Er hat sich in eine Münchnerin verliebt. = Si è innamorato di una ragazza di Monaco.
+n | Münchner | m | Münchner | monacense, abitante di Monaco | | Die Münchner lieben ihre Biergärten. = I monacensi amano i loro Biergarten.
+n | Bürgeramt | n | Bürgerämter | ufficio anagrafe (a Monaco: Bürgerbüro) | citizens' office | Für die Anmeldung gehen Sie zum Bürgeramt. = Per la registrazione vada all'anagrafe.
+v | eröffnen | | | aprire (un conto, un negozio), inaugurare | open | Ich möchte ein Konto eröffnen. = Vorrei aprire un conto.
+adj | autofrei | | | senza auto, chiuso al traffico | car-free | Die Altstadt ist autofrei. = Il centro storico è chiuso al traffico.
+n | Glockenspiel | n | Glockenspiele | carillon (quello del municipio di Monaco suona alle 11 e alle 12) | | Um elf Uhr spielt das Glockenspiel am Rathaus. = Alle undici suona il carillon del municipio.
+n | Leder | n | Leder | cuoio, pelle | leather | Die Tasche ist aus Leder. = La borsa è di pelle.
+adj | wasserdicht | | | impermeabile | waterproof | Die Stiefel sind wasserdicht. = Gli stivali sono impermeabili.
+adv | her | | | qui (verso chi parla: Komm her! = vieni qui!) | here | Komm sofort her! = Vieni subito qui!
+adv | hierher | | | qui, fin qui (verso chi parla) | here | Wie bist du hierher gekommen? = Come sei arrivato fin qui?
+v | schauen | | | guardare (sud della Germania, Austria) | look | Schau mal! = Guarda! || Sie schaut aus dem Fenster. = Guarda fuori dalla finestra.
+v | fehlen | + Dat | | mancare | miss; be missing | Du fehlst mir. = Mi manchi. || Was fehlt Ihnen? = Cosa si sente? (dal medico)
+n | Tunnel | m | Tunnel | galleria, tunnel | tunnel | Der Zug fährt durch einen Tunnel. = Il treno passa per una galleria.
+n | Haken | m | Haken | gancio, attaccapanni | hook | Häng die Jacke an den Haken! = Appendi la giacca al gancio!
+v | sich erkälten | | | raffreddarsi, prendere il raffreddore | catch a cold | Ich habe mich erkältet. = Mi sono raffreddato.
+adj | schade | | | peccato (Wie schade! = che peccato!) | a pity | Schade, dass du nicht kommst. = Peccato che tu non venga.
+n | Regionalzug | m | Regionalzüge | treno regionale | regional train | Der Regionalzug ist langsamer als der ICE. = Il regionale è più lento dell'ICE.
+n | Glückwunsch | m | Glückwünsche | augurio, congratulazioni (Herzlichen Glückwunsch! = auguri!) | congratulations | Herzlichen Glückwunsch zum Geburtstag! = Tanti auguri di buon compleanno!
+n | Pilot | m+n | Piloten | pilota | pilot | Als Kind wollte er Pilot werden. = Da bambino voleva diventare pilota.
+v | ausprobieren | | | provare (qualcosa di nuovo) | try out | Hast du das neue Restaurant schon ausprobiert? = Hai già provato il nuovo ristorante?
+v | werben | | | fare pubblicità | advertise | Die Firma wirbt im Fernsehen. = L'azienda fa pubblicità in TV.
+v | schneien | | | nevicare | snow | Morgen wird es schneien. = Domani nevicherà.
+v | träumen | von + Dat | | sognare | dream | Ich träume von einer Reise nach Japan. = Sogno un viaggio in Giappone.
+v | spinnen | | | essere matto (colloquiale); filare | be crazy | Du spinnst wohl! = Ma sei matto!
+adv | worauf | | | su che cosa, a che cosa (wo + auf) | on what | Worauf wartest du? = Cosa stai aspettando?
+adv | darauf | | | su questo, a questo (da + auf) | on it | Ich freue mich darauf. = Non vedo l'ora. || Darauf kommt es an. = È questo che conta.
+adv | woran | | | a che cosa (wo + an) | of what | Woran denkst du? = A cosa pensi?
+adv | daran | | | a questo, ci (da + an) | of it | Denk daran! = Pensaci!
+adv | worüber | | | di che cosa (wo + über) | about what | Worüber sprecht ihr? = Di cosa parlate?
+adv | darüber | | | di questo, ne (da + über); sopra | about it | Wir sprechen später darüber. = Ne parliamo dopo.
+adv | wofür | | | per che cosa (wo + für) | for what | Wofür brauchst du das Geld? = Per cosa ti servono i soldi?
+adv | dafür | | | per questo; a favore | for it | Ich bin dafür. = Sono a favore. || Dafür habe ich keine Zeit. = Per questo non ho tempo.
+adv | worum | | | di che cosa si tratta (wo + um) | | Worum geht es? = Di cosa si tratta?
+adv | davor | | | davanti; prima (di questo) | before it | Ich habe Angst davor. = Ne ho paura.
+adv | daneben | | | accanto | next to it | Das Hotel ist gleich daneben. = L'hotel è proprio accanto.
+adv | dagegen | | | contro; invece | against it | Ich habe nichts dagegen. = Non ho niente in contrario.
+adv | dazu | | | in più, con questo; a questo scopo | with it | Was trinkst du dazu? = Cosa ci bevi insieme?
+adv | darin | | | dentro, in questo | in it | Was ist darin? = Cosa c'è dentro?
+adv | daraus | | | da questo, ne (da + aus) | from it | Daraus lernt man viel. = Da questo si impara molto.
+adv | darum | | | per questo; intorno | that's why | Darum bin ich hier. = Per questo sono qui.
+adv | deswegen | | | per questo (= deshalb) | that's why | Ich war krank, deswegen bin ich nicht gekommen. = Ero malato, per questo non sono venuto.
+n | Apfelschorle | f | Apfelschorlen | succo di mela allungato con acqua frizzante | | Eine große Apfelschorle, bitte. = Una schorle di mela grande, per favore.
+n | Weinschorle | f | Weinschorlen | vino allungato con acqua frizzante | spritzer | Für mich eine Weinschorle. = Per me un vino con acqua frizzante.
+adj | besonder- | | | particolare, speciale (etwas Besonderes = qualcosa di speciale) | special | Heute koche ich etwas Besonderes. = Oggi cucino qualcosa di speciale.
+v | wünschen | | | augurare, desiderare | wish | Ich wünsche dir alles Gute! = Ti auguro ogni bene!
+v | versuchen | | | provare, tentare | try | Ich versuche, pünktlich zu sein. = Cerco di essere puntuale.
+v | vorhaben | | | avere in programma | plan | Was hast du am Wochenende vor? = Cosa fai nel fine settimana?
+n | Möglichkeit | f | Möglichkeiten | possibilità | possibility | Es gibt viele Möglichkeiten. = Ci sono molte possibilità.
+v | abschließen | | | chiudere a chiave; concludere | lock; complete | Vergiss nicht, die Tür abzuschließen! = Non dimenticare di chiudere a chiave la porta!
+pron | wievielte | | | quanti (der Wievielte ist heute? = quanti ne abbiamo oggi?) | | Der Wievielte ist heute? – Der dritte Mai. = Quanti ne abbiamo oggi? – Il tre maggio.
+n | Wirtshaus | n | Wirtshäuser | osteria, trattoria tipica | inn | Im Wirtshaus essen wir bayerisch. = All'osteria mangiamo bavarese.
+n | Gasthaus | n | Gasthäuser | trattoria, locanda | inn | Das Gasthaus hat eine schöne Terrasse. = La trattoria ha una bella terrazza.
+n | Leitungswasser | n | - | acqua del rubinetto | tap water | Ein Glas Leitungswasser, bitte. = Un bicchiere d'acqua del rubinetto, per favore.
+n | Schweinshaxe | f | Schweinshaxen | stinco di maiale | pork knuckle | Ich nehme die Schweinshaxe mit Knödel. = Prendo lo stinco con il canederlo.
+n | Knödel | m | Knödel | canederlo (Semmelknödel, Kartoffelknödel) | dumpling | Zum Braten gibt es Knödel. = Con l'arrosto ci sono i canederli.
+n | Käsespätzle | pl | Käsespätzle | spätzle al formaggio (gnocchetti con formaggio e cipolla) | | Die Käsespätzle sind vegetarisch. = Gli spätzle al formaggio sono vegetariani.
+n | Kaiserschmarrn | m | - | Kaiserschmarrn (frittata dolce sbriciolata con zucchero a velo) | | Zum Nachtisch nehme ich einen Kaiserschmarrn. = Per dessert prendo un Kaiserschmarrn.
+n | Terrasse | f | Terrassen | terrazza | terrace | Können wir auf der Terrasse sitzen? = Possiamo sederci in terrazza?
+adj | beliebt | | | amato, popolare | popular | Der Biergarten ist sehr beliebt. = Il Biergarten è molto frequentato.
+adj | allergisch | gegen + Akk | | allergico | allergic | Ich bin allergisch gegen Nüsse. = Sono allergico alla frutta secca.
+n | Nuss | f | Nüsse | noce; frutta secca a guscio | nut | Ist da Nuss drin? = C'è frutta secca dentro?
+n | Allergie | f | Allergien | allergia | allergy | Haben Sie Allergien? = Ha allergie?
+n | Radler | n | Radler | birra con limonata (in Baviera: das Radler) | shandy | Ein Radler, bitte – ich muss noch fahren. = Un Radler, per favore – devo ancora guidare.
+n | Spezi | n | Spezi | cola mescolata con aranciata | | Für die Kinder zwei Spezi. = Per i bambini due Spezi.
+n | Ausschank | m | Ausschänke | mescita, banco delle bevande | bar counter | Das Bier holt man am Ausschank. = La birra si prende al banco.
+n | Stand | m | Stände | bancarella; stato | stall | An den Ständen gibt es Essen. = Alle bancarelle c'è da mangiare.
+n | Krug | m | Krüge | boccale, brocca | jug | Den Krug bringst du zur Krugrückgabe. = Il boccale lo riporti al punto di restituzione.
+n | Krugrückgabe | f | Krugrückgaben | restituzione dei boccali (punto di raccolta) | | Die Krugrückgabe ist links. = La restituzione dei boccali è a sinistra.
+v | sich dazusetzen | | | sedersi insieme (a un tavolo già occupato) | join | Dürfen wir uns dazusetzen? = Possiamo sederci con voi?
+n | Notdienst | m | Notdienste | servizio di turno, guardia (farmacia, medico) | emergency service | Welche Apotheke hat heute Notdienst? = Quale farmacia è di turno oggi?
+n | Beschwerde | f | Beschwerden | reclamo; al plurale anche: disturbi, sintomi | complaint | Ich möchte eine Beschwerde machen. = Vorrei fare un reclamo. || Welche Beschwerden haben Sie? = Che disturbi ha?
+n | Lutschtablette | f | Lutschtabletten | pastiglia da sciogliere in bocca | lozenge | Nehmen Sie diese Lutschtabletten gegen Halsschmerzen. = Prenda queste pastiglie contro il mal di gola.
+adj | rezeptfrei | | | da banco, senza ricetta | over the counter | Das Mittel ist rezeptfrei. = Il farmaco è da banco.
+adj | rezeptpflichtig | | | con obbligo di ricetta | prescription only | Antibiotika sind rezeptpflichtig. = Gli antibiotici richiedono la ricetta.
+n | Beratung | f | Beratungen | consulenza | advice | Danke für die Beratung! = Grazie per il consiglio!
+n | Besserung | f | - | miglioramento (Gute Besserung! = guarisci presto!) | recovery | Gute Besserung! = Guarisci presto!
+adj | schwindlig | | | che ha le vertigini (mir ist schwindlig = mi gira la testa) | dizzy | Mir ist schwindlig. = Mi gira la testa.
+n | Appetit | m | - | appetito (Guten Appetit! = buon appetito!) | appetite | Ich habe keinen Appetit. = Non ho appetito.
+n | Hausarzt | m | Hausärzte | medico di base | GP | Gehen Sie zuerst zum Hausarzt. = Vada prima dal medico di base.
+n | Allgemeinarzt | m | Allgemeinärzte | medico di medicina generale | general practitioner | Mein Hausarzt ist Allgemeinarzt. = Il mio medico di base è un medico generico.
+n | Krankmeldung | f | Krankmeldungen | certificato di malattia (per il datore di lavoro) | sick note | Ich brauche eine Krankmeldung für die Arbeit. = Mi serve un certificato di malattia per il lavoro.
+adj | europäisch | | | europeo | European | Die europäische Versicherungskarte gilt auch in Deutschland. = La tessera sanitaria europea vale anche in Germania.
+n | Ordnung | f | Ordnungen | ordine (in Ordnung = a posto, va bene) | order | Ist alles in Ordnung? = È tutto a posto?
+n | Oberkörper | m | Oberkörper | busto, parte superiore del corpo | upper body | Machen Sie bitte den Oberkörper frei. = Si scopra il busto, per favore.
+n | Bronchitis | f | Bronchitiden | bronchite | bronchitis | Sie haben eine leichte Bronchitis. = Ha una leggera bronchite.
+n | Krankenkasse | f | Krankenkassen | cassa malattia, assicurazione sanitaria | health insurance | Bei welcher Krankenkasse sind Sie? = Con quale cassa malattia è assicurato?
+v | einatmen | | | inspirare | breathe in | Bitte tief einatmen. = Inspiri profondamente, per favore.
+v | ausatmen | | | espirare | breathe out | Und jetzt langsam ausatmen. = E ora espiri lentamente.
+v | hinlegen | sich | | sdraiarsi; (senza sich) mettere giù | lie down | Legen Sie sich bitte hin. = Si sdrai, per favore.
+n | Kleidungsgeschäft | n | Kleidungsgeschäfte | negozio di abbigliamento | clothes shop | In der Altstadt gibt es viele Kleidungsgeschäfte. = Nel centro storico ci sono molti negozi di abbigliamento.
+n | Umkleidekabine | f | Umkleidekabinen | camerino | fitting room | Wo sind die Umkleidekabinen? = Dove sono i camerini?
+n | Bahn | f | Bahnen | ferrovia, treno (die Bahn = le ferrovie tedesche) | railway | Ich fahre mit der Bahn nach Berlin. = Vado a Berlino in treno.
+n | Alternative | f | Alternativen | alternativa | alternative | Gibt es eine Alternative? = C'è un'alternativa?
+n | Sparpreis | m | Sparpreise | tariffa risparmio (biglietto economico legato a un treno) | saver fare | Mit dem Sparpreis ist die Fahrt billiger. = Con la tariffa risparmio il viaggio costa meno.
+n | Zugbindung | f | - | vincolo al treno prenotato | | Bei Verspätung ist die Zugbindung aufgehoben. = In caso di ritardo il vincolo al treno decade.
+adv | circa | | | circa (= ungefähr) | about | Der Zug hat circa dreißig Minuten Verspätung. = Il treno ha circa trenta minuti di ritardo.
+v | beachten | | | osservare, fare attenzione a | note | Bitte beachten Sie die Durchsage. = Prestate attenzione all'annuncio.
+v | aufheben | | | revocare, annullare; raccogliere; conservare | cancel; pick up | Die Zugbindung ist aufgehoben. = Il vincolo è annullato. || Heb das bitte auf! = Raccoglilo, per favore!
+v | zurückbekommen | | | riavere indietro | get back | Bekomme ich mein Geld zurück? = Riavrò indietro i miei soldi?
+n | Entschädigung | f | Entschädigungen | risarcimento, indennizzo | compensation | Bei 60 Minuten Verspätung gibt es eine Entschädigung. = Con 60 minuti di ritardo c'è un risarcimento.
+v | ausfallen | | | essere cancellato, saltare; guastarsi | be cancelled | Der Zug fällt heute aus. = Il treno oggi è cancellato.
+n | Wagenreihung | f | Wagenreihungen | composizione del treno (ordine delle carrozze) | | Heute ist die Wagenreihung umgekehrt. = Oggi la composizione del treno è invertita.
+n | Gutschein | m | Gutscheine | buono, voucher | voucher | Als Entschuldigung bekommen Sie einen Gutschein. = Come scusa riceve un buono.
+n | Innenhof | m | Innenhöfe | cortile interno | courtyard | Das Zimmer geht zum Innenhof. = La camera dà sul cortile interno.
+n | Katastrophe | f | Katastrophen | catastrofe, disastro | disaster | Das ist doch keine Katastrophe! = Ma non è un disastro!
+n | Apparat | m | Apparate | apparecchio (am Apparat = al telefono) | device | Wer ist am Apparat? = Chi parla?
+n | Freitagabend | m | Freitagabende | venerdì sera | Friday evening | Am Freitagabend gehen wir aus. = Venerdì sera usciamo.
+phr | Auf Wiederhören | | | arrivederci (al telefono) | goodbye (on the phone) | Vielen Dank, auf Wiederhören! = Grazie mille, arrivederci!
+v | schieben | | | spingere; spostare (colloquiale: rimandare) | push; postpone | Können wir den Termin auf Freitag schieben? = Possiamo spostare l'appuntamento a venerdì?
+adv | nochmal | | | ancora una volta (= noch einmal) | again | Können Sie das nochmal sagen? = Può ripeterlo?
+n | Konjunktiv | m | Konjunktive | congiuntivo (Konjunktiv II = condizionale/congiuntivo) | subjunctive | Mit dem Konjunktiv II ist man höflich. = Con il Konjunktiv II si è cortesi.
+np | Japan | | | Giappone | Japan | Ich träume von einer Reise nach Japan. = Sogno un viaggio in Giappone.
+v | wehen | | | soffiare (vento); sventolare | blow | Heute weht ein starker Wind. = Oggi soffia un vento forte.
+n | Volksfest | n | Volksfeste | festa popolare, sagra | funfair | Das Oktoberfest ist das größte Volksfest der Welt. = L'Oktoberfest è la più grande festa popolare del mondo.
+n | Anmeldung | f | Anmeldungen | iscrizione; registrazione della residenza; reception | registration | Für die Anmeldung brauchen Sie Ihren Pass. = Per la registrazione Le serve il passaporto.
+adv | drin | | | dentro (colloquiale per darin) | inside | Ist da Fleisch drin? = C'è carne dentro?
+n | Mittel | n | Mittel | rimedio, farmaco; mezzo | remedy; means | Haben Sie ein Mittel gegen Husten? = Ha qualcosa contro la tosse?
+n | Antibiotikum | n | Antibiotika | antibiotico | antibiotic | Antibiotika sind rezeptpflichtig. = Gli antibiotici richiedono la ricetta.
+n | Durchsage | f | Durchsagen | annuncio (altoparlante) | announcement | Haben Sie die Durchsage gehört? = Ha sentito l'annuncio?
+adj | umgekehrt | | | invertito, al contrario | reversed | Heute ist die Wagenreihung umgekehrt. = Oggi la composizione del treno è invertita.
+prep | ums | + Akk | | intorno al (um + das) | | Der Hund läuft ums Haus. = Il cane corre intorno alla casa.
+n | Fernseher | m | Fernseher | televisore | TV set | Ich schlafe oft vor dem Fernseher ein. = Mi addormento spesso davanti alla TV.

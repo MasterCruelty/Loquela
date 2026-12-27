@@ -1,0 +1,51 @@
+# Loquela: German, Spanish, French, Russian and Cimbrian courses for Italian
+# speakers, run entirely in Docker.
+#
+#   docker compose up -d --build     build and start (first time: a few minutes)
+#   open http://localhost:8080
+#   docker compose down              stop
+#
+# Two services: "app" (nginx serving the built app, the only published port) and "tts"
+# (Piper with one voice per language, reachable only from "app" on the internal network).
+# Optional settings in a .env file next to this one (see .env.example).
+name: loquela
+
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: loquela-app:latest
+    restart: unless-stopped
+    ports:
+      # Loopback only by default: set LOQUELA_BIND=0.0.0.0 to reach it from other devices on your network.
+      - "${LOQUELA_BIND:-127.0.0.1}:${LOQUELA_PORT:-8080}:80"
+    depends_on:
+      tts:
+        condition: service_started
+    networks:
+      - default
+      - internal
+    security_opt:
+      - no-new-privileges:true
+
+  tts:
+    build:
+      context: ./tts
+      args:
+        VOICES: ${TTS_VOICES:-de=de_DE-thorsten-medium,es=es_ES-davefx-medium,fr=fr_FR-siwis-medium,ru=ru_RU-irina-medium}
+        VOICE_BASE_URL: ${TTS_VOICE_BASE_URL:-https://huggingface.co/rhasspy/piper-voices/resolve/main}
+    image: loquela-tts:latest
+    restart: unless-stopped
+    networks:
+      - internal
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+
+networks:
+  default: {}
+  # No route to the outside: the speech engine never talks to the internet.
+  internal:
+    internal: true

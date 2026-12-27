@@ -1,0 +1,7 @@
+node_modules
+dist
+public/content/**/*.json
+.git
+.env
+*.log
+tts

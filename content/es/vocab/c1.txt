@@ -1,0 +1,257 @@
+# Léxico C1.
+
+## Presentazioni e registro formale
+n | congreso | m | congresos | congresso | conference | Un congreso internacional. = Un congresso internazionale.
+v | exponer | | | esporre | present; expose | Expondré el contexto. = Esporrò il contesto.
+v | subrayar | | | sottolineare | underline; stress | Quisiera subrayar este punto. = Vorrei sottolineare questo punto.
+phr | cabe señalar | | | va segnalato, è opportuno segnalare | it should be noted | Cabe señalar que es una fase piloto. = Va segnalato che è una fase pilota.
+n | fase | f | fases | fase | phase | La fase piloto. = La fase pilota.
+adj | piloto | | | pilota (invariabile: fase piloto) | pilot | Un proyecto piloto. = Un progetto pilota.
+adj | pertinente | | | pertinente | relevant | Una pregunta pertinente. = Una domanda pertinente.
+v | amortizar | | | ammortizzare | pay off | La inversión se amortiza en cuatro años. = L'investimento si ammortizza in quattro anni.
+n | financiación | f | financiaciones | finanziamento | funding | Financiación europea. = Finanziamenti europei.
+n | supuesto | m | supuestos | ipotesi, caso; por supuesto = certo | assumption; case | En ese supuesto… = In quell'ipotesi…
+n | implantación | f | implantaciones | implementazione, introduzione | implementation | La implantación del sistema. = L'introduzione del sistema.
+adj | inviable | | | non fattibile | unfeasible | Es económicamente inviable. = È economicamente insostenibile.
+adj | viable | | | fattibile | viable | Una solución viable. = Una soluzione fattibile.
+adj | relevante | | | rilevante | relevant | Un dato relevante. = Un dato rilevante.
+v | facilitar | | | fornire; facilitare | provide; make easier | Les facilitaremos el informe. = Vi forniremo la relazione.
+v | detallar | | | dettagliare, spiegare nel dettaglio | detail | Lo detallamos en el informe. = Lo spieghiamo nel dettaglio nella relazione.
+n | colaboración | f | colaboraciones | collaborazione | collaboration | Gracias a la colaboración de todos. = Grazie alla collaborazione di tutti.
+n | éxito | m | éxitos | successo (falso amico: uscita = salida) | success | El proyecto fue un éxito. = Il progetto è stato un successo.
+n | disposición | f | disposiciones | disposizione | disposal; arrangement | Quedo a su disposición. = Resto a sua disposizione.
+n | consulta | f | consultas | domanda, richiesta; visita medica | query; consultation | Para cualquier consulta… = Per qualsiasi domanda…
+n | atención | f | atenciones | attenzione | attention | Gracias por su atención. = Grazie per l'attenzione.
+n | organización | f | organizaciones | organizzazione | organisation | Gracias a la organización. = Grazie all'organizzazione.
+n | contexto | m | contextos | contesto | context | Primero, el contexto. = Prima, il contesto.
+n | paso | m | pasos | passo | step | Los próximos pasos. = I prossimi passi.
+phr | a continuación | | | di seguito, poi | next | A continuación, los resultados. = Di seguito, i risultati.
+phr | antes de nada | | | prima di tutto | first of all | Antes de nada, gracias. = Prima di tutto, grazie.
+phr | para concluir | | | per concludere | to conclude | Para concluir, un resumen. = Per concludere, un riassunto.
+n | por ciento | m | - | per cento | per cent | Un treinta por ciento. = Il trenta per cento.
+v | corresponder | | | corrispondere; spettare | correspond | Estos datos corresponden a 2025. = Questi dati si riferiscono al 2025.
+n | asistente | mf | asistentes | partecipante; assistente | attendee; assistant | Los asistentes al congreso. = I partecipanti al congresso.
+n | coloquio | m | coloquios | dibattito dopo una conferenza; colloquio | Q&A session | Al final habrá un coloquio. = Alla fine ci sarà un dibattito.
+v | estimar | | | stimare | estimate; esteem | Estimado señor: = Egregio signore,
+adj | estimado | | | stimato, gentile (nelle lettere) | dear | Estimada Sra. López: = Gentile signora López,
+v | adjuntar | | | allegare | attach | Adjunto le envío el contrato. = In allegato le invio il contratto.
+n | espera | f | esperas | attesa | wait | Quedo a la espera de su respuesta. = Resto in attesa di una sua risposta.
+adv | atentamente | | | cordiali saluti (chiusura formale); attentamente | sincerely | Atentamente, Roberto Rossi. = Cordiali saluti, Roberto Rossi.
+adj | cordial | | | cordiale | cordial | Un cordial saludo. = Cordiali saluti.
+n | saludo | m | saludos | saluto | greeting | Un saludo. = Un saluto.
+v | rogar | | | pregare (ruego) | beg; request | Le ruego que revise la factura. = La prego di controllare la fattura.
+v | revisar | | | controllare, rivedere | check; review | Revise el documento, por favor. = Controlli il documento, per favore.
+n | solicitud | f | solicitudes | richiesta, domanda (ufficiale) | application | He enviado la solicitud. = Ho inviato la domanda.
+v | solicitar | | | richiedere | apply for | Solicitar una beca. = Richiedere una borsa di studio.
+phr | en relación con | | | in merito a | regarding | En relación con su consulta… = In merito alla sua richiesta…
+phr | con respecto a | | | riguardo a | with regard to | Con respecto al precio… = Riguardo al prezzo…
+phr | tal y como | | | così come | just as | Tal y como acordamos. = Come concordato.
+v | acordar | | | concordare, stabilire (acuerdo) | agree | Acordamos una fecha. = Abbiamo concordato una data.
+phr | sin otro particular | | | senza altro da aggiungere (lettere) | without further ado | Sin otro particular, le saluda… = Senza altro da aggiungere, la saluta…
+phr | a quien corresponda | | | a chi di competenza | to whom it may concern | A quien corresponda: = A chi di competenza,
+v | proceder | | | procedere | proceed | Procedemos a la firma. = Procediamo alla firma.
+n | realización | f | realizaciones | realizzazione | carrying out | La realización del proyecto. = La realizzazione del progetto.
+n | firma | f | firmas | firma | signature | La firma del contrato. = La firma del contratto.
+v | confirmar | | | confermare | confirm | Le confirmo la reserva. = Le confermo la prenotazione.
+v | corregir | | | correggere (corrijo) | correct | Corregir un error. = Correggere un errore.
+
+## Negoziare e affari
+n | postura | f | posturas | posizione, atteggiamento; postura | stance; posture | Entiendo su postura. = Capisco la sua posizione.
+n | descuento | m | descuentos | sconto | discount | Un descuento del cinco por ciento. = Uno sconto del cinque per cento.
+n | pedido | m | pedidos | ordine (commerciale) | order | Un volumen mínimo de pedidos. = Un volume minimo di ordini.
+n | penalización | f | penalizaciones | penale, penalità | penalty | Una cláusula de penalización. = Una clausola penale.
+n | cláusula | f | cláusulas | clausola | clause | Hay que añadir una cláusula. = Bisogna aggiungere una clausola.
+n | borrador | m | borradores | bozza; cancellino | draft; eraser | Le paso el borrador. = Le passo la bozza.
+v | recapitular | | | ricapitolare | recap | Si le parece, recapitulo. = Se le va bene, ricapitolo.
+n | detenimiento | m | - | attenzione, cura (con detenimiento = a fondo) | care | Lo hemos estudiado con detenimiento. = L'abbiamo studiato a fondo.
+adj | elevado | | | elevato, alto | high | Un precio elevado. = Un prezzo alto.
+n | instalación | f | instalaciones | installazione; impianto | installation | La instalación está incluida. = L'installazione è inclusa.
+adj | similar | | | simile | similar | Condiciones similares. = Condizioni simili.
+n | condición | f | condiciones | condizione | condition | Las condiciones del contrato. = Le condizioni del contratto.
+n | duración | f | duraciones | durata | duration | La duración del contrato. = La durata del contratto.
+n | compromiso | m | compromisos | impegno; compromesso; situazione imbarazzante | commitment; compromise | Tres años es mucho compromiso. = Tre anni sono un grande impegno.
+v | garantizar | | | garantire | guarantee | Garantizamos la entrega. = Garantiamo la consegna.
+n | volumen | m | volúmenes | volume | volume | Un volumen mínimo. = Un volume minimo.
+n | entrega | f | entregas | consegna | delivery | El plazo de entrega. = Il termine di consegna.
+adv | lamentablemente | | | purtroppo | unfortunately | Lamentablemente, no es posible. = Purtroppo non è possibile.
+adv | desafortunadamente | | | sfortunatamente | unfortunately | Desafortunadamente, llegamos tarde. = Sfortunatamente siamo arrivati tardi.
+phr | por desgracia | | | purtroppo | unfortunately | Por desgracia, no hay entradas. = Purtroppo non ci sono biglietti.
+n | producción | f | producciones | produzione | production | La producción actual. = La produzione attuale.
+v | incluir | | | includere (incluyo) | include | Si incluyen la cláusula… = Se includete la clausola…
+adj | correcto | | | corretto | correct | Correcto. = Corretto.
+n | departamento | m | departamentos | reparto, ufficio; appartamento (America) | department; flat (Am.) | El departamento jurídico. = L'ufficio legale.
+adj | jurídico | | | giuridico, legale | legal | Asesoría jurídica. = Consulenza legale.
+n | placer | m | placeres | piacere | pleasure | Ha sido un placer. = È stato un piacere.
+n | cooperativa | f | cooperativas | cooperativa | cooperative | Una cooperativa vasca. = Una cooperativa basca.
+n | euskera | m | - | basco (lingua) | Basque | El euskera es cooficial. = Il basco è co-ufficiale.
+adj | vasco | | | basco | Basque | El País Vasco. = I Paesi Baschi.
+adj | rentable | | | redditizio, conveniente | profitable | No es rentable. = Non è redditizio.
+n | ayuda | f | ayudas | aiuto; sovvenzione | help; grant | Ayudas públicas. = Aiuti pubblici.
+v | renovar | | | rinnovare (renuevo) | renew | Tengo que renovar el pasaporte. = Devo rinnovare il passaporto.
+n | presencia | f | presencias | presenza | presence | Gracias por su presencia. = Grazie per la vostra presenza.
+
+## Media, cultura e conversazione colta
+n | periodista | mf | periodistas | giornalista | journalist | La periodista me hizo una entrevista. = La giornalista mi ha fatto un'intervista.
+v | parecerse | | | somigliarsi (parecerse a / en) | look alike | Te pareces a tu padre. = Somigli a tuo padre.
+phr | hasta cierto punto | | | fino a un certo punto | up to a point | Hasta cierto punto, sí. = Fino a un certo punto, sì.
+n | merienda | f | meriendas | merenda | afternoon snack | La merienda es a las seis. = La merenda è alle sei.
+adj | provocador | | | provocatorio | provocative | Una pregunta provocadora. = Una domanda provocatoria.
+v | desconcertar | | | sconcertare, disorientare (desconcierta) | disconcert | Su respuesta me desconcertó. = La sua risposta mi ha sconcertato.
+n | niebla | f | nieblas | nebbia | fog | La niebla de Milán. = La nebbia di Milano.
+v | charlar | | | chiacchierare | chat | Nos quedamos charlando. = Siamo rimasti a chiacchierare.
+v | morirse | | | morire; morirse de hambre / risa = morire di fame / dal ridere | die | Me muero de hambre. = Muoio di fame.
+v | convencer | | | convincere (convenzo) | convince | Me convenció el sol. = Mi ha convinto il sole.
+n | traducción | f | traducciones | traduzione | translation | No tiene traducción. = Non ha traduzione.
+n | talento | m | talentos | talento | talent | Tiene talento. = Ha talento.
+v | meditar | | | meditare | meditate | Medito todas las mañanas. = Medito tutte le mattine.
+v | madrugar | | | alzarsi presto | get up early | Mañana madrugo. = Domani mi alzo presto.
+v | dominar | | | padroneggiare; dominare | master | Domina tres idiomas. = Padroneggia tre lingue.
+adv | convenientemente | | | opportunamente, comodamente | conveniently | Muy convenientemente, no se acordaba. = Molto comodamente, non se ne ricordava.
+adj | honorario | | | onorario | honorary | Un socio honorario. = Un socio onorario.
+adj | provocado | | | provocato | caused | Un incendio provocado. = Un incendio doloso.
+n | ironía | f | ironías | ironia | irony | Lo dijo con ironía. = Lo disse con ironia.
+adj | irónico | | | ironico | ironic | Un comentario irónico. = Un commento ironico.
+n | doble sentido | m | dobles sentidos | doppio senso | double meaning | Una frase con doble sentido. = Una frase a doppio senso.
+n | juego de palabras | m | juegos de palabras | gioco di parole | pun | Un juego de palabras. = Un gioco di parole.
+
+## Messico e varietà americane
+n | chamba | f | chambas | lavoro (Messico, colloquiale) | job (Mex.) | Tengo mucha chamba. = Ho tanto lavoro.
+n | junta | f | juntas | riunione (Messico); giunta | meeting (Mex.); board | Tengo junta a las diez. = Ho riunione alle dieci.
+adj | padre | | | fantastico, bello (Messico, colloquiale) | cool (Mex.) | ¡Qué padre! = Che bello!
+phr | órale | | | d'accordo; dai!; wow! (Messico) | OK; come on (Mex.) | ¡Órale, vamos! = Dai, andiamo!
+adv | ahorita | | | adesso, tra poco (Messico: tempo elastico) | right now; in a bit | Ahorita voy. = Arrivo subito (forse).
+phr | mande | | | ¿mande? = come? scusi? (Messico, cortese) | pardon? (Mex.) | ¿Mande? No te oí. = Come? Non ti ho sentito.
+n | botana | f | botanas | stuzzichino (Messico) | snack (Mex.) | Cervezas y botanas. = Birre e stuzzichini.
+adj | codo | | | tirchio (Messico, colloquiale) | stingy (Mex.) | No seas codo. = Non essere tirchio.
+n | chilango | m f. chilanga | chilangos | abitante di Città del Messico | person from Mexico City | Soy chilango. = Sono di Città del Messico.
+n | onda | f | ondas | onda; ¿qué onda? = come va? (Messico) | wave; what's up (Mex.) | ¿Qué onda, güey? = Come va, amico?
+n | cantina | f | cantinas | bar tradizionale (Messico); mensa | bar (Mex.); canteen | Vamos a la cantina. = Andiamo al bar.
+n | albur | m | albures | gioco di parole a doppio senso (Messico) | double entendre (Mex.) | Le encantan los albures. = Adora i doppi sensi.
+adv | tantito | | | un pochino (Messico) | a little (Mex.) | Espérame tantito. = Aspettami un attimo.
+adj | pobrecito | | | poverino | poor thing | ¡Pobrecita! = Poverina!
+n | cafecito | m | cafecitos | caffettino | little coffee | ¿Un cafecito? = Un caffettino?
+v | manejar | | | guidare (America); gestire | drive (Am.); manage | Manejo todos los días. = Guido tutti i giorni.
+v | conducir | | | guidare (Spagna) (conduzco) | drive (Spain) | No sé conducir. = Non so guidare.
+v | agarrar | | | afferrare; prendere (America) | grab; take (Am.) | Agarra el camión. = Prendi l'autobus.
+n | carro | m | carros | macchina (Messico, Caraibi); carrello | car (Am.); cart | Tengo un carro rojo. = Ho una macchina rossa.
+n | auto | m | autos | automobile | car | Vamos en auto. = Andiamo in macchina.
+n | jugo | m | jugos | succo (America) | juice (Am.) | Un jugo de naranja. = Un succo d'arancia.
+n | papa | f | papas | patata (America, Canarie); el papa = il papa | potato (Am.) | Papas fritas. = Patatine fritte.
+n | lentes | m | - | occhiali (America) | glasses (Am.) | No encuentro mis lentes. = Non trovo i miei occhiali.
+n | anteojos | m | - | occhiali (America) | glasses (Am.) | Usa anteojos. = Porta gli occhiali.
+phr | dale | | | va bene, dai (Argentina) | OK (Arg.) | —¿Vamos? —Dale. = —Andiamo? —Dai.
+n | güey | mf | güeyes | amico, tipo (Messico, molto colloquiale) | dude (Mex.) | ¿Qué onda, güey? = Come va, amico?
+n | curro | m | curros | lavoro (Spagna, colloquiale) | job (Spain) | Voy al curro. = Vado al lavoro.
+adj | terco | | | testardo | stubborn | Es muy terco. = È molto testardo.
+adj | torpe | | | goffo, impacciato | clumsy | Soy muy torpe. = Sono molto goffo.
+n | ceceo | m | - | ceceo (pronunciare s come th) | ceceo | El ceceo es andaluz. = Il ceceo è andaluso.
+n | aspiración | f | aspiraciones | aspirazione | aspiration | La aspiración de la s. = L'aspirazione della s.
+n | variedad | f | variedades | varietà | variety | Las variedades del español. = Le varietà dello spagnolo.
+n | hispanohablante | mf | hispanohablantes | ispanofono | Spanish speaker | Millones de hispanohablantes. = Milioni di ispanofoni.
+
+## Espressioni idiomatiche
+phr | no tener pelos en la lengua | | | non avere peli sulla lingua | speak one's mind | No tiene pelos en la lengua. = Non ha peli sulla lingua.
+phr | ser un cero a la izquierda | | | non contare niente | be a nobody | En la empresa es un cero a la izquierda. = In azienda non conta niente.
+phr | tener mala leche | | | avere un caratteraccio (Spagna) | be bad-tempered | Tiene muy mala leche. = Ha un pessimo carattere.
+phr | ser un pez gordo | | | essere un pezzo grosso | be a big shot | Es un pez gordo de la banca. = È un pezzo grosso della finanza.
+phr | estar en las nubes | | | avere la testa tra le nuvole | daydream | Hoy estás en las nubes. = Oggi hai la testa tra le nuvole.
+phr | tomar el pelo | | | prendere in giro | pull someone's leg | Me estás tomando el pelo. = Mi stai prendendo in giro.
+phr | meter la pata | | | fare una gaffe | put one's foot in it | Metí la pata. = Ho fatto una gaffe.
+phr | costar un ojo de la cara | | | costare un occhio della testa | cost an arm and a leg | Cuesta un ojo de la cara. = Costa un occhio della testa.
+phr | estar hasta las narices | | | averne fin sopra i capelli | be fed up | Estoy hasta las narices. = Ne ho fin sopra i capelli.
+phr | ponerse las pilas | | | darsi una mossa | get one's act together | ¡Ponte las pilas! = Datti una mossa!
+phr | dar la lata | | | dare fastidio, rompere le scatole | pester | No me des la lata. = Non rompere.
+phr | no pegar ojo | | | non chiudere occhio | not sleep a wink | No pegué ojo. = Non ho chiuso occhio.
+phr | ser pan comido | | | essere una passeggiata | be a piece of cake | Es pan comido. = È una passeggiata.
+phr | llover a cántaros | | | piovere a catinelle | rain cats and dogs | Llueve a cántaros. = Piove a catinelle.
+phr | estar como una cabra | | | essere matto | be crazy | Está como una cabra. = È matto da legare.
+phr | irse por las ramas | | | divagare | beat about the bush | No te vayas por las ramas. = Non divagare.
+phr | hacer la vista gorda | | | chiudere un occhio | turn a blind eye | Hizo la vista gorda. = Ha chiuso un occhio.
+phr | más vale tarde que nunca | | | meglio tardi che mai | better late than never | Más vale tarde que nunca. = Meglio tardi che mai.
+phr | adonde fueres, haz lo que vieres | | | paese che vai, usanza che trovi | when in Rome | Adonde fueres, haz lo que vieres. = Paese che vai, usanza che trovi.
+phr | estar en el séptimo cielo | | | essere al settimo cielo | be in seventh heaven | Está en el séptimo cielo. = È al settimo cielo.
+n | pata | f | patas | zampa; gamba (di mobile) | paw; leg | La pata de la mesa. = La gamba del tavolo.
+n | pila | f | pilas | pila, batteria; mucchio | battery; pile | Se acabaron las pilas. = Sono finite le pile.
+n | lata | f | latas | lattina; seccatura | can; nuisance | Una lata de cerveza. = Una lattina di birra.
+n | cántaro | m | cántaros | brocca | pitcher | Un cántaro de agua. = Una brocca d'acqua.
+n | cabra | f | cabras | capra | goat | Una cabra en el monte. = Una capra in montagna.
+n | rama | f | ramas | ramo | branch | Una rama del árbol. = Un ramo dell'albero.
+n | narices | f | - | narici; naso (colloquiale) | nostrils | Hasta las narices. = Fin sopra i capelli.
+adj | gordo | | | grasso; grosso | fat; big | Un pez gordo. = Un pezzo grosso.
+
+## Verbi C1
+v | renunciar | | | rinunciare | give up | Renunció al puesto. = Ha rinunciato al posto.
+v | consistir | | | consistere (consistir en) | consist | ¿En qué consiste? = In che cosa consiste?
+v | depender | | | dipendere | depend | Depende de ti. = Dipende da te.
+v | fijarse | | | fare caso a, notare | notice | Fíjate en los detalles. = Fai caso ai dettagli.
+v | acordarse | | | ricordarsi (me acuerdo) | remember | ¿Te acuerdas de mí? = Ti ricordi di me?
+v | despedirse | | | salutarsi, congedarsi (me despido) | say goodbye | Me despedí de todos. = Ho salutato tutti.
+v | oler | | | odorare, profumare (huelo; oler a = sapere di) | smell | Huele a café. = Sa di caffè.
+v | soñar | | | sognare (sueño; soñar con) | dream | Sueño con ir a Japón. = Sogno di andare in Giappone.
+v | contar con | | | contare su | count on | Cuenta conmigo. = Conta su di me.
+v | callarse | | | stare zitto | be quiet | ¡Cállate! = Stai zitto!
+v | cuidar | | | curare, prendersi cura di | look after | Cuida a tu hermano. = Abbi cura di tuo fratello.
+v | estropearse | | | guastarsi, rompersi | break down | Se me estropeó el portátil. = Mi si è rotto il portatile.
+v | animar | | | incoraggiare; animare | encourage | Lo animé a seguir. = L'ho incoraggiato a continuare.
+v | suspenderse | | | essere sospeso, annullato | be called off | Se suspende el partido. = La partita è sospesa.
+n | detalle | m | detalles | dettaglio | detail | Fíjate en los detalles. = Fai caso ai dettagli.
+n | boda | f | bodas | matrimonio (cerimonia) | wedding | Iré a la boda. = Andrò al matrimonio.
+n | helado | m | helados | gelato | ice cream | Un helado de fresa. = Un gelato alla fragola.
+n | Japón | m | - | Giappone | Japan | Sueño con ir a Japón. = Sogno di andare in Giappone.
+adj | chileno | | | cileno | Chilean | Se casó con un chileno. = Ha sposato un cileno.
+n | tenis | m | - | tennis | tennis | Juego al tenis. = Gioco a tennis.
+n | cana | f | canas | capello bianco | grey hair | Tiene canas. = Ha i capelli bianchi.
+n | abogado | m f. abogada | abogados | avvocato | lawyer | Un abogado muy bueno. = Un avvocato molto bravo.
+n | portátil | m | portátiles | portatile (computer) | laptop | Se me rompió el portátil. = Mi si è rotto il portatile.
+phr | a la cara | | | in faccia | to one's face | Me lo dijo a la cara. = Me l'ha detto in faccia.
+n | sorpresa | f | sorpresas | sorpresa | surprise | Una fiesta sorpresa. = Una festa a sorpresa.
+adj | suficiente | | | sufficiente | enough | Es suficiente. = È sufficiente.
+adv | recién | | | appena (recién hecho = appena fatto) | just; newly | Pan recién hecho. = Pane appena sfornato.
+
+## Parole degli esempi C1
+adv | económicamente | | | economicamente | economically | Es económicamente inviable. = È economicamente insostenibile.
+adj | final | | | finale; al final = alla fine | final | Al final, todo salió bien. = Alla fine è andato tutto bene.
+n | beca | f | becas | borsa di studio | scholarship | Me han dado una beca. = Mi hanno dato una borsa di studio.
+v | saludar | | | salutare | greet | Le saluda atentamente… = La saluta cordialmente…
+n | asesoría | f | asesorías | consulenza; studio di consulenza | consultancy | Asesoría jurídica. = Consulenza legale.
+adj | cooficial | | | co-ufficiale | co-official | El euskera es lengua cooficial. = Il basco è lingua co-ufficiale.
+n | socio | m f. socia | socios | socio | partner; member | Un socio honorario. = Un socio onorario.
+n | incendio | m | incendios | incendio | fire | Un incendio en el monte. = Un incendio in montagna.
+n | comentario | m | comentarios | commento | comment | Un comentario irónico. = Un commento ironico.
+n | frase | f | frases | frase | sentence | Una frase con doble sentido. = Una frase a doppio senso.
+adj | frito | | | fritto | fried | Patatas fritas. = Patatine fritte.
+adj | andaluz | | | andaluso | Andalusian | El acento andaluz. = L'accento andaluso.
+n | banca | f | - | banca (settore bancario) | banking | Trabaja en la banca. = Lavora in banca (nel settore).
+v | meter | | | mettere, infilare | put in | Metí la pata. = Ho fatto una gaffe.
+v | pegar | | | incollare; picchiare; no pegar ojo = non chiudere occhio | stick; hit | No pegué ojo. = Non ho chiuso occhio.
+n | monte | m | montes | monte | mountain; hill | Una cabra en el monte. = Una capra in montagna.
+v | comprender | | | capire, comprendere | understand | Comprendo que estés enfadado. = Capisco che tu sia arrabbiato.
+phr | por si acaso | | | per sicurezza, nel caso | just in case | Llévate el paraguas por si acaso. = Portati l'ombrello per sicurezza.
+n | lección | f | lecciones | lezione | lesson | Se sabe la lección. = Sa la lezione.
+pron | demás | | | gli altri, il resto (los demás) | the others | Respeta a los demás. = Rispetta gli altri.
+v | embarcar | | | imbarcare, imbarcarsi | board | Para embarcar, el pasaporte. = Per imbarcarsi, il passaporto.
+n | contacto | m | contactos | contatto; ponerse en contacto = contattare | contact | Me pongo en contacto con usted. = La contatto.
+v | realizar | | | realizzare, svolgere | carry out | Realizar un proyecto. = Realizzare un progetto.
+adv | ni siquiera | | | neppure | not even | Ni siquiera me saludó. = Non mi ha neppure salutato.
+v | faltar | | | mancare | be missing | Falta pan. = Manca il pane.
+v | importar | | | importare | matter; import | Lo que importa es la salud. = Ciò che conta è la salute.
+konj | ni | | | né, neanche | nor; not even | No me dijo ni hola. = Non mi ha detto neanche ciao.
+v | organizar | | | organizzare | organise | Marta organizó la fiesta. = Marta ha organizzato la festa.
+n | Europa | f | - | Europa | Europe | Viajar por Europa. = Viaggiare per l'Europa.
+v | guiar | | | guidare, orientare (guío) | guide | Nos guió por la ciudad. = Ci ha guidato per la città.
+n | presentación | f | presentaciones | presentazione | presentation | La presentación se divide en tres partes. = La presentazione si divide in tre parti.
+v | dividir | | | dividere | divide | Dividimos la cuenta. = Dividiamo il conto.
+n | municipio | m | municipios | comune | municipality | Los municipios pequeños. = I comuni piccoli.
+v | durar | | | durare | last | La película dura dos horas. = Il film dura due ore.
+v | acompañar | | | accompagnare | accompany | Hoy nos acompaña un italiano. = Oggi è con noi un italiano.
+n | manera | f | maneras | modo, maniera | way | De esta manera. = In questo modo.
+n | mundo | m | mundos | mondo; todo el mundo = tutti | world | Todo el mundo lo sabe. = Lo sanno tutti.
+n | principio | m | principios | inizio; principio; al principio = all'inizio | beginning; principle | Al principio no entendía nada. = All'inizio non capivo niente.
+n | risa | f | risas | risata | laughter | Me muero de risa. = Muoio dal ridere.
+adj | fatal | | | malissimo, terribile; fatale | awful | Lo hice fatal. = L'ho fatto malissimo.
+pron | tanto | | | tanto (tantos, tantas) | so many | Tantas reuniones. = Tante riunioni.
+phr | ay | | | ahi!, oh! | oh!, ouch! | ¡Ay, qué daño! = Ahi, che male!
+adj | mexicano | | | messicano | Mexican | Habla como un mexicano. = Parla come un messicano.
+phr | ajá | | | già, sì certo (assenso, a volte ironico) | uh-huh | Ajá, claro. = Già, certo.
+n | acento | m | acentos | accento | accent | Tiene acento andaluz. = Ha l'accento andaluso.
+n | daño | m | daños | danno; male | damage; harm | ¡Qué daño! = Che male!
