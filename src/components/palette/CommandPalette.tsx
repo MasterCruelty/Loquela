@@ -4,7 +4,7 @@ import { BookText, Compass, Languages, MessagesSquare, Search } from "lucide-rea
 import { Dialog, DialogContent, DialogTitle } from "@/components/ui/dialog";
 import { useListboxNavigation } from "@/components/useListboxNavigation";
 import { navGroups } from "@/components/shell/NavList";
-import { LANGUAGES, packOf } from "@/languages/registry";
+import { fullName, LANGUAGES, packOf } from "@/languages/registry";
 import { useLang } from "@/languages/useLang";
 import type { LangCode, LanguagePack } from "@/languages/types";
 import { cn } from "@/lib/browser/className";
@@ -32,10 +32,10 @@ function navCommands(pack: LanguagePack): Command[] {
   const languages = LANGUAGES.filter((l) => l.code !== pack.code).map<Command>((l) => ({
     id: `lang:${l.code}`,
     kind: "nav",
-    label: `Studia ${l.name.toLowerCase()}`,
+    label: `Studia ${fullName(l).charAt(0).toLowerCase()}${fullName(l).slice(1)}`,
     hint: l.endonym,
     to: `/${l.code}/percorso`,
-    search: searchEntry(l.name, [l.endonym, "lingua"]),
+    search: searchEntry(fullName(l), [l.name, l.endonym, "lingua"]),
   }));
   return [...pages, ...languages];
 }

@@ -1,0 +1,419 @@
+# Börtar A1 — cimbro dei Sette Comuni.
+# Fonte delle voci e degli esempi: Bóartpuuch, dizionario online dell'Istituto di Cultura Cimbra di Roana
+# (L. Panieri), nella sua grafia normalizzata. Le frasi del dizionario vengono da parlanti e autori
+# dell'Altopiano (U. Martello Martalar, G. Vescovi, registrazioni «Tanti nastro» e altri).
+# Le frasi composte per il corso, o le forme dedotte, sono segnate «da verificare».
+# Restano senza segno solo gli adattamenti minimi: un nome proprio cambiato, una parte di frase.
+
+## Saluti e cortesia
+phr | guuten morgont | | | buongiorno | good morning | Guuten morgont, Anna! = Buongiorno, Anna!
+phr | guuten aabent | | | buonasera | good evening | Guuten aabent! = Buonasera!
+phr | guuta nacht | | | buonanotte | good night | Guuta nacht allen! = Buona notte a tutti!
+phr | bar séghansich | | | arrivederci (alla lettera: ci vediamo) | goodbye | Bar séghansich! = Arrivederci! || Den vraitige séghabarsich. = Ci vedremo venerdì.
+phr | haltabóol | | | addio | farewell | Haltabóol! = Addio!
+phr | lébet bóol | | | addio, statemi bene (a più persone) | farewell | Lébet bóol! = Addio!
+phr | vorbaisgòtt | | | grazie | thank you | Bar haban zo khödan vorbaisgòtt me dotóore. = Abbiamo da ringraziare il dottore.
+phr | bìlldo | | | per favore (alla lettera: vuoi?) | please | Prìngmar an glas milch, bìlldo? = Portami un bicchiere di latte, per favore!
+phr | izz gèrne | | | buon appetito (alla lettera: mangia volentieri) | enjoy your meal | Izz gèrne! = Buon appetito!
+phr | bia stéesto | | | come stai? | how are you? | Bia stéesto? = Come stai?
+phr | bia stéetar | | | come state?; come sta? (cortesia) | how are you? | Bia stéetar? = Come state? / Come sta?
+phr | bia hòozasto | | | come ti chiami? | what's your name? | Bia hòozasto? = Come ti chiami?
+phr | ich hòoze | | | mi chiamo | my name is | Ich hòoze Anton un du Hannes. = Io mi chiamo Anton e tu Hannes.
+phr | von bannont khìmmasto | | | da dove vieni? | where do you come from? | Von bannont khìmmasto? = Da dove vieni?
+phr | ich pìttach | | | vi prego, La prego | I beg you | Ich pìttach, lüsamart! = Vi prego, ascoltatemi!
+phr | tüut asò | | | basta così | that's enough | Tüut asò! = Basta così!
+x | ja | | | sì | yes | Ja, ja, gassìn! = Sì, sì, vattene!
+x | na | | | no | no | Na, met diar khìmmich nèt. = No, con te non vengo.
+x | nijet | | | no | no | Nijet, nochont. = No, non ancora.
+adv | bulle | bull | | sì, certo (rafforza una risposta; anche bull) | yes indeed | Ja, bull. = Sì, certo. || Morgen khìmmich nèt, übarmorgen bulle. = Domani non vengo, dopodomani sì.
+
+## Persone e famiglia
+n | mann | m dat. manne | manne | uomo; marito | man; husband | Dèar ist an schöondar mann. = Quello è un bell'uomo.
+n | baip | n dat. baibe | baibar | donna; moglie | woman; wife | 'Z main baip. = Mia moglie. || An guutz baip ist saldo dèstar in hause. = Una donna capace è sempre utile in casa.
+n | khint | n dat. khinne, khindarn | khindar | bambino; figlio | child | Bittan schöoz khint! = Che bel bambino! || De khindar spiilnt in garten. = I bambini giocano nel giardino.
+n | dierna | f | diarn | ragazza | girl | Daü ist an schöona dierna. = Quella è una bella ragazza.
+n | puube | m | puuben | ragazzo | boy | D'öarn süne saint guute puuben. = I vostri figli sono buoni ragazzi.
+n | püuble | n | - | bimbo, ragazzino | little boy | An püuble on an diernle. = Un bimbo e una bimba.
+n | diernle | n | diernlen | bimba, ragazzina | little girl | De drai diernlen. = Le tre ragazzine.
+n | vatar | m dat. vatarn | vétare | padre | father | Dar önjar vatar un d'önjar muutar. = Nostro padre e nostra madre.
+n | muutar | f dat. müutare | müutare | madre | mother | D'öar muutar. = Vostra madre. || Maina muutar! = Mamma mia!
+n | pruudar | m dat. prùdare | - | fratello | brother | An pruudar von daindarn ist siech. = Uno dei tuoi fratelli è malato.
+n | sbéstar | f dat. sbéstare | sbéstare | sorella | sister | De peede sbéstar. = Entrambe le sorelle.
+n | sun | m dat. sune | süne | figlio | son | Dar main sun. = Mio figlio.
+n | tochtar | f dat. töchtare | tochtar | figlia | daughter | D'öar tochtar ist an hüppescha dierna. = Vostra figlia è una ragazza per bene.
+n | nóno | m | - | nonno | grandfather | Nóno un nóna. = Nonno e nonna.
+n | nóna | f | - | nonna | grandmother | Nóno un nóna. = Nonno e nonna.
+n | barba | m | barben | zio | uncle | De barben saint sobìa vétare. = Gli zii sono come padri.
+n | àmada | f | - | zia | aunt | An àmada ist och an muutar. = Una zia è anche una madre.
+n | kséll | m | ksélle | amico | friend | An kséll von maindarn. = Un mio amico. || Aitel guute ksélle. = Tutti buoni amici.
+n | vraünt | m | vraünte | parente; amico | relative; friend | Alle d'ünjar vraünte. = Tutti i nostri parenti.
+n | faméja | f dat. faméjen | faméjen | famiglia | family | De dain faméja ist gròaz. = La tua famiglia è numerosa.
+n | laüte | pl laüten | - | gente, persone | people | De laüte von Sleege. = La gente di Asiago. || Bìttane schöone laüte! = Che belle persone!
+n | namo | m acc. namen | - | nome | name | Schraip in dain namen! = Scrivi il tuo nome!
+n | lirnar | m | - | insegnante, maestro | teacher | Dar lirnar un de lirnaren lirnent de khindar. = L'insegnante e la insegnante insegnano ai bambini.
+n | lirnaren | f | - | insegnante, maestra | teacher (f) | An tochtar von saindarn ist an lìrnaren. = Una sua figlia è insegnante.
+n | schuular | m | schuular | scolaro, alunno | pupil | Git in libarn me schuular! = Dai il libro allo scolaro!
+
+## Casa, paese e montagna
+n | haus | n dat. hause, dim. haüsle | haüsar | casa | house | 'Z önjar haus ist alt. = La nostra casa è vecchia.
+n | hòam | f dat. hòome | - | casa propria, focolare | home | Hòam, maina hòam! = Casa, casa mia!
+n | tüar | f dat. tüure | tüurdar | porta | door | De tüurdar steent bóol gaspèrret. = Le porte stanno bene chiuse.
+n | tisch | m dat. tische | - | tavola, tavolo | table | Légatach zo tische! = Mettetevi a tavola!
+n | pétte | n | - | letto | bed | Légdich inz pétte! = Mettiti a letto!
+n | vöar | n dat. vöore | - | fuoco | fire | Màchabar àn 'z vöar! = Accendiamo il fuoco!
+n | schuul | f dat. schuule | - | scuola | school | Innont odar auzont dar schuule? = Dentro o fuori dalla scuola?
+n | libar | m acc. libarn | - | libro | book | Git in libarn me schuular! = Dai il libro allo scolaro!
+n | puuch | n | püuchar | libro | book | 'Z puuch. = Il libro.
+n | bóart | n | börtar | parola | word | An bóart tüut. = Una parola è sufficiente.
+n | zunga | f dat. zungen | zungen | lingua | tongue; language | Bàndare prèchtan de zìmbrische zunga. = Noi parliamo la lingua cimbra.
+n | gaprècht | n | - | parlata, lingua | speech | 'Z zimbrische gaprècht. = La parlata cimbra.
+n | khércha | f dat. khérchen | khérchen | chiesa | church | De khércha ist hòach. = La chiesa è alta.
+n | misse | f | - | messa | Mass | Ich müzz geenan zo misse. = Devo andare a messa.
+n | tavèrna | f dat. tavèarn | tavèarn | osteria | tavern | In de main tavèrna. = Nella mia osteria.
+n | platzo | m acc. platzen | - | piazza | square | In platzen. = In piazza.
+n | lant | n | lèntar | paese | village; country | 'Z lant von Robaan. = Il paese di Roana.
+n | lèntle | n | lèntlen | paesello | little village | 'Z ünjar lèntle. = Il nostro paesello.
+n | bèkh | m dat. bége | bége | strada, via | road; way | Dar bèkh ist lankh. = La strada è lunga.
+n | garto | m acc. garten | - | giardino, orto | garden | De khindar spiilnt in garten. = I bambini giocano nel giardino.
+n | balt | m dat. balle | bèllar | bosco | wood | Kan balle. = Al bosco. || Dar balt rüstet de pèrge. = Il bosco veste i monti.
+n | pèrkh | m dat. pèrge | pèrge | monte | mountain | D'önjarn pèrge saint hòach. = I nostri monti sono alti.
+n | póom | m | póome | albero | tree | Au in de póome. = Sugli alberi.
+n | pluuma | f | pluumen | fiore | flower | An geela pluuma. = Un fiore giallo.
+n | snèa | m | - | neve | snow | Dar snèa khimmet abar. = Scende la neve.
+n | bint | m dat. binte | - | vento | wind | Dar bint plaaset. = Il vento soffia.
+n | règen | m dat. règane | - | pioggia | rain | Barm un régen. = Caldo e pioggia.
+n | sunna | f acc. sunnen | - | sole | sun | De sunna hat zorlöont in snèa. = Il sole ha disfatto la neve.
+n | maano | m acc. maan | - | luna | moon | Luukh, bittan baizar maano! = Guarda, che luna bianca!
+n | hümmel | m | - | cielo | sky; heaven | Dar hümmel ist plaabe. = Il cielo è azzurro.
+n | èrda | f dat. èrden | - | terra | earth | D'èrda ist pùmmalot. = La Terra è rotonda.
+n | bèlt | f dat. bèlte | - | mondo | world | De bèlt ist alt. = Il mondo è vecchio.
+
+## Mangiare e bere
+n | pròat | n | pröotar | pane | bread | Vüf pröotar. = Cinque pani.
+n | bazzar | n dat. bàzzare | - | acqua | water | 'Z bazzar me règane. = L'acqua piovana.
+n | bain | m | - | vino | wine | An glas bain. = Un bicchiere di vino.
+n | milch | f dat. milche | - | latte | milk | Dar kheese ist gamàcht mettar milche. = Il formaggio è fatto col latte.
+n | kheese | m | - | formaggio | cheese | Dar kheese khimmet von dar luppen. = Il formaggio viene dalla cagliata.
+n | smaltz | n | - | burro | butter | Mettar milche màchatzich smaltz un kheese. = Con il latte si fanno burro e formaggio.
+n | vlòasch | n | - | carne | meat | 'Z vlòasch tüut bóol. = La carne fa bene.
+n | òa | n | òjar | uovo | egg | Bìlldo an òa haüte odar an hénna morgen? = Vuoi un uovo oggi o una gallina domani?
+n | öpfel | m | öpfale | mela | apple | An süuzar öpfel. = Una mela dolce. || Vüuzan öpfale. = Quindici mele.
+n | pulta | f dat. pulten | - | polenta | polenta | De pulta ist gamàcht met sörchan meele. = La polenta è fatta con farina di granturco.
+n | saltz | n | - | sale | salt | 'Z saltz. = Il sale.
+n | kafè | m | - | caffè | coffee | Inn in kafè. = Dentro il caffè.
+n | biira | f | - | birra | beer | De biira in Bèlloschlant ist töar. = La birra in Italia è cara.
+n | glas | n dat. glase | glésar | bicchiere; vetro | glass | An glas milch. = Un bicchiere di latte.
+n | hungar | m dat. hùngare | - | fame | hunger | Ich han khòan hungar. = Non ho fame.
+
+## Animali
+n | hunt | m dat. hunte | hunte | cane | dog | Disar gròoze hunt. = Questo grande cane.
+n | khatza | f | khatzen | gatto, gatta | cat | De khatzen von haüte lazzent léban de maüse. = I gatti di oggi lasciano vivere i topi.
+n | khua | f | khüu | mucca | cow | Drai khüu. = Tre vacche.
+n | öoba | f | öoben | pecora | sheep | D'öoba git lémpar un bolla. = La pecora dà agnelli e lana.
+n | gòaz | f dat. gòoze, gòozen | gòoze | capra | goat | Metten gòozen. = Con le capre.
+n | ross | n dat. rosse | ross | cavallo | horse | An guutez ross. = Un buon cavallo.
+n | bolf | m dat. bolve | bölve | lupo | wolf | Bèar steet memme bolve, lirnet lüunan. = Chi sta col lupo impara a ululare.
+n | pèero | m acc. pèeren | - | orso | bear | An altar pèero. = Un vecchio orso.
+n | vógel | m | vógale | uccello | bird | De mèerosten vógale machent 'z nèst au in de póome. = La maggior parte degli uccelli fa il nido sugli alberi.
+n | vögalle | n | vögallen | uccellino | little bird | De vögallen singent. = Gli uccellini cantano.
+n | visch | m | vischar | pesce | fish | Zbeen vischar. = Due pesci.
+n | hénna | f | hénnen | gallina | hen | An hénna. = Una gallina.
+n | hano | m | han | gallo | cockerel | Dar hano khreent. = Il gallo canta.
+
+## Corpo e salute
+n | khopf | m | khöpfe | testa | head | Afan khopf. = Sulla testa.
+n | óoge | n | óogen | occhio | eye | Plaabe óogen. = Occhi azzurri.
+n | òar | n | òarn | orecchio | ear | D'òarn von éseln. = Le orecchie degli asini.
+n | hant | f | hénte | mano | hand | De dain hénte. = Le tue mani.
+n | hèrtze | n | - | cuore | heart | Se hat an gròozez hèrtze. = Ha un cuore grande.
+n | haar | n | - | capelli | hair | 'Z haar lankh. = I capelli lunghi.
+
+## Tempo e calendario
+n | takh | m dat. tage | tage | giorno | day | Alle de tage. = Tutti i giorni. || Naün tage. = Nove giorni.
+n | nacht | f | - | notte | night | Palle màchatzich nacht. = Tra poco si fa notte.
+n | aabont | m aabent | - | sera (anche aabent) | evening | Morgen 'z aabont. = Domani sera.
+n | morgont | m | - | mattina | morning | Guuten morgont! = Buongiorno!
+n | mittartakh | m | - | mezzogiorno; pomeriggio | midday; afternoon | Ìzzatzich umme mittartakh. = Si mangia a mezzogiorno.
+n | óar | f | óarn | ora (alla lettera: orologio) | hour; o'clock | An zbòa óarn. = Alle due. || Acht óarn. = Le otto.
+n | bocha | f dat. bochen | bochen | settimana | week | An bocha hat siban tage. = Una settimana ha sette giorni.
+n | maanont | m maanot | mànade | mese (anche maanot) | month | 'Z jaar duraart zbölf mànade. = L'anno dura dodici mesi.
+n | jaar | n dat. jaare | jaar | anno | year | Ich han draizkh jaar. = Ho trent'anni.
+n | zait | f | - | tempo; epoca | time | 'Z ist zait zo steenan au. = È tempo di alzarsi.
+n | meentakh | m dat. meentige | - | lunedì | Monday | Den meentige. = Lunedì (quando?).
+n | èrtakh | m | - | martedì | Tuesday | Dar èrtakh ist schüschen me méentige un me mìttighe. = Il martedì è tra il lunedì e il mercoledì.
+n | mittoch | m dat. mìttighe | - | mercoledì | Wednesday | Den mìttighe khìmmadich zo vènnan. = Mercoledì verrò a trovarti.
+n | fiistakh | m | - | giovedì | Thursday | Dar fiistakh khimmet vóar me vraitige. = Il giovedì viene prima del venerdì.
+n | vraitakh | m dat. vraitige | - | venerdì | Friday | Den vraitige séghabarsich. = Ci vedremo venerdì.
+n | saaztakh | m dat. saaztige | - | sabato | Saturday | Den saaztige géech inn ka Sleege. = Sabato vado ad Asiago.
+n | suntakh | m dat. sùntige | - | domenica | Sunday | Den sùntige géebar zo misse. = Domenica andremo a messa.
+n | langez | m dat. làngaze | - | primavera | spring | Amme làngaze de vögallen machent 'z nèst. = In primavera gli uccellini fanno il nido.
+n | sumar | m dat. sùmare | - | estate | summer | Amme sùmare mögabar slaafan auzont och. = D'estate possiamo dormire anche all'aperto.
+n | hèrbest | m dat. hèrbaste | - | autunno | autumn | Amme hèrbaste vallent de löopar. = D'autunno cadono le foglie.
+n | bintar | m dat. bìntare | - | inverno | winter | Amme bìntare màchetz khalt. = D'inverno fa freddo.
+n | djenaaro | m genaar | - | gennaio (anche genaar, génnar) | January | Dar djenaaro. = Gennaio.
+n | hornikh | m febraaro | - | febbraio (anche febraaro) | February | In hornikh geent de khatzen zornikh. = In febbraio i gatti si azzuffano.
+n | mèrtzo | m | - | marzo | March | Dar mèrtzo. = Marzo.
+n | abréllo | m avréll, abréllen | - | aprile (anche avréll) | April | Avréll ist dar viarte maanont vomme jaare. = Aprile è il quarto mese dell'anno.
+n | maajo | m acc. maajen | - | maggio | May | Dar maajo ist dar maanot von pluumen. = Maggio è il mese dei fiori.
+n | praachot | m junjo | - | giugno (anche junjo) | June | Dar praachot. = Giugno.
+n | höobiot | m lujo | - | luglio (alla lettera: mese del fieno; anche lujo) | July | In vüuzan un sèchzan von höobiot. = Il quindici e il sedici di luglio.
+n | agòsto | m august | - | agosto (anche august) | August | Dar agòsto. = Agosto.
+phr | sìbante maanot | | | settembre (alla lettera: settimo mese, contando da marzo) | September | Dar sìbante maanot. = Settembre.
+n | otóbre | m | - | ottobre (anche achte maanot, «ottavo mese») | October | Dar otóbre. = Ottobre.
+n | bintarmaanot | m novèmbar | - | novembre (alla lettera: mese dell'inverno; anche novèmbar) | November | Dar bintarmaanot. = Novembre.
+n | bainachtmaanot | m dezèmbar | - | dicembre (alla lettera: mese di Natale; anche dezèmbar) | December | Dar bainachtmaanot. = Dicembre.
+
+## Cose e lavoro
+n | arbot | f èrbot | arbot | lavoro (anche èrbot) | work | Baz ist de dain èrbot? = Qual è il tuo mestiere?
+n | bètze | pl | - | soldi | money | Ambrùmme pìnnich saldo ane bètze? = Perché sono sempre senza soldi?
+n | dinkh | n | dinkh | cosa | thing | Ich bòaz nicht von allen disen dinkh. = Non so niente di tutte queste cose.
+n | dotóore | m | - | dottore | doctor | Me dotóore. = Al dottore.
+n | nèst | n | - | nido | nest | De vógale machent 'z nèst. = Gli uccelli fanno il nido.
+n | gott | m | - | dio | god | Maindar Gott! = Mio Dio!
+
+## Verbi
+v | sainan | pres. pin, pist, ist, sainan, sait, saint; pp. gabeest, gabést; interr. pìsto; imp. sai, sait; con pronome pìnnich, pìnich, ìsar, ìsse, ìsmar, sàibar, sàinta, sàintza, sàitar, ìsta, ìsz | | essere | be | Bèar pìsto? = Chi sei? || Ba pìsto gabeest? = Dove sei stato? || Ich bill az ar sait guut. = Voglio che siate buoni.
+v | haban | pres. han, hast, hat, haban, habet, habent; pp. gahàt; interr. hàsto; con pronome hànich, hàttar, hàtze, hàbar, hàbatar, hàbantza, hàbantzich, hàntar | | avere | have | Se habent gahàt drai khüu. = Avevano tre vacche. || Hàsto khöt nia? = Hai detto mai?
+v | machan | pres. machet, machent; pp. gamàcht, gamàchet; imp. mach; con pronome màchetz, màchabar, màchatzich | | fare, costruire | make; do | Haüte màchetz barm. = Oggi fa caldo. || Machan au an haus. = Costruire una casa.
+v | tüunan | pres. tüa, tüust, tüut, tüunan, tüut, tüunt; pp. gatànt; interr. tüusto; imp. tüa; con pronome tüutar, tüudar | | fare; bastare | do; be enough | Baz tüusto? = Che cosa fai? || Ar hat gatànt bóol. = Ha fatto bene.
+v | geenan | pres. gèa, geest, geet, geenan, geet, geent; pp. gant, ganget; imp. gèa, gassìn; con pronome géech, géebar, gìmmarz | | andare | go | Ich man nèt geenan. = Non posso andare. || De manne saint ganget. = Gli uomini sono partiti.
+v | khèmman | pres. khimme, khimmest, khimmet, khèmman, khèmmet; pp. khènt, khèmmet; interr. khìmmasto; imp. ail; con pronome khìmmich, khìmmadich, khèmmatar | | venire, arrivare; diventare | come; become | Ich khimme morgen. = Verrò domani. || Khìmmasto ka Sleege? = Vieni ad Asiago? || Ail hia! = Vieni qui!
+v | steenan | pres. stèa, steest, steet, steenan, steet, steent; pp. gastànt; interr. stéesto; imp. stèa; con pronome stéetar, stéebar | | stare; rimanere; abitare | stand; stay | Du steest, ich gèa. = Tu rimani, io vado. || Stèa stille! = Stai fermo!
+v | gèban | pres. gibe, gist, git, gèban, gèbet, gèbent; pp. gèt; imp. git; con pronome gìbez, gìsmar, gìbadar, gìttar | | dare | give | Ich gìbez diar. = Lo do a te. || Git in libarn me schuular! = Dai il libro allo scolaro!
+v | khödan | pres. khöde, khüst, khüt, khödan, khödet, khödent; pp. khöt; interr. khösto; imp. khöt | | dire | say | Ich han khöt. = Ho detto. || Baz khösto? = Che cosa ne dici?
+v | prèchtan | pres. prèchte, prèchtest, prèchtet, prèchtan, prèchtet, prèchtent; pp. gaprèchtet; con pronome prèchtabar, prèchtich, prèchtatze | | parlare | speak | Ich och prèchte zimbrisch. = Anch'io parlo cimbro. || De zìmbrischen laüte prèchtent zimbro. = I cimbri parlano il cimbro.
+v | hòozan | pres. hòoze, hòozet; pp. gahòazt; interr. hòozasto; con pronome hòozantza | | chiamarsi | be called | Bia hòozantza d'öarn khindar? = Come si chiamano i vostri bambini?
+v | léban | pres. lébe, lébet, lébent; pp. galébet | | vivere; abitare | live | Ich lébe mettar main faméjen. = Vivo con la mia famiglia.
+v | hèrbigan | pres. hèrbige; imp. hèrbige | | abitare | live, dwell | Bar hèrbigan in an altz haus. = Abitiamo in una casa vecchia. || Ich hèrbige ka Sleege. = Abito ad Asiago.
+v | èzzan | pres. izze, izzest, izzet, èzzan, èzzet, èzzent; pp. gèzzt, gèzzet; imp. izz; con pronome èzzabar, ìzzatzich | | mangiare | eat | Alle èzzabar gasòtzet zo tische. = Tutti mangiamo seduti a tavola.
+v | trinkhan | pres. trinkhet; pp. gatrùnkhet; imp. trinkh | | bere | drink | Hàttar gatrùnkhet èar och. = Bevve anche lui.
+v | slaafan | pres. slaafent; pp. gaslaafet | | dormire | sleep | Disar mann hat gèzzt un gaslaafet da. = Quest'uomo ha mangiato e dormito là.
+v | séghan | pres. séghe, séghest, séghet; pp. gasècht; con pronome séghabarsich, séghansich | | vedere | see | Du hast gasècht disen un dén. = Hai visto questo e quello.
+v | luugan | pres. luuget; pp. galuuget; imp. luukh | | guardare | look | Luukh! = Guarda!
+v | lüsanan | imp. lüsen; con pronome lüsamart | | ascoltare | listen | Lüsen vóar prèchtan! = Ascolta prima di parlare!
+v | khóofan | pres. khóofet; pp. gakhóofet | | comprare | buy | Haüte pa tage, bar khóofan allez. = Oggigiorno si compra ogni cosa.
+v | spiilan | pres. spiilnt; pp. gaspiilt | | giocare | play | Bar haban gaspiilt. = Abbiamo giocato.
+v | singan | pres. singet, singent | | cantare | sing | De vögallen singent. = Gli uccellini cantano.
+v | lèsan | pres. lèset; pp. galòset; imp. lis | | leggere | read | Liarn in khindarn zo lèsan un schraiban! = Insegna ai bambini a leggere e scrivere!
+v | schraiban | pp. geschraibet, gaschraibet; imp. schraip | | scrivere | write | Höar bìllich schraiban éppazen. = Quest'anno scriverò qualcosa.
+v | lirnan | pres. lirnet, lirnent; pp. galìrnet, galìarnt; imp. liarn; con pronome lìrnabar | | imparare; insegnare | learn; teach | In anara bochen hàbar galìrnet. = In una settimana abbiamo imparato.
+v | vorsteenan | pres. vorstèa, vorsteet; pp. vorstànt | | capire | understand | Hàbatar vorstànt? = Avete capito?
+v | khénnan | pres. khénne; pp. gakhànt; interr. khénnasto; con pronome khénnatzich | | conoscere | know (someone) | Ich khénne khòome. = Non conosco nessuno.
+v | bizzan | pres. bòaz, bòast, bòaz, bizzan, bizzent; pp. gabìzzt; interr. bòosto | | sapere | know | Ich bòaz mintzikh prèchtan. = So parlare poco.
+v | khunnan | pres. khann, khann, khann; interr. khànndo; plurale khönnent | | sapere, saper fare | know how to, can | Khànndo prèchtan bèllosch? = Sai parlare l'italiano?
+v | mögan | pres. man (o makh), man, man, mögan, möget, mögent; con pronome mànnich, mögabar; pp. gamöcht | | potere | can; be able | Du man khèmman. = Puoi venire.
+v | béllan | pres. bill, bill, bill, béllan, béllt, béllnt; interr. bìlldo; con pronome bìllich, béllar; pp. gabéllt | | volere (con l'infinito: anche futuro) | want; will | Baz bìlldo? = Che cosa vuoi? (da verificare) || 'Z bill règanan. = Pioverà.
+v | müzzan | pres. müzz, müst, müzz, müzzan, müzzent; con pronome müzzabar, müzzich, müsto; pp. gamüzzt | | dovere | must | Ich müzz geenan zo misse. = Devo andare a messa.
+v | paitan | pres. paitet; pp. gapaitet; imp. pait; con pronome pàitmar | | aspettare | wait | Haint khìmmich, pàitmar! = Stasera vengo, aspettami!
+v | rüufan | interr. rüufasto; imp. rüuf; con pronome rüufmar | | chiamare | call | Umme vüf óarn rüufmar! = Alle cinque chiamami!
+v | grüuzan | pp. gagrüuzt; con pronome grüuzach, grüuzmar | | salutare | greet | Grüuzmar de dain! = Salutami i tuoi!
+v | prèngan | imp. pringh; pp. gapràcht; con pronome prìngmar | | portare | bring | Prìngmar an glas milch, bìlldo? = Portami un bicchiere di latte, per favore!
+v | gavàllan | pres. gavàllet, gavàllent; con pronome gavàllamar, gavàllame | | piacere (infinito da verificare) | please; like | Disa gavàllamar, disar nèt. = Questa mi piace, questo no.
+v | vallan | pres. vallent | | cadere (infinito da verificare) | fall | Amme hèrbaste vallent de löopar. = D'autunno cadono le foglie.
+v | règanan | pp. garègent; con pronome règentz | | piovere | rain | Da règentz. = Là piove.
+v | snaiban | pres. snaibet | | nevicare (infinito da verificare) | snow | Bénne 'z snaibet steet innont. = Quando nevica state dentro.
+v | lachan | pres. lachet; pp. galàchet | | ridere | laugh | Òondar ba de lachet. = Uno che ride.
+v | bòonan | pres. bòone, bòant; pp. gabòont | | piangere (participio da verificare) | cry | De armen khindar bòant. = I poveri bambini piangono.
+v | arbatan | èrbatan; pp. gèrbatet | | lavorare (anche èrbatan) | work | Alle lazzent da èrbatan. = Tutti smettono di lavorare.
+v | légan | con pronome légatach, légdich; pp. galéget | | mettere | put | Légatach zo tische! = Mettetevi a tavola!
+v | vènnan | pres. vinnet; con pronome vènnamich | | trovare; andare a trovare | find; visit | Bénne khìmmasto zo vènnamich? = Quando vieni a trovarmi?
+v | süuchan | pres. süuchet | | cercare | look for | Bèar süuchet, vinnet. = Chi cerca, trova.
+
+## Aggettivi e colori
+adj | gròaz | gròoz | | grande | big | An gròozez hèrtze. = Un cuore grande.
+adj | khlòan | khlòon, khlòondar, khlòaz | | piccolo | small | De khlòone dierna ist éltor odar de gròoze. = La ragazza piccola è più anziana della grande.
+adj | schöon | schöondar, schöoz | | bello | beautiful | An schöona dierna. = Una bella ragazza.
+adj | guut | guutz | | buono | good | An guutar mann. = Un buon uomo.
+adj | naüje | naüj | | nuovo | new | An naüjez haus. = Una casa nuova.
+adj | alt | altz, éltor | | vecchio | old | An altar mann. = Un uomo vecchio.
+adj | junkh | jung | | giovane | young | Si ist junkh. = Lei è giovane.
+adj | hòach | hòogh | | alto | high; tall | De khércha ist hòach. = La chiesa è alta.
+adj | lankh | lang | | lungo | long | An langar bèkh. = Una strada lunga.
+adj | khalt | | | freddo | cold | Ba khalt! = Che freddo!
+adj | barm | bèrm | | caldo | warm | Ba barm! = Che caldo!
+adj | khuul | | | fresco | cool | Haint ist khuul. = Stasera l'aria è fresca.
+adj | müude | | | stanco | tired | Bèar ist müude dorslaafet. = Chi è stanco si addormenta.
+adj | siech | | | malato | ill | An siecha dierna. = Una ragazza malata.
+adj | arm | èrm | | povero | poor | De armen khindar. = I poveri bambini.
+adj | süuz | | | dolce | sweet | An süuzar öpfel. = Una mela dolce.
+adj | töar | töor | | caro | dear; expensive | Maina töora! = Mia cara!
+adj | hüppesch | | | carino, per bene | pretty; decent | An hüppescha dierna. = Una ragazza per bene.
+adj | órran | órnar, órna, órrane | | brutto, cattivo | ugly; bad | De zait luuget órran. = Il tempo pare cattivo.
+adj | pézzor | | | migliore, meglio | better | Diz ist pézzor odar déz. = Questo è meglio di quello.
+adj | dèstar | | | utile | useful | Prèchtan mèeront zungen ist dèstar. = Parlare più lingue fa comodo.
+adj | baiz | | | bianco | white | Bittan baizar maano! = Che luna bianca!
+adj | sbartz | | | nero | black | Sbartzar bain. = Vino nero (rosso).
+adj | ròat | ròot | | rosso | red | Ròat bia vöar. = Rosso come il fuoco.
+adj | plaabe | | | blu, azzurro | blue | Dar hümmel ist plaabe. = Il cielo è azzurro.
+adj | grüun | | | verde | green | De sain óogen saint grüun. = I suoi occhi sono verdi.
+adj | geel | | | giallo | yellow | Geel sobìa 'z smaltz. = Giallo come il burro.
+adj | graabe | | | grigio | grey | Graabe 'z haar. = I capelli grigi.
+adj | praun | | | marrone | brown | Praun. = Marrone.
+adj | zimbrisch | zìmbrischar, zìmbrischez, zìmbrische, zìmbrischen, zimbar, zimbro | | cimbro (la lingua: anche zimbar, zimbro) | Cimbrian | An zìmbrischar mann. = Un uomo cimbro. || Prèchtan zimbar. = Parlare cimbro.
+adj | bèllosch | bèllasch, bèllasche, bèllascha | | italiano | Italian | Bar sainan bèllasche. = Siamo italiani.
+adj | taütsch | taütz | | tedesco | German | De taütsche zunga. = La lingua tedesca.
+
+## Pronomi e possessivi
+pron | ich | ch | | io | I | Du un ich. = Tu ed io.
+pron | du | | | tu | you | Bia du. = Come te.
+pron | èar | | | lui, egli (forma piena) | he | Èar man steenan. = Lui può rimanere.
+pron | ar | | | lui (forma breve); voi (forma breve) | he; you (pl.) | Ar hat gatànt bóol. = Ha fatto bene.
+pron | si | sie | | lei, ella (forma piena) | she | Si bill bóol allen. = Lei vuole bene a tutti.
+pron | se | | | lei (forma breve); loro | she; they | Se hat gahàt zbeenondraizkh jaar. = Aveva trentadue anni. || Se saint da. = Sono lì.
+pron | bar | biar | | noi (forma piena biar) | we | Bar sainan von hia. = Siamo di qui.
+pron | bàndare | | | noi, noialtri | we (emphatic) | Bàndare prèchtan de zìmbrische zunga. = Noi parliamo la lingua cimbra.
+pron | iart | | | voi; Lei (cortesia) | you | Stéetar Iart bóol? = Sta bene Lei?
+pron | mich | | | me, mi | me | Vor mich. = Per me.
+pron | miar | mar | | a me; me (dopo met, kan) | (to) me | Met miar. = Con me. || Ail kan miar! = Vieni da me!
+pron | dich | | | te, ti | you | Vor dich. = Per te.
+pron | diar | dar | | a te; te (dopo met) | (to) you | Ich gìbez diar. = Lo do a te.
+pron | ime | | | a lui; lui (dopo met) | (to) him | Met ime. = Con lui.
+pron | aüch | | | voi (oggetto) | you (pl.) | Morgen khìmmich naach aüch. = Domani vengo con voi.
+pron | main | maindar, maina, mainez, maine, maindarn | | mio | my | 'Z main haus. = La mia casa. || Maine khindar! = Bambini miei!
+pron | dain | daindarn | | tuo | your | 'Z dain haus. = La tua casa.
+pron | sain | saindarn | | suo; loro | his; her; their | De sain khindar geent parboz. = I loro bambini vanno scalzi.
+pron | önjar | ünjar, önjarn, ünjarn | | nostro (anche ünjar) | our | 'Z önjar haus ist alt. = La nostra casa è vecchia.
+pron | öar | öarn, öordarn | | vostro; Suo (cortesia) | your (pl.) | Béeldar ist dar öar namo? = Qual è il vostro nome?
+pron | disar | disa, dise, disen, diz, ditzan, dìsame, dìsara | | questo (m); disa (f), diz o ditzan (n), dise (plurale) | this | Ditzan haus ist main. = Questa casa è mia.
+pron | dèar | daü, déz, dén, dèmme, die | | quello (m); daü (f), déz (n), die (plurale) | that | Déz ist an guutz baip. = Quella è una buona donna.
+pron | bèar | béme | | chi (a chi, di chi, chi oggetto: béme) | who | Bèar pìsto? = Chi sei? || Béme ist ditzan haus? = Di chi è questa casa?
+pron | baz | | | che cosa; ciò che | what | Baz tüusto? = Che cosa fai?
+pron | béeldar | béela, béelz, béele, béeln | | quale | which | Béela dierna mèghelt haüte? = Quale ragazza si sposa oggi?
+pron | bievel | | | quanto, quanti | how much; how many | Bievel khindar sàinta? = Quanti bambini ci sono?
+pron | bittan | bìttane | | che…! (esclamazione) | what a…! | Bittan schöoz khint! = Che bel bambino!
+pron | khòan | khòondar, khòona, khòome | | nessuno (davanti a un nome) | no, not any | Khòondar bint. = Niente vento.
+pron | khòaz | | | nessuno (da solo) | nobody | Bénne ìsta khòaz in hause. = Quando nessuno è in casa.
+pron | nicht | | | niente | nothing | Khöt nicht khòome! = Non dire niente a nessuno!
+pron | éppazen | éppaz | | qualcosa | something | Tüunan éppazen. = Fare qualcosa.
+pron | allez | alle, allen, àllame | | tutto; alle tutti | all, everything | Allez ist stille. = Tutto è quieto.
+pron | peede | | | entrambi, tutti e due | both | De peede sbéstar. = Entrambe le sorelle.
+
+## Articoli e preposizioni
+art | dar | | | il (maschile); alla, della (dativo femminile) | the | Dar hunt. = Il cane.
+art | de | d' | | la (femminile); i, le (plurale); d' davanti a vocale | the | De dierna. = La ragazza. || D'öoba. = La pecora.
+art | 'z | | | il, lo (neutro); esso | the; it | 'Z khint. = Il bambino. || 'Z ist zait. = È tempo.
+art | an | anara, aname, òana | | un, uno, una | a | An mann, an baip. = Un uomo, una donna.
+art | in | | | il (maschile, oggetto); ai, agli (dativo plurale) | the | Khénnasto in bèkh? = Conosci la strada?
+art | me | | | al, del (maschile e neutro, dativo) | to the; of the | Git in habarn me rosse! = Dai l'avena al cavallo!
+art | den | | | il (nelle date: den vraitige) | on (day) | Den sùntige. = Domenica.
+prep | in | inz | | in, nel (inz = nel, neutro) | in | In hause. = In casa. || Inz pétte. = A letto.
+prep | met | memme, mettar, metten | | con (memme col, mettar con la, metten con i) | with | Metten khindarn. = Coi bambini. || Memme hunte. = Col cane.
+prep | von | vomme, vo | | di; da (vomme = del, dal) | of; from | Von hia. = Di qui. || Vomme jaare. = Dell'anno.
+prep | ka | kan | | a, da (verso un luogo o una persona; kan davanti a vocale e a certi nomi) | to | Ka Sleege. = Ad Asiago. || Kan miar. = Da me.
+prep | zo | zòa, zua | | a (casa, tavola, messa); a, di, per (davanti all'infinito) | to | Zo hause. = Verso casa. || Zo lèsan. = A leggere.
+prep | vor | | | per | for | Vor dich. = Per te.
+prep | vóar | | | prima di | before | Vóar mittartakh. = Prima di mezzogiorno.
+prep | darnaach | | | dopo | after | Darnaach mittartakh. = Nel pomeriggio.
+prep | naach | na' | | con, dietro a; dopo | after; with | Morgen khìmmich naach aüch. = Domani vengo con voi.
+prep | umme | | | a (con le ore) | at | Umme vüf óarn. = Alle cinque.
+prep | amme | | | nel (con le stagioni) | in the | Amme sùmare. = D'estate.
+prep | af | afan, atte | | su (afan sul, atte sulla) | on | Afan bèkh. = Sulla strada.
+prep | ane | | | senza | without | Ane bètze. = Senza soldi.
+prep | pa | | | per, durante | by; during | Pa tage. = Di giorno.
+prep | fintz | | | fino a | until | Fintz mittartakh. = Fino a mezzogiorno.
+prep | schüschen | | | tra, in mezzo a | between | Schüschen me méentige un me mìttighe. = Tra il lunedì e il mercoledì.
+
+## Avverbi e congiunzioni
+adv | nèt | | | non | not | Ich man nèt geenan. = Non posso andare.
+adv | nia | | | mai | never | Hèmmest odar nia. = Adesso o mai.
+adv | saldo | | | sempre | always | Ambrùmme pìnnich saldo ane bètze? = Perché sono sempre senza soldi?
+adv | hörtan | | | sempre | always | Bèar prèchtet hörtan, prèchtet übel. = Chi sempre parla, parla male.
+adv | haüte | | | oggi | today | Bèar ist khèmmet haüte? = Chi è venuto oggi?
+adv | morgen | | | domani | tomorrow | Ich khimme morgen. = Verrò domani.
+adv | übarmorgen | | | dopodomani | the day after tomorrow | Übarmorgen bulle. = Dopodomani sì.
+adv | géstarn | | | ieri | yesterday | Géstarn. = Ieri.
+adv | haint | | | stasera | tonight | Haint khìmmich. = Stasera vengo.
+adv | hèmmest | | | adesso | now | Hèmmest géebar hòam. = Ora andiamo a casa.
+adv | palle | | | presto, tra poco | soon | Palle màchatzich nacht. = Tra poco si fa notte.
+adv | höar | | | quest'anno | this year | Höar bìllich schraiban éppazen. = Quest'anno scriverò qualcosa.
+adv | hòam | | | a casa (moto) | home(wards) | Hèmmest géebar hòam. = Ora andiamo a casa.
+adv | hia | | | qui | here | Baz gaschéghet hia? = Che succede qui?
+adv | da | ta | | là, lì; ci (ìsta c'è, sàinta ci sono) | there | Se saint da. = Sono lì.
+adv | inn | innont | | dentro (innont = all'interno) | inside | Géebar inn! = Entriamo!
+adv | auz | auzont | | fuori (auzont = all'aperto) | out | Géebar auz! = Usciamo!
+adv | au | | | su | up | Stèa au! = Alzati!
+adv | àn | | | (con i verbi) acceso, addosso | on | Mach àn 'z vöar! = Accendi il fuoco!
+adv | abar | abe | | giù | down | Ail abar! = Vieni giù!
+adv | bóol | | | bene | well | Ar hat gatànt bóol. = Ha fatto bene.
+adv | übel | | | male | badly | Bèar prèchtet hörtan, prèchtet übel. = Chi sempre parla, parla male.
+adv | gèrne | | | volentieri | gladly | Izz gèrne! = Buon appetito!
+adv | garècht | | | per bene, a dovere | properly | Garècht. = Per bene.
+adv | vil | | | molto | much; very | Vil laüte. = Molta gente.
+adv | mintzikh | minsche | | poco | little | Aitel bóart un mintzikh èrbot. = Tante parole e poco lavoro.
+adv | aitel | | | tutto, nient'altro che | all, nothing but | Aitel guute ksélle. = Tutti buoni amici.
+adv | mèeront | | | di più, più | more | Mèeront zungen. = Più lingue.
+adv | zovìl | | | troppo | too much | Hia ìsz zovìl barm! = Qui è troppo caldo!
+adv | asò | | | così | so | Ambrùmme tüusto asò? = Perché fai così?
+adv | och | | | anche | also | Ich och. = Anch'io.
+adv | nochont | noch, nóont | | ancora, non ancora | still; yet | Nijet, nochont. = No, non ancora.
+adv | dénne | | | poi | then | Dénne prèchtich ich och. = Poi parlerò anch'io.
+adv | anlòan | | | da solo; soltanto | alone; only | Du anlòan. = Tu solo.
+adv | stille | | | fermo, quieto | still; quiet | Stèa stille! = Stai fermo!
+adv | bia | | | come | how | Bia stéesto? = Come stai?
+adv | ba | | | dove; che (relativo) | where; that | Ba géebar haint? = Dove andiamo stasera?
+adv | bannont | | | (von bannont) da dove | from where | Von bannont khìmmasto? = Da dove vieni?
+adv | bénne | | | quando | when | Bénne khìmmasto? = Quando vieni?
+adv | ambrùmme | | | perché (domanda e risposta) | why; because | Ambrùmme 'z gavàllamar. = Perché mi piace.
+konj | un | on | | e (anche on) | and | Du un ich. = Tu ed io.
+konj | odar | | | o; (nei confronti) di, che | or; than | Hèmmest odar nia. = Adesso o mai.
+konj | bédar | | | ma; (nei confronti) che | but; than | Ar vorsteet de taütsche zunga, bédar ar prèchtatze nèt. = Capisce la lingua tedesca, ma non la parla.
+konj | az | | | che; se | that; if | Ich bill az ar sait guut. = Voglio che siate buoni.
+konj | sobìa | | | come | like | De barben saint sobìa vétare. = Gli zii sono come padri.
+
+## Numeri
+num | òan | òona, òaz, òondar | | uno | one | Òan, zbeen, drai. = Uno, due, tre.
+num | zbeen | zbòa | | due (maschile); zbòa femminile e neutro | two | Zbeen vischar. = Due pesci. || An zbòa óarn. = Alle due.
+num | drai | | | tre | three | Drai khüu. = Tre vacche.
+num | viar | viare | | quattro | four | Viar övane. = Quattro forni.
+num | vüf | vünve | | cinque | five | Vüf khindar. = Cinque bambini.
+num | sèks | sèkse | | sei | six | Sèks khindar. = Sei bambini.
+num | siban | sìbane | | sette | seven | Siban tage. = Sette giorni.
+num | acht | achte | | otto | eight | Acht óarn. = Le otto.
+num | naün | naüne | | nove | nine | Naün tage. = Nove giorni.
+num | zèghan | zèghane | | dieci | ten | Zèghan laüte. = Dieci persone.
+num | ölf | olve | | undici | eleven | Ölf hüntlen. = Undici cagnolini.
+num | zbölf | zbölve | | dodici | twelve | Zbölf òjar. = Dodici uova.
+num | draitzan | dràitzane | | tredici | thirteen | Draitzan jaar. = Tredici anni.
+num | viartzan | vìartzane | | quattordici | fourteen | Viartzan lémpar. = Quattordici agnelli.
+num | vüuzan | vüuzane | | quindici | fifteen | Vüuzan jaar. = Quindici anni.
+num | sèchzan | sèchzane | | sedici | sixteen | In vüuzan un sèchzan. = Il quindici e il sedici.
+num | achtzan | àchtzane | | diciotto | eighteen | Achtzan jaar. = Diciotto anni.
+num | naüntzan | naüntzane | | diciannove | nineteen | Naüntzan maüse. = Diciannove topi.
+num | zbòanzkh | | | venti | twenty | Zbòanzkh tage. = Venti giorni.
+num | draizkh | | | trenta | thirty | Ich han draizkh jaar. = Ho trent'anni.
+num | viarzkh | | | quaranta | forty | An viarzkh laüte. = Una quarantina di persone.
+num | zbeenondraizkh | | | trentadue | thirty-two | Zbeenondraizkh jaar. = Trentadue anni.
+num | hundart | | | cento | hundred | Hundart jaar. = Cento anni.
+num | tausinkh | | | mille | thousand | Tausinkh saint zèghan vérte hundart. = Mille è dieci volte cento.
+num | viarte | | | quarto | fourth | Dar viarte maanont. = Il quarto mese.
+
+## Altre parole degli esempi
+n | hüntle | n | hüntlen | cagnolino, cucciolo | puppy | Ölf hüntlen. = Undici cagnolini.
+n | lamp | n | lémpar | agnello (genere da verificare) | lamb | Lémpar un bolla. = Agnelli e lana.
+n | bolla | f | - | lana | wool | Lémpar un bolla. = Agnelli e lana.
+n | maus | f | maüse | topo (singolare e genere da verificare) | mouse | De maüse. = I topi.
+n | ésel | m | éseln | asino | donkey | Von òarn khénnatzich in ésel. = Dalle orecchie si conosce l'asino.
+n | óven | m | övane | forno | oven | Viar övane. = Quattro forni.
+n | lóop | n | löopar | foglia (singolare e genere da verificare) | leaf | De löopar. = Le foglie.
+n | meel | n dat. meele | - | farina (genere da verificare) | flour | Met sörchan meele. = Con farina di granturco.
+n | luppa | f dat. luppen | - | caglio, cagliata | rennet, curd | Von dar luppen. = Dalla cagliata.
+n | habar | m acc. habarn | - | avena | oats | Git in habarn me rosse! = Dai l'avena al cavallo!
+n | vért | n | vérte | volta (singolare e genere da verificare) | time (occasion) | Zèghan vérte. = Dieci volte.
+n | Bèlloschlant | n | - | Italia (genere da verificare) | Italy | In Bèlloschlant. = In Italia.
+adj | sörchan | | | di granturco | of maize | Sörchan meele. = Farina di granturco.
+adj | zornikh | | | irato, furioso | angry | De khatzen zornikh. = I gatti furiosi.
+adj | parboz | | | scalzo | barefoot | De sain khindar geent parboz. = I loro bambini vanno scalzi.
+adj | pùmmalot | | | rotondo | round | D'èrda ist pùmmalot. = La Terra è rotonda.
+adj | mèerosten | | | la maggior parte | most | De mèerosten vógale. = La maggior parte degli uccelli.
+x | gaspèrret | | | chiuso (participio) | closed | De tüurdar steent bóol gaspèrret. = Le porte stanno bene chiuse.
+x | gasòtzet | | | seduto (participio) | seated | Gasòtzet zo tische. = Seduti a tavola.
+x | zorlöont | | | disfatto, sciolto (participio) | melted | De sunna hat zorlöont in snèa. = Il sole ha disfatto la neve.
+v | lüunan | | | ululare | howl | Bèar steet memme bolve, lirnet lüunan. = Chi sta col lupo impara a ululare.
+v | plaasan | pres. plaaset | | soffiare | blow | Dar bint plaaset. = Il vento soffia.
+v | khreenan | pres. khreent | | cantare (del gallo) | crow | Dar hano khreent. = Il gallo canta.
+v | duraaran | pres. duraart | | durare (infinito da verificare) | last | 'Z jaar duraart zbölf mànade. = L'anno dura dodici mesi.
+v | rüstan | pres. rüstet | | vestire (infinito da verificare) | dress | Dar balt rüstet de pèrge. = Il bosco veste i monti.
+v | lazzan | pres. lazzent; con pronome lazz | | lasciare | let; leave | Lazz òona miar! = Lasciane una a me!
+v | gaschéghan | pres. gaschéghet | | succedere | happen | Baz gaschéghet hia? = Che succede qui?
+v | mèghalan | pres. mèghelt; pp. gamèghelt | | sposare, sposarsi | marry | Béela dierna mèghelt haüte? = Quale ragazza si sposa oggi?
+v | dorslaafan | pres. dorslaafet | | addormentarsi (infinito da verificare) | fall asleep | Bèar ist müude dorslaafet. = Chi è stanco si addormenta.

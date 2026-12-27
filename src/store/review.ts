@@ -57,7 +57,7 @@ export function exerciseKey(unitId: string, prompt: string): string {
 
 /** Language of a card key: ids of the languages after German carry their code ("w:es:v:…"). */
 export function keyLang(key: string): string {
-  return /^[wx]:(es|fr|ru|cim):/.exec(key)?.[1] ?? "de";
+  return /^[wx]:(es|fr|ru|cim-7comuni|cim):/.exec(key)?.[1] ?? "de";
 }
 
 /** Keys of `lang` due at `now`, the longest overdue first. */
@@ -111,7 +111,7 @@ export function parseReview(json: unknown): ReviewData {
   }
   const checks: Record<string, CheckResult> = {};
   for (const [key, v] of Object.entries(isObject(raw.checks) ? raw.checks : {})) {
-    if (!/^(de|es|fr|ru|cim):(A1|A2|B1|B2|C1)$/.test(key) || !isObject(v)) continue;
+    if (!/^(de|es|fr|ru|cim-7comuni|cim):(A1|A2|B1|B2|C1)$/.test(key) || !isObject(v)) continue;
     if (typeof v.at !== "number" || typeof v.right !== "number" || typeof v.total !== "number") continue;
     checks[key] = { at: v.at, right: v.right, total: v.total };
   }

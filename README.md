@@ -1,6 +1,6 @@
 # Loquela: corsi di lingua per italiani
 
-Applicazione ispirata a un lavoro di @archetipico(Edoardo Ferrari)
+Applicazione ispirata a un lavoro di [@archetipico](https://github.com/archetipico) (Edoardo Ferrari)
 
 **Loquela** è un'unica app per studiare più lingue partendo dall'italiano. Il nome è la parola di Dante per «parlata» (*Inferno*, X). Un selettore in alto sceglie la lingua del momento; ogni lingua ha il suo percorso, la sua grammatica, le sue situazioni, il suo lessico e i suoi progressi. Interfaccia, spiegazioni e traduzioni sono in italiano, con l'equivalente inglese quando aiuta.
 
@@ -10,6 +10,7 @@ Applicazione ispirata a un lavoro di @archetipico(Edoardo Ferrari)
 | 🇪🇸 Spagnolo | A1 → C1 | completo: 62 argomenti, 20 situazioni, circa 1.800 parole |
 | 🇫🇷 Francese | A1 → B2 | completo: 48 argomenti, 15 situazioni, circa 1.580 parole |
 | 🇷🇺 Russo | A1 → B1 | completo: 36 argomenti, 11 situazioni, circa 1.100 parole |
+| Cimbro dei Sette Comuni | A1 «primi passi» | modulo introduttivo: 14 argomenti, 3 situazioni, circa 380 parole, senza voce; forme ed esempi dal dizionario di Roana |
 | Cimbro di Luserna | A1 «primi passi» | modulo introduttivo: 10 argomenti, 2 situazioni, circa 215 parole, senza voce; forme incerte segnate «da verificare» |
 
 Il progetto deriva da **Tebiki**, un'app per il giapponese. Fino alla versione 1 si chiamava Leitfaden, poi Lingue: vedi «Aggiornare dalla versione 1».
@@ -112,7 +113,18 @@ I progressi sono separati per lingua.
 - Il trainer **он · она́ · оно́** allena il genere dei nomi con le regole delle desinenze e le eccezioni (па́па, пальто́, nomi in -ь).
 - La ricerca riconosce le forme declinate e coniugate (в Москве́ → Москва́, напишу́ → писа́ть, друзья́ми → друг, ушла́ → уйти́).
 
-### Cimbro di Luserna
+### Cimbro
+
+Il cimbro ha **due corsi separati**, uno per variante. Nel selettore stanno sotto la stessa lingua, ma lessico, grammatica, grafia e progressi sono distinti.
+
+#### Dei Sette Comuni (Altopiano di Asiago)
+
+- È un **modulo introduttivo** (A1 «primi passi»). Forme ed esempi vengono dal [dizionario online](https://dizionario.cimbri7comuni.it/) dell'Istituto di Cultura Cimbra di Roana, curato da Luca Panieri, nella sua grafia normalizzata. Le frasi composte per il corso e le forme dedotte sono segnate **«da verificare»**.
+- Contenuti: grafia e pronuncia, saluti, *sainan* e *haban*, generi e aggettivi, plurali e diminutivi, presente, domande e pronomi attaccati al verbo, negazione, modali, preposizioni e possessivi, passato, numeri e calendario, confronto con Luserna. Tre situazioni sull'Altopiano, un prontuario, le forme da allenare (presente, participi, plurali).
+- Riferimenti per proseguire, non consultabili online: L. Panieri, *De Zimbrische Zunga von Siban Komaün. Grammatica* (Roana 2022).
+- **Non c'è una voce sintetica**: i pulsanti di ascolto e il dettato non compaiono.
+
+#### Di Luserna
 
 - È un **modulo introduttivo** (A1 «primi passi»), pensato come complemento alle video-lezioni gratuite del Kulturinstitut Lusérn (corsi.istitutocimbro.it), che restano il corso di riferimento.
 - La grammatica normativa (L. Panieri e altri, *Bar lirnen z'schraiba un zo reda az be biar*, 2006) e il dizionario Zimbarbort completo non sono consultabili online. Il modulo usa solo forme trovate in fonti pubbliche, elencate nei Crediti: dizionario e pubblicazioni dell'Istituto Cimbro, dizionario della scuola di Folgaria-Lavarone-Luserna, Wikipedia, studi di linguistica. Dove le fonti non bastano o si contraddicono, il testo dice **«da verificare»**.
@@ -131,7 +143,7 @@ content/shared/italian.txt         parole italiane, per distinguere le spiegazio
 scripts/build-content.mjs          valida i contenuti e genera public/content/<lingua>/*.json
 src/languages/<lingua>/            il «pacchetto» di ogni lingua: coniugazione, forme, pronuncia,
                                    regole del genere, prontuario, forme da allenare
-src/languages/registry.ts          elenco delle lingue disponibili
+src/languages/registry.ts          elenco delle lingue disponibili (le varianti di una lingua sono corsi con lo stesso nome)
 src/features/                      le pagine (comuni a tutte le lingue); training/ ha ripasso, frasi, forme, verifica
 src/store/                         dati salvati nel browser: progressi, ripasso, impostazioni
 tts/                               server vocale (Python + Piper, una voce per lingua) e il suo Dockerfile

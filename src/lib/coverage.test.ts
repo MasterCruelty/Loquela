@@ -5,7 +5,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { describe, expect, it } from "vitest";
 import type { LevelData } from "@/types/content";
-import { LANGUAGES } from "@/languages/registry";
+import { fullName, LANGUAGES } from "@/languages/registry";
 import type { LanguagePack } from "@/languages/types";
 import { missingWords, targetTokens, type CourseText } from "./coverage";
 import { buildDictionaryIndex, formMatches, searchDictionary } from "@/components/dictionary/dictionaryIndex";
@@ -66,7 +66,7 @@ function appTexts(pack: LanguagePack): CourseText[] {
   return out;
 }
 
-describe.each(LANGUAGES.map((pack) => [pack.name, pack] as const))("dizionario: %s", (_name, pack) => {
+describe.each(LANGUAGES.map((pack) => [fullName(pack), pack] as const))("dizionario: %s", (_name, pack) => {
   const allowed = () => readList(`content/${pack.code}/check/allowed.txt`);
 
   it("has an entry for every word used in the course", () => {

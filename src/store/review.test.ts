@@ -32,6 +32,7 @@ describe("spaced repetition", () => {
     const cards = { "w:v:A1:noun:Haus": { box: 1, due: now - DAY }, "x:g:A1:01#a": { box: 1, due: now - 3 * DAY }, "w:es:v:A1:noun:casa": { box: 1, due: now - DAY }, "w:v:A1:noun:Tag": { box: 2, due: now + DAY } };
     expect(dueKeys(cards, "de", now)).toEqual(["x:g:A1:01#a", "w:v:A1:noun:Haus"]);
     expect(keyLang(wordKey("cim:v:A1:noun:haus"))).toBe("cim");
+    expect(keyLang(wordKey("cim-7comuni:v:A1:noun:haus"))).toBe("cim-7comuni");
     expect(keyLang(exerciseKey("ru:g:A1:01", "x"))).toBe("ru");
   });
   it("keeps only well-formed data on import", () => {

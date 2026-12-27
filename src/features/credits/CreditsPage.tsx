@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { Award } from "lucide-react";
 import { Card, CardContent } from "@/components/ui/card";
 import { PageHeader } from "@/components/page/PageHeader";
-import { LANGUAGES } from "@/languages/registry";
+import { fullName, LANGUAGES } from "@/languages/registry";
 
 /** Counts written by the content pipeline: language → level → counts. */
 interface Meta {
@@ -17,9 +17,11 @@ const CREDITS: Array<{ name: string; role: string; licence: string }> = [
   { name: "Voce «davefx» (es_ES)", role: "Voce spagnola usata da Piper", licence: "CC0 1.0" },
   { name: "Voce «siwis» (fr_FR)", role: "Voce francese (corpus SIWIS) usata da Piper", licence: "CC BY 4.0" },
   { name: "Voce «irina» (ru_RU)", role: "Voce russa usata da Piper", licence: "vedi la scheda della voce (piper-voices)" },
+  { name: "Istituto di Cultura Cimbra di Roana, dizionario online (dizionario.cimbri7comuni.it)", role: "Cimbro dei Sette Comuni: voci, forme, frasi e grafia normalizzata, a cura di Luca Panieri; tra le sue fonti Umberto Martello Martalar e Giulio Vescovi", licence: "diritti riservati; citazioni brevi a scopo di studio" },
+  { name: "L. Panieri, studio su tempi e modi del verbo cimbro (Studi Germanici 27, 2025)", role: "Cimbro dei Sette Comuni: uso dei tempi verbali", licence: "citazioni brevi a scopo di studio" },
   { name: "Kulturinstitut Lusérn / Istituto Cimbro", role: "Cimbro di Luserna: regole di grafia e voci del dizionario (2013), «Le nostre parole» (2013), notiziario «Dar Fòldjo» (2019), pagina dei corsi online", licence: "citazioni brevi a scopo di studio" },
-  { name: "IC Folgaria Lavarone Luserna, «Words between borders» (2025)", role: "Cimbro: saluti, frasi, colori, numeri", licence: "citazioni brevi a scopo di studio" },
-  { name: "Wikipedia «Lingua cimbra»; Kolmer (2010); Tomaselli; Linguistik online 130 (2024)", role: "Cimbro: articoli, coniugazioni, modali, pronomi, ordine delle parole. Riferimento per verificare: L. Panieri e altri, «Bar lirnen z'schraiba un zo reda az be biar» (2006)", licence: "CC BY-SA 4.0 (Wikipedia); citazioni brevi" },
+  { name: "IC Folgaria Lavarone Luserna, «Words between borders» (2025)", role: "Cimbro di Luserna: saluti, frasi, colori, numeri", licence: "citazioni brevi a scopo di studio" },
+  { name: "Wikipedia «Lingua cimbra»; Kolmer (2010); Tomaselli; Linguistik online 130 (2024)", role: "Cimbro di Luserna: articoli, coniugazioni, modali, pronomi, ordine delle parole. Riferimento per verificare: L. Panieri e altri, «Bar lirnen z'schraiba un zo reda az be biar» (2006)", licence: "CC BY-SA 4.0 (Wikipedia); citazioni brevi" },
   { name: "wordfreq", role: "Elenco di parole italiane usato solo dal controllo automatico del dizionario", licence: "Apache-2.0 (dati CC BY-SA 4.0)" },
   { name: "React, Vite, Tailwind CSS, Radix UI, Lucide, Zustand", role: "Librerie dell'interfaccia", licence: "MIT / ISC" },
   { name: "Fraunces, Hanken Grotesk, Golos Text, PT Serif", role: "Caratteri tipografici, inclusi nell'app (Golos Text e PT Serif per il cirillico)", licence: "SIL Open Font License 1.1" },
@@ -55,7 +57,7 @@ export function CreditsPage() {
             <ul className="text-muted-foreground">
               {perLanguage.map((l) => (
                 <li key={l.pack.code}>
-                  <strong className="text-foreground">{l.pack.name}</strong>: {l.vocab} parole, {l.grammar} argomenti di grammatica, {l.scenes} situazioni.
+                  <strong className="text-foreground">{fullName(l.pack)}</strong>: {l.vocab} parole, {l.grammar} argomenti di grammatica, {l.scenes} situazioni.
                 </li>
               ))}
               <li className="mt-1 text-xs">Generati il {new Date(meta!.generatedAt).toLocaleDateString("it-IT")}.</li>

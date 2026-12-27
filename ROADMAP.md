@@ -16,7 +16,8 @@
 | Spagnolo A1–C1 | 62 | 20 | 1.804 |
 | Francese A1–B2 | 48 | 15 | 1.585 |
 | Russo A1–B1 | 36 | 11 | 1.095 |
-| Cimbro A1 (introduzione) | 10 | 2 | 215 |
+| Cimbro dei Sette Comuni A1 (introduzione) | 14 | 3 | 383 |
+| Cimbro di Luserna A1 (introduzione) | 10 | 2 | 215 |
 
 ## Da fare, in ordine di utilità
 
@@ -24,4 +25,5 @@
 2. **Letture graduate**: testi di 150–400 parole con domande di comprensione, dal livello A2.
 3. **Casi russi al plurale** tra le Forme: serve la forma del genitivo plurale nel lessico.
 4. **Più situazioni** ai livelli A1–A2 di spagnolo, francese e russo (3–4 per livello; il tedesco ne ha 8).
-5. **Cimbro**: verificare le forme segnate «da verificare» sulla grammatica di Panieri o con i materiali del Kulturinstitut Lusérn, poi completare l'A1.
+5. **Cimbro dei Sette Comuni**: verificare le forme segnate «da verificare» sulla grammatica di Panieri (Roana 2022), poi completare l'A1.
+6. **Cimbro di Luserna**: verificare le forme segnate «da verificare» sulla grammatica del 2006 o con i materiali del Kulturinstitut Lusérn, poi completare l'A1.
