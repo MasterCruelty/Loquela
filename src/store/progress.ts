@@ -61,7 +61,7 @@ export function parseProgress(json: unknown): Record<string, Completion> | null 
   const out: Record<string, Completion> = {};
   for (const [id, value] of Object.entries(raw as Record<string, unknown>)) {
     const v = value as Partial<Completion>;
-    if (!/^(?:[a-z]{2,3}:)?[gs]:(A1|A2|B1|B2|C1):\d+$/.test(id) || typeof v?.at !== "number") continue;
+    if (!/^(?:[a-z]{2,3}(?:-[a-z0-9]+)?:)?[gs]:(A1|A2|B1|B2|C1):\d+$/.test(id) || typeof v?.at !== "number") continue;
     out[id] = { at: v.at, right: Number(v.right) || 0, total: Number(v.total) || 0, ...(v.manual ? { manual: true } : {}) };
   }
   return out;

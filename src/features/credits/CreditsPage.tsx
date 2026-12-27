@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { Award } from "lucide-react";
 import { Card, CardContent } from "@/components/ui/card";
 import { PageHeader } from "@/components/page/PageHeader";
-import { LANGUAGES } from "@/languages/registry";
+import { fullName, LANGUAGES } from "@/languages/registry";
 
 /** Counts written by the content pipeline: language → level → counts. */
 interface Meta {
@@ -55,7 +55,7 @@ export function CreditsPage() {
             <ul className="text-muted-foreground">
               {perLanguage.map((l) => (
                 <li key={l.pack.code}>
-                  <strong className="text-foreground">{l.pack.name}</strong>: {l.vocab} parole, {l.grammar} argomenti di grammatica, {l.scenes} situazioni.
+                  <strong className="text-foreground">{fullName(l.pack)}</strong>: {l.vocab} parole, {l.grammar} argomenti di grammatica, {l.scenes} situazioni.
                 </li>
               ))}
               <li className="mt-1 text-xs">Generati il {new Date(meta!.generatedAt).toLocaleDateString("it-IT")}.</li>

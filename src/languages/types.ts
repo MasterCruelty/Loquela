@@ -8,7 +8,7 @@ import type { DrillGroup } from "@/lib/drills";
 import type { Gender, Level, VocabEntry } from "@/types/content";
 
 /** Code of a language, also the first segment of every URL. */
-export type LangCode = "de" | "es" | "fr" | "ru" | "cim";
+export type LangCode = "de" | "es" | "fr" | "ru" | "cim-7comuni" | "cim";
 
 /** One sound or spelling of the pronunciation page. */
 export interface Sound {
@@ -92,6 +92,11 @@ export interface LanguagePack {
   code: LangCode;
   /** Italian name: "Tedesco". */
   name: string;
+  /**
+   * Set when a language is taught as separate courses for its varieties. Courses sharing `name` are
+   * grouped in the selector; the label completes the name: "dei Sette Comuni".
+   */
+  variety?: { label: string; description: string };
   /** Name in the language: "Deutsch". */
   endonym: string;
   /** Short motto under the brand. */

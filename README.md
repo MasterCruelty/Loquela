@@ -1,6 +1,6 @@
 # Loquela: corsi di lingua per italiani
 
-Applicazione ispirata a un lavoro di @archetipico(Edoardo Ferrari)
+Applicazione ispirata a un lavoro di [@archetipico](https://github.com/archetipico) (Edoardo Ferrari)
 
 **Loquela** è un'unica app per studiare più lingue partendo dall'italiano. Il nome è la parola di Dante per «parlata» (*Inferno*, X). Un selettore in alto sceglie la lingua del momento; ogni lingua ha il suo percorso, la sua grammatica, le sue situazioni, il suo lessico e i suoi progressi. Interfaccia, spiegazioni e traduzioni sono in italiano, con l'equivalente inglese quando aiuta.
 

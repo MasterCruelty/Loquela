@@ -13,6 +13,7 @@ const GENDER_IT = { m: "maschile", f: "femminile", n: "neutro", pl: "solo plural
 export const cimbrian: LanguagePack = {
   code: "cim",
   name: "Cimbro",
+  variety: { label: "di Luserna", description: "Altopiano di Luserna, in Trentino" },
   endonym: "Zimbrisch",
   tagline: "Zimbrisch vo Lusérn · A1",
   mark: "Z",
