@@ -196,10 +196,72 @@ function NumbersPanel() {
   );
 }
 
+/** Comparatives, the conditional, attached object pronouns and linking words (A2). */
+function SentencesPanel() {
+  return (
+    <div className="space-y-6">
+      <RefTable
+        title="Comparativi"
+        head={["base", "comparativo", "italiano"]}
+        rows={[
+          [<T>guut, bóol</T>, <T>pézzor</T>, "migliore, meglio"],
+          [<T>gròaz</T>, <T>gröozor</T>, "più grande"],
+          [<T>khlòan</T>, <T>khlöndor</T>, "più piccolo"],
+          [<T>starch</T>, <T>stérchor</T>, "più forte"],
+          [<T>alt</T>, <T>éltor</T>, "più vecchio"],
+          [<T>vil</T>, <T>mèeront</T>, "più"],
+        ]}
+        note="«Di» e «che» si dicono odar oppure bédar: stérchor odar dar mann (più forte dell'uomo)."
+      />
+      <RefTable
+        title="Condizionale"
+        head={["infinito", "io, lui", "italiano"]}
+        rows={[
+          [<T>sainan</T>, <T>bör, börte</T>, "sarei, sarebbe"],
+          [<T>haban</T>, <T>hötte</T>, "avrei, avrebbe"],
+          [<T>béllan</T>, <T>bölte</T>, "vorrei, vorrebbe"],
+          [<T>mögan</T>, <T>möchte</T>, "potrei, potrebbe"],
+          [<T>tüunan</T>, <T>tönge</T>, "farei, farebbe"],
+          [<T>geenan</T>, <T>gönge</T>, "andrei, andrebbe"],
+          [<T>machan</T>, <T>màchate</T>, "farei, farebbe"],
+        ]}
+        note="Nelle ipotesi si usa in tutte e due le parti. Forme da L. Panieri, Studi Germanici 27 (2025)."
+      />
+      <RefTable
+        title="Pronomi oggetto attaccati al verbo"
+        head={["italiano", "forma", "esempio"]}
+        rows={[
+          ["mi", "-mich, -mar", <T>làzzmich, tràgmar</T>],
+          ["ti", "-dich, -dar", <T>hòrradich, klóobadar</T>],
+          ["lo; gli", "-en; -me", <T>dorbékhen, hölfme</T>],
+          ["la, li; ciò", "-se; -z", <T>prìngse, tüuz</T>],
+          ["vi, a Lei", "-ach", <T>gìltighach</T>],
+          ["si", "-sich", <T>màchatzich, khóofatzich</T>],
+        ]}
+      />
+      <RefTable
+        title="Parole che legano le frasi"
+        head={["cimbro", "italiano", "esempio"]}
+        rows={[
+          [<T>az</T>, "che, se", <T>Ich klóobe az de dinkh sain asò.</T>],
+          [<T>an de</T>, "se tu", <T>An de paitest an baille khìmmich met diar.</T>],
+          [<T>bénne</T>, "quando", <T>Bénne de pist müude, rast!</T>],
+          [<T>bail</T>, "mentre", <T>Ich pin gant hòam, bail 'z hat garègent.</T>],
+          [<T>ambrùmme</T>, "perché", <T>Hölfamart, ambrùmme ich valle!</T>],
+          [<T>zòa az</T>, "affinché", <T>zòa az alle séghan</T>],
+          [<T>ba</T>, "che, dove", <T>dar faff ba de prìdiget</T>],
+          [<T>badar</T>, "ma", <T>badar klóobadar nèt</T>],
+        ]}
+      />
+    </div>
+  );
+}
+
 /** Tabs of the reference sheet. */
 export const SETTE_COMUNI_CHEATSHEET: CheatsheetTab[] = [
   { id: "verbi", label: "Verbi", component: VerbsPanel },
   { id: "articoli", label: "Articoli e aggettivi", component: ArticlesPanel },
   { id: "pronomi", label: "Pronomi e domande", component: PronounsPanel },
+  { id: "frasi", label: "Confronti e frasi", component: SentencesPanel },
   { id: "numeri", label: "Numeri e calendario", component: NumbersPanel },
 ];

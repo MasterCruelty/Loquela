@@ -1,4 +1,4 @@
-// Cimbrian of the Sette Comuni (Altopiano di Asiago): an A1 module built on the dictionary of the
+// Cimbrian of the Sette Comuni (Altopiano di Asiago): A1 and A2, built on the dictionary of the
 // Istituto di Cultura Cimbra di Roana and its normalised spelling (L. Panieri). Separate from the
 // Luserna course (../cim): vocabulary, verb forms and spelling differ. No synthetic voice exists.
 
@@ -15,12 +15,12 @@ export const cimbrianSetteComuni: LanguagePack = {
   name: "Cimbro",
   variety: { label: "dei Sette Comuni", description: "Altopiano di Asiago, in Veneto" },
   endonym: "Zimbrisch",
-  tagline: "Siban Komaün · A1",
+  tagline: "Siban Komaün · A1–A2",
   mark: "7",
   speechLang: "cim",
   hasVoice: false,
   noVoiceNote: "Per il cimbro non esiste una voce sintetica: leggi ad alta voce seguendo la guida alla pronuncia.",
-  levels: ["A1"],
+  levels: ["A1", "A2"],
   script: "latin",
   keys: ["ö", "ü", "à", "è", "é", "ì", "ò", "ó", "ù"],
 
@@ -49,6 +49,6 @@ export const cimbrianSetteComuni: LanguagePack = {
     "Impara i verbi con il pronome attaccato (hàsto, khìmmich, géebar): nelle frasi vere li trovi quasi sempre così.",
     "Pensa al tedesco per il lessico (haus, khint, bazzar) e all'italiano per l'ordine delle parole (se habent gahàt drai khüu = avevano tre vacche).",
   ],
-  scenesBlurb: "tre dialoghi sull'Altopiano (un incontro a Roana, una sera all'osteria di Asiago, la famiglia e i programmi), costruiti con frasi del dizionario",
-  cheatsheetBlurb: "sainan e haban, presente, participi, modali, articoli e casi, pronomi attaccati al verbo, numeri, calendario e parole per domandare.",
+  scenesBlurb: "sette dialoghi sull'Altopiano (dall'incontro a Roana al mercato di Asiago, dalla malga alla leggenda delle donnette beate), costruiti con frasi del dizionario",
+  cheatsheetBlurb: "sainan e haban, presente, participi, modali, articoli e casi, pronomi attaccati al verbo, comparativi, condizionale, parole che legano le frasi, numeri e calendario.",
 };

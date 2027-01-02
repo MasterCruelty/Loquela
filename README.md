@@ -10,7 +10,7 @@ Applicazione ispirata a un lavoro di [@archetipico](https://github.com/archetipi
 | 🇪🇸 Spagnolo | A1 → C1 | completo: 62 argomenti, 20 situazioni, circa 1.800 parole |
 | 🇫🇷 Francese | A1 → B2 | completo: 48 argomenti, 15 situazioni, circa 1.580 parole |
 | 🇷🇺 Russo | A1 → B1 | completo: 36 argomenti, 11 situazioni, circa 1.100 parole |
-| Cimbro dei Sette Comuni | A1 «primi passi» | modulo introduttivo: 14 argomenti, 3 situazioni, circa 380 parole, senza voce; forme ed esempi dal dizionario di Roana |
+| Cimbro dei Sette Comuni | A1 → A2 | 29 argomenti, 7 situazioni, circa 765 parole, senza voce; forme ed esempi dal dizionario di Roana, forme incerte segnate «da verificare» |
 | Cimbro di Luserna | A1 «primi passi» | modulo introduttivo: 10 argomenti, 2 situazioni, circa 215 parole, senza voce; forme incerte segnate «da verificare» |
 
 Il progetto deriva da **Tebiki**, un'app per il giapponese. Fino alla versione 1 si chiamava Leitfaden, poi Lingue: vedi «Aggiornare dalla versione 1».
@@ -119,8 +119,11 @@ Il cimbro ha **due corsi separati**, uno per variante. Nel selettore stanno sott
 
 #### Dei Sette Comuni (Altopiano di Asiago)
 
-- È un **modulo introduttivo** (A1 «primi passi»). Forme ed esempi vengono dal [dizionario online](https://dizionario.cimbri7comuni.it/) dell'Istituto di Cultura Cimbra di Roana, curato da Luca Panieri, nella sua grafia normalizzata. Le frasi composte per il corso e le forme dedotte sono segnate **«da verificare»**.
-- Contenuti: grafia e pronuncia, saluti, *sainan* e *haban*, generi e aggettivi, plurali e diminutivi, presente, domande e pronomi attaccati al verbo, negazione, modali, preposizioni e possessivi, passato, numeri e calendario, confronto con Luserna. Tre situazioni sull'Altopiano, un prontuario, le forme da allenare (presente, participi, plurali).
+- Copre **A1 e A2**. Forme ed esempi vengono dal [dizionario online](https://dizionario.cimbri7comuni.it/) dell'Istituto di Cultura Cimbra di Roana, curato da Luca Panieri, nella sua grafia normalizzata. Le frasi composte per il corso e le forme dedotte sono segnate **«da verificare»**.
+- A1: grafia e pronuncia, saluti, *sainan* e *haban*, generi e aggettivi, plurali e diminutivi, presente, domande e pronomi attaccati al verbo, negazione, modali, preposizioni e possessivi, passato, numeri e calendario, confronto con Luserna. Tre situazioni sull'Altopiano.
+- A2: pronomi oggetto attaccati, imperativo, riflessivi, verbi con particella, comparativi, luoghi, relative con *ba*, discorso indiretto e congiuntivo, frasi con se e quando, condizionale, futuro, passivo, gerundio, quantità, e una lettura dal catechismo cimbro del 1842. Quattro situazioni: il dottore, il mercato di Asiago, la malga, la leggenda delle donnette beate.
+- Un prontuario e le forme da allenare (presente, participi, plurali, condizionale, comparativo).
+- Altre fonti, di pubblico dominio: [Dar kloane catechismo](https://archive.org/details/bub_gb_qW0HAAAAQAAJ) (Padova 1842), J. A. Schmeller, [dizionario cimbro](https://archive.org/details/10922281bsb) (Vienna 1855), B. Frescura, [Fra i Cimbri dei Sette Comuni vicentini](https://archive.org/details/FrescuraFraCimbri) (1898). Per tempi e modi del verbo: L. Panieri, [Studi Germanici 27](https://apeiron.iulm.it/bitstream/10808/66847/1/06.SG27_Panieri.pdf) (2025).
 - Riferimenti per proseguire, non consultabili online: L. Panieri, *De Zimbrische Zunga von Siban Komaün. Grammatica* (Roana 2022).
 - **Non c'è una voce sintetica**: i pulsanti di ascolto e il dettato non compaiono.
 
@@ -128,7 +131,7 @@ Il cimbro ha **due corsi separati**, uno per variante. Nel selettore stanno sott
 
 - È un **modulo introduttivo** (A1 «primi passi»), pensato come complemento alle video-lezioni gratuite del Kulturinstitut Lusérn (corsi.istitutocimbro.it), che restano il corso di riferimento.
 - La grammatica normativa (L. Panieri e altri, *Bar lirnen z'schraiba un zo reda az be biar*, 2006) e il dizionario Zimbarbort completo non sono consultabili online. Il modulo usa solo forme trovate in fonti pubbliche, elencate nei Crediti: dizionario e pubblicazioni dell'Istituto Cimbro, dizionario della scuola di Folgaria-Lavarone-Luserna, Wikipedia, studi di linguistica. Dove le fonti non bastano o si contraddicono, il testo dice **«da verificare»**.
-- Contenuti: grafia e pronuncia, saluti e presentazioni, pronomi, *soin* e *håm*, articoli e genere, presente regolare, modali, ordine delle parole e negazione, passato, numeri, colori, mesi e stagioni. Due situazioni a Luserna, un prontuario con le tabelle.
+- A1: grafia e pronuncia, saluti e presentazioni, pronomi, *soin* e *håm*, articoli e genere, presente regolare, modali, ordine delle parole e negazione, passato, numeri, colori, mesi e stagioni. Due situazioni a Luserna, un prontuario con le tabelle.
 - **Non c'è una voce sintetica**: i pulsanti di ascolto e il dettato non compaiono. Per l'ascolto servono i video dei corsi KIL.
 - Con la grammatica di Panieri o i materiali dei corsi KIL il modulo si può estendere ad A1 completo e A2: basta aggiungere i file in `content/cim/`.
 

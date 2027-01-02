@@ -7,7 +7,7 @@ import type { VocabEntry } from "@/types/content";
 const WORD = /[a-zàèéìòóùäöüß']+/gi;
 
 /** Italian labels inside a note: everything else is a form. */
-const LABELS = new Set(["pres", "pp", "interr", "imp", "con", "pronome", "dat", "acc", "dim", "plurale", "o"]);
+const LABELS = new Set(["pres", "pp", "interr", "imp", "con", "pronome", "dat", "acc", "dim", "plurale", "o", "cond", "comp", "ger", "di", "del", "voi", "anche", "davanti", "verbo", "ar", "de"]);
 
 /** Every form listed in a note, without its labels. */
 function noteForms(note: string | undefined): string[] {
