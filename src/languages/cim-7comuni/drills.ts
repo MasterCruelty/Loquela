@@ -48,6 +48,32 @@ const PLURALS: Record<string, { it: string; form: string }> = {
   òa: { it: "uovo", form: "òjar" },
 };
 
+const CONDITIONAL: Record<string, { it: string; forms: string[] }> = {
+  sainan: { it: "sarei, sarebbe", forms: ["bör", "börte"] },
+  haban: { it: "avrei, avrebbe", forms: ["hötte"] },
+  béllan: { it: "vorrei, vorrebbe", forms: ["bölte"] },
+  mögan: { it: "potrei, potrebbe", forms: ["möchte"] },
+  tüunan: { it: "farei, farebbe", forms: ["tönge"] },
+  geenan: { it: "andrei, andrebbe", forms: ["gönge"] },
+  khödan: { it: "direi, direbbe", forms: ["khötte"] },
+  gèban: { it: "darei, darebbe", forms: ["götte", "göttate"] },
+  bizzan: { it: "saprei, saprebbe", forms: ["böste"] },
+  machan: { it: "farei, farebbe", forms: ["màchate", "möoche", "möchate"] },
+  léban: { it: "vivrei, vivrebbe", forms: ["lébate"] },
+};
+
+const COMPARATIVES: Record<string, { it: string; forms: string[] }> = {
+  guut: { it: "migliore", forms: ["pézzor", "güttor"] },
+  gròaz: { it: "più grande", forms: ["gröozor", "grözzor"] },
+  khlòan: { it: "più piccolo", forms: ["khlöndor"] },
+  lankh: { it: "più lungo", forms: ["léngor"] },
+  alt: { it: "più vecchio", forms: ["éltor"] },
+  arm: { it: "più povero", forms: ["érmor"] },
+  starch: { it: "più forte", forms: ["stérchor"] },
+  hòach: { it: "più alto", forms: ["höoghor"] },
+  rénge: { it: "più leggero", forms: ["réngor"] },
+};
+
 /** The questions come from the tables above, so any entry of the vocabulary triggers one. */
 export const DRILLS: DrillGroup[] = [
   {
@@ -79,6 +105,26 @@ export const DRILLS: DrillGroup[] = [
     make: (_entry: VocabEntry, random) => {
       const noun = pick(Object.keys(PLURALS), random);
       return { cue: `${noun} → plurale`, help: PLURALS[noun].it, answers: [PLURALS[noun].form] };
+    },
+  },
+  {
+    id: "conditional",
+    label: "Condizionale",
+    it: "vorrei, sarei, avrei: la forma di «io» e «lui»",
+    level: "A2",
+    make: (_entry: VocabEntry, random) => {
+      const verb = pick(Object.keys(CONDITIONAL), random);
+      return { cue: `ich · ${verb} → condizionale`, help: CONDITIONAL[verb].it, answers: CONDITIONAL[verb].forms };
+    },
+  },
+  {
+    id: "comparative",
+    label: "Comparativo",
+    it: "più grande, migliore: la forma in -or",
+    level: "A2",
+    make: (_entry: VocabEntry, random) => {
+      const adjective = pick(Object.keys(COMPARATIVES), random);
+      return { cue: `${adjective} → comparativo`, help: COMPARATIVES[adjective].it, answers: COMPARATIVES[adjective].forms };
     },
   },
 ];
